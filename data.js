@@ -1,6 +1,6 @@
 // Auto-generated from swim.db
 window.SWIM_DATA = {
- "generated": "2026-11-28",
+ "generated": "2026-11-30",
  "source": "isr.org.il  →  loglig.com  (SQLite backend)",
  "isSeedSample": false,
  "swimmerCount": 6875,
@@ -1584,22 +1584,6 @@ window.SWIM_DATA = {
      "seconds": 29.91,
      "place": "6",
      "points": 512
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:49",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "00:28.54",
-     "seedSeconds": 28.54
     },
     {
      "date": "2026-11-28",
@@ -1609,13 +1593,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "11:01",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:05.09",
-     "seedSeconds": 65.09
+     "timeStr": "01:06.31",
+     "seconds": 66.31,
+     "place": "8",
+     "points": 540
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:29.16",
+     "seconds": 29.16,
+     "place": "30",
+     "points": 479
     }
-   ]
+   ],
+   "future": []
   },
   "2010|רוני·שוסטר": {
    "id": "2010|רוני·שוסטר",
@@ -3624,22 +3621,6 @@ window.SWIM_DATA = {
      "seconds": 30.81,
      "place": "16",
      "points": 469
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:49",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "00:28.64",
-     "seedSeconds": 28.64
     },
     {
      "date": "2026-11-28",
@@ -3649,13 +3630,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "10:59",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:08.17",
-     "seedSeconds": 68.17
+     "timeStr": "01:07.48",
+     "seconds": 67.48,
+     "place": "9",
+     "points": 513
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:28.42",
+     "seconds": 28.42,
+     "place": "15",
+     "points": 518
     }
-   ]
+   ],
+   "future": []
   },
   "2008|ביטון·נויה": {
    "id": "2008|ביטון·נויה",
@@ -9917,9 +9911,7 @@ window.SWIM_DATA = {
      "seconds": 150.03,
      "place": "1",
      "points": 487
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -9928,11 +9920,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:57",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:11.11",
-     "seedSeconds": 71.11
+     "timeStr": "01:10.40",
+     "seconds": 70.4,
+     "place": "19",
+     "points": 451
     },
     {
      "date": "2026-11-28",
@@ -9942,13 +9933,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:04",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:14.84",
-     "seedSeconds": 74.84
+     "timeStr": "01:13.78",
+     "seconds": 73.78,
+     "place": "23",
+     "points": 416
     }
-   ]
+   ],
+   "future": []
   },
   "2010|עדינה·קגן": {
    "id": "2010|עדינה·קגן",
@@ -17386,22 +17377,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "53",
      "points": 285
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "09:42",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:31.37",
-     "seedSeconds": 31.37
     },
     {
      "date": "2026-11-28",
@@ -17411,13 +17386,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "17:58",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "01:38.80",
-     "seedSeconds": 98.8
+     "timeStr": "01:31.35",
+     "seconds": 91.35,
+     "place": "24",
+     "points": 318
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "00:32.10",
+     "seconds": 32.1,
+     "place": "60",
+     "points": 359
     }
-   ]
+   ],
+   "future": []
   },
   "2011|איילה·רביב": {
    "id": "2011|איילה·רביב",
@@ -20771,22 +20759,6 @@ window.SWIM_DATA = {
      "seconds": 63.07,
      "place": "31",
      "points": 505
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:46",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "00:29.41",
-     "seedSeconds": 29.41
     },
     {
      "date": "2026-11-28",
@@ -20796,13 +20768,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "19:02",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:19.65",
-     "seedSeconds": 139.65
+     "timeStr": "02:21.36 NMin",
+     "seconds": null,
+     "place": "33",
+     "points": 475
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:29.44",
+     "seconds": 29.44,
+     "place": "33",
+     "points": 466
     }
-   ]
+   ],
+   "future": []
   },
   "2012|שטריימר·תמר": {
    "id": "2012|שטריימר·תמר",
@@ -21552,22 +21537,6 @@ window.SWIM_DATA = {
      "seconds": 36.09,
      "place": "65",
      "points": 291
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:09",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "00:32.13",
-     "seedSeconds": 32.13
     },
     {
      "date": "2026-11-28",
@@ -21577,13 +21546,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "18:23",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "02:31.66",
-     "seedSeconds": 151.66
+     "timeStr": "02:33.47 NMin",
+     "seconds": null,
+     "place": "45",
+     "points": 371
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:32.48",
+     "seconds": 32.48,
+     "place": "86",
+     "points": 347
     }
-   ]
+   ],
+   "future": []
   },
   "2005|איה·בן·ציון": {
    "id": "2005|איה·בן·ציון",
@@ -22511,9 +22493,7 @@ window.SWIM_DATA = {
      "seconds": 25.61,
      "place": "4",
      "points": 643
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -22522,13 +22502,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אילת",
-     "startTime": "11:17",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "00:55.13",
-     "seedSeconds": 55.13
+     "timeStr": "00:54.28",
+     "seconds": 54.28,
+     "place": "3",
+     "points": 705
     }
-   ]
+   ],
+   "future": []
   },
   "2005|מיכאל·פובר": {
    "id": "2005|מיכאל·פובר",
@@ -23967,22 +23947,6 @@ window.SWIM_DATA = {
      "seconds": 259.64,
      "place": "1",
      "points": 739
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "12:05",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "02:01.18",
-     "seedSeconds": 121.18
     },
     {
      "date": "2026-11-28",
@@ -23992,13 +23956,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "19:44",
-     "heat": "10",
-     "lane": "2",
-     "seedStr": "01:49.12",
-     "seedSeconds": 109.12
+     "timeStr": "01:49.14",
+     "seconds": 109.14,
+     "place": "2",
+     "points": 737
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "01:57.39",
+     "seconds": 117.39,
+     "place": "1",
+     "points": 754
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אדם·שפיץ": {
    "id": "2010|אדם·שפיץ",
@@ -26239,22 +26216,6 @@ window.SWIM_DATA = {
      "seconds": 25.74,
      "place": "9",
      "points": 568
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל באר שבע",
-     "startTime": "12:02",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "02:07.22",
-     "seedSeconds": 127.22
     },
     {
      "date": "2026-11-28",
@@ -26264,13 +26225,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר שבע",
-     "startTime": "19:35",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "01:57.33",
-     "seedSeconds": 117.33
+     "timeStr": "01:55.23",
+     "seconds": 115.23,
+     "place": "18",
+     "points": 626
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "02:09.14",
+     "seconds": 129.14,
+     "place": "11",
+     "points": 566
     }
-   ]
+   ],
+   "future": []
   },
   "2001|אריאל·חוזמן": {
    "id": "2001|אריאל·חוזמן",
@@ -27967,22 +27941,6 @@ window.SWIM_DATA = {
      "seconds": 132.24,
      "place": "1",
      "points": 750
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "10:09",
-     "heat": "18",
-     "lane": "1",
-     "seedStr": "00:23.32",
-     "seedSeconds": 23.32
     },
     {
      "date": "2026-11-28",
@@ -27992,13 +27950,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "18:14",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:01.12",
-     "seedSeconds": 61.12
+     "timeStr": "01:00.77",
+     "seconds": 60.77,
+     "place": "1",
+     "points": 752
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:23.79",
+     "seconds": 23.79,
+     "place": "8",
+     "points": 585
     }
-   ]
+   ],
+   "future": []
   },
   "2009|יגאל·מצניקוב": {
    "id": "2009|יגאל·מצניקוב",
@@ -32184,22 +32155,6 @@ window.SWIM_DATA = {
      "seconds": 127.69,
      "place": "10",
      "points": 566
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "12:05",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "02:01.56",
-     "seedSeconds": 121.56
     },
     {
      "date": "2026-11-28",
@@ -32209,13 +32164,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:41",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "01:51.54",
-     "seedSeconds": 111.54
+     "timeStr": "01:50.83",
+     "seconds": 110.83,
+     "place": "7",
+     "points": 704
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "02:03.35",
+     "seconds": 123.35,
+     "place": "5",
+     "points": 649
     }
-   ]
+   ],
+   "future": []
   },
   "2009|לבובסקי·נועם": {
    "id": "2009|לבובסקי·נועם",
@@ -34690,22 +34658,6 @@ window.SWIM_DATA = {
      "seconds": 26.57,
      "place": "19",
      "points": 516
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אילת",
-     "startTime": "10:08",
-     "heat": "16",
-     "lane": "5",
-     "seedStr": "00:23.99",
-     "seedSeconds": 23.99
     },
     {
      "date": "2026-11-28",
@@ -34715,13 +34667,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אילת",
-     "startTime": "19:41",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "01:53.32",
-     "seedSeconds": 113.32
+     "timeStr": "01:52.88",
+     "seconds": 112.88,
+     "place": "11",
+     "points": 666
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אילת",
+     "timeStr": "00:24.29",
+     "seconds": 24.29,
+     "place": "13",
+     "points": 549
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אבן·אריאל·חן": {
    "id": "2007|אבן·אריאל·חן",
@@ -39355,22 +39320,6 @@ window.SWIM_DATA = {
      "seconds": 28.57,
      "place": "27",
      "points": 463
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "10:04",
-     "heat": "12",
-     "lane": "8",
-     "seedStr": "00:25.82",
-     "seedSeconds": 25.82
     },
     {
      "date": "2026-11-28",
@@ -39380,11 +39329,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "11:11",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:02.28",
-     "seedSeconds": 62.28
+     "timeStr": "01:02.34",
+     "seconds": 62.34,
+     "place": "32",
+     "points": 465
     },
     {
      "date": "2026-11-28",
@@ -39394,13 +39342,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "17:22",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:04.00",
-     "seedSeconds": 64.0
+     "timeStr": "01:04.67",
+     "seconds": 64.67,
+     "place": "38",
+     "points": 442
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:26.18",
+     "seconds": 26.18,
+     "place": "79",
+     "points": 439
     }
-   ]
+   ],
+   "future": []
   },
   "2009|לביא·שמשי": {
    "id": "2009|לביא·שמשי",
@@ -41420,9 +41381,7 @@ window.SWIM_DATA = {
      "seconds": 156.04,
      "place": "28",
      "points": 456
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -41431,11 +41390,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "11:07",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:07.05",
-     "seedSeconds": 67.05
+     "timeStr": "01:06.87",
+     "seconds": 66.87,
+     "place": "45",
+     "points": 377
     },
     {
      "date": "2026-11-28",
@@ -41445,13 +41403,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "18:08",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:12.35",
-     "seedSeconds": 72.35
+     "timeStr": "01:10.71",
+     "seconds": 70.71,
+     "place": "22",
+     "points": 477
     }
-   ]
+   ],
+   "future": []
   },
   "2009|לוי·ניר": {
    "id": "2009|לוי·ניר",
@@ -44597,22 +44555,6 @@ window.SWIM_DATA = {
      "seconds": 28.5,
      "place": "67",
      "points": 418
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "10:02",
-     "heat": "10",
-     "lane": "7",
-     "seedStr": "00:26.20",
-     "seedSeconds": 26.2
     },
     {
      "date": "2026-11-28",
@@ -44622,13 +44564,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "17:12",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:10.76",
-     "seedSeconds": 70.76
+     "timeStr": "01:04.28",
+     "seconds": 64.28,
+     "place": "36",
+     "points": 450
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "00:25.48",
+     "seconds": 25.48,
+     "place": "52",
+     "points": 476
     }
-   ]
+   ],
+   "future": []
   },
   "2011|איתן·רויטבורג": {
    "id": "2011|איתן·רויטבורג",
@@ -45573,22 +45528,6 @@ window.SWIM_DATA = {
      "seconds": 27.57,
      "place": "42",
      "points": 462
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "11:55",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:27.14",
-     "seedSeconds": 147.14
     },
     {
      "date": "2026-11-28",
@@ -45598,13 +45537,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "19:20",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:09.94",
-     "seedSeconds": 129.94
+     "timeStr": "02:08.03 NMin",
+     "seconds": null,
+     "place": "69",
+     "points": 456
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "02:20.14",
+     "seconds": 140.14,
+     "place": "25",
+     "points": 443
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אריאל·סימקין": {
    "id": "2007|אריאל·סימקין",
@@ -47738,9 +47690,7 @@ window.SWIM_DATA = {
      "seconds": 29.55,
      "place": "52",
      "points": 418
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -47749,11 +47699,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "11:09",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:03.39",
-     "seedSeconds": 63.39
+     "timeStr": "01:02.79",
+     "seconds": 62.79,
+     "place": "34",
+     "points": 456
     },
     {
      "date": "2026-11-28",
@@ -47763,13 +47712,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "17:18",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:06.68",
-     "seedSeconds": 66.68
+     "timeStr": "01:04.86",
+     "seconds": 64.86,
+     "place": "40",
+     "points": 438
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אברהם·גלקמן·מאור": {
    "id": "2011|אברהם·גלקמן·מאור",
@@ -53133,22 +53082,6 @@ window.SWIM_DATA = {
      "seconds": 29.18,
      "place": "78",
      "points": 390
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "10:01",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "00:26.23",
-     "seedSeconds": 26.23
     },
     {
      "date": "2026-11-28",
@@ -53158,13 +53091,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "17:22",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:05.24",
-     "seedSeconds": 65.24
+     "timeStr": "01:03.83",
+     "seconds": 63.83,
+     "place": "34",
+     "points": 460
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "00:25.32",
+     "seconds": 25.32,
+     "place": "45",
+     "points": 485
     }
-   ]
+   ],
+   "future": []
   },
   "2011|קוטיק·קיריל": {
    "id": "2011|קוטיק·קיריל",
@@ -55013,9 +54959,7 @@ window.SWIM_DATA = {
      "seconds": 30.69,
      "place": "103",
      "points": 335
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -55024,13 +54968,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר שבע",
-     "startTime": "11:05",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:07.80",
-     "seedSeconds": 67.8
+     "timeStr": "01:07.34",
+     "seconds": 67.34,
+     "place": "48",
+     "points": 369
     }
-   ]
+   ],
+   "future": []
   },
   "2010|טל·מלמד": {
    "id": "2010|טל·מלמד",
@@ -62726,9 +62670,7 @@ window.SWIM_DATA = {
      "seconds": 30.41,
      "place": "4",
      "points": 571
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -62737,13 +62679,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:01",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:04.02",
-     "seedSeconds": 64.02
+     "timeStr": "01:04.07",
+     "seconds": 64.07,
+     "place": "4",
+     "points": 599
     }
-   ]
+   ],
+   "future": []
   },
   "2008|גוטמן·רות": {
    "id": "2008|גוטמן·רות",
@@ -64570,9 +64512,7 @@ window.SWIM_DATA = {
      "seconds": 30.6,
      "place": "5",
      "points": 560
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -64581,11 +64521,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:01",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:04.82",
-     "seedSeconds": 64.82
+     "timeStr": "01:05.33",
+     "seconds": 65.33,
+     "place": "5",
+     "points": 565
     },
     {
      "date": "2026-11-28",
@@ -64595,13 +64534,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:10",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:08.67",
-     "seedSeconds": 68.67
+     "timeStr": "01:08.80",
+     "seconds": 68.8,
+     "place": "8",
+     "points": 513
     }
-   ]
+   ],
+   "future": []
   },
   "2008|גלבוע·רותם": {
    "id": "2008|גלבוע·רותם",
@@ -67733,9 +67672,7 @@ window.SWIM_DATA = {
      "seconds": 32.26,
      "place": "32",
      "points": 408
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -67744,13 +67681,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:59",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:08.44",
-     "seedSeconds": 68.44
+     "timeStr": "01:11.15",
+     "seconds": 71.15,
+     "place": "21",
+     "points": 437
     }
-   ]
+   ],
+   "future": []
   },
   "2007|זרחין·נטע": {
    "id": "2007|זרחין·נטע",
@@ -69950,9 +69887,7 @@ window.SWIM_DATA = {
      "seconds": 33.97,
      "place": "15",
      "points": 409
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -69961,11 +69896,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:57",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:09.61",
-     "seedSeconds": 69.61
+     "timeStr": "01:12.14",
+     "seconds": 72.14,
+     "place": "26",
+     "points": 419
     },
     {
      "date": "2026-11-28",
@@ -69975,13 +69909,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "19:02",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:19.93",
-     "seedSeconds": 139.93
+     "timeStr": "02:21.14 NMin",
+     "seconds": null,
+     "place": "32",
+     "points": 477
     }
-   ]
+   ],
+   "future": []
   },
   "2009|מיקה·קוגן": {
    "id": "2009|מיקה·קוגן",
@@ -71366,22 +71300,6 @@ window.SWIM_DATA = {
      "seconds": 298.63,
      "place": "2",
      "points": 458
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:45",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "00:30.07",
-     "seedSeconds": 30.07
     },
     {
      "date": "2026-11-28",
@@ -71391,11 +71309,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:13.73",
+     "seconds": 73.73,
+     "place": "22",
+     "points": 417
     },
     {
      "date": "2026-11-28",
@@ -71405,13 +71322,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "19:05",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "02:18.13",
-     "seedSeconds": 138.13
+     "timeStr": "02:20.36 NMin",
+     "seconds": null,
+     "place": "31",
+     "points": 485
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:29.48",
+     "seconds": 29.48,
+     "place": "34",
+     "points": 464
     }
-   ]
+   ],
+   "future": []
   },
   "2009|ארגז·שי": {
    "id": "2009|ארגז·שי",
@@ -73069,9 +72999,7 @@ window.SWIM_DATA = {
      "seconds": 158.84,
      "place": "19",
      "points": 410
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -73080,11 +73008,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:57",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:12.17",
-     "seedSeconds": 72.17
+     "timeStr": "01:14.37",
+     "seconds": 74.37,
+     "place": "30",
+     "points": 383
     },
     {
      "date": "2026-11-28",
@@ -73094,13 +73021,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "19:02",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "02:20.90",
-     "seedSeconds": 140.9
+     "timeStr": "02:22.87 NMin",
+     "seconds": null,
+     "place": "34",
+     "points": 460
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אופק·יעקובוביץ": {
    "id": "2007|אופק·יעקובוביץ",
@@ -74511,9 +74438,7 @@ window.SWIM_DATA = {
      "seconds": 150.64,
      "place": "10",
      "points": 481
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -74522,11 +74447,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:55",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:13.83",
-     "seedSeconds": 73.83
+     "timeStr": "01:11.59",
+     "seconds": 71.59,
+     "place": "22",
+     "points": 429
     },
     {
      "date": "2026-11-28",
@@ -74536,13 +74460,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:05",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "02:19.42",
-     "seedSeconds": 139.42
+     "timeStr": "02:15.84",
+     "seconds": 135.84,
+     "place": "26",
+     "points": 535
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלין·נחום": {
    "id": "2011|אלין·נחום",
@@ -75460,22 +75384,6 @@ window.SWIM_DATA = {
      "seconds": 34.86,
      "place": "20",
      "points": 379
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:42",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "00:31.69",
-     "seedSeconds": 31.69
     },
     {
      "date": "2026-11-28",
@@ -75485,13 +75393,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:55",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:12.92",
-     "seedSeconds": 72.92
+     "timeStr": "01:15.32",
+     "seconds": 75.32,
+     "place": "31",
+     "points": 368
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:30.93",
+     "seconds": 30.93,
+     "place": "52",
+     "points": 402
     }
-   ]
+   ],
+   "future": []
   },
   "2007|ויינטרוב·חזן·ליה": {
    "id": "2007|ויינטרוב·חזן·ליה",
@@ -76913,22 +76834,6 @@ window.SWIM_DATA = {
      "seconds": 161.71,
      "place": "4",
      "points": 388
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:46",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "00:29.95",
-     "seedSeconds": 29.95
     },
     {
      "date": "2026-11-28",
@@ -76938,11 +76843,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:14.12",
+     "seconds": 74.12,
+     "place": "26",
+     "points": 411
     },
     {
      "date": "2026-11-28",
@@ -76952,13 +76856,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "19:08",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "02:15.48",
-     "seedSeconds": 135.48
+     "timeStr": "02:17.16",
+     "seconds": 137.16,
+     "place": "29",
+     "points": 520
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:29.56",
+     "seconds": 29.56,
+     "place": "35",
+     "points": 460
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אוקון·מאיה": {
    "id": "2009|אוקון·מאיה",
@@ -78237,9 +78154,7 @@ window.SWIM_DATA = {
      "seconds": 33.83,
      "place": "47",
      "points": 354
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -78248,13 +78163,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "09:45",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "00:30.00",
-     "seedSeconds": 30.0
+     "timeStr": "00:31.80",
+     "seconds": 31.8,
+     "place": "58",
+     "points": 370
     }
-   ]
+   ],
+   "future": []
   },
   "2009|ארנר·מירב·רוני": {
    "id": "2009|ארנר·מירב·רוני",
@@ -78939,22 +78854,6 @@ window.SWIM_DATA = {
      "seconds": 37.16,
      "place": "3",
      "points": 444
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:45",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "00:29.98",
-     "seedSeconds": 29.98
     },
     {
      "date": "2026-11-28",
@@ -78964,13 +78863,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "17:58",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "01:30.15",
-     "seedSeconds": 90.15
+     "timeStr": "01:23.94",
+     "seconds": 83.94,
+     "place": "17",
+     "points": 410
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:30.66",
+     "seconds": 30.66,
+     "place": "47",
+     "points": 412
     }
-   ]
+   ],
+   "future": []
   },
   "2011|נועה·סילברסטין": {
    "id": "2011|נועה·סילברסטין",
@@ -79616,9 +79528,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "23",
      "points": 320
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -79627,13 +79537,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:02",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "02:24.13",
-     "seedSeconds": 144.13
+     "timeStr": "02:23.31 NMin",
+     "seconds": null,
+     "place": "35",
+     "points": 456
     }
-   ]
+   ],
+   "future": []
   },
   "2011|הכהן·חיים·עמית": {
    "id": "2011|הכהן·חיים·עמית",
@@ -80992,9 +80902,7 @@ window.SWIM_DATA = {
      "seconds": 32.59,
      "place": "33",
      "points": 396
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -81003,13 +80911,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:49",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:28.42",
-     "seedSeconds": 28.42
+     "timeStr": "00:28.83",
+     "seconds": 28.83,
+     "place": "22",
+     "points": 496
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אמילי·קוקלינסקי": {
    "id": "2011|אמילי·קוקלינסקי",
@@ -83508,9 +83416,7 @@ window.SWIM_DATA = {
      "seconds": 26.92,
      "place": "11",
      "points": 554
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -83519,11 +83425,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:17",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "00:57.12",
-     "seedSeconds": 57.12
+     "timeStr": "00:56.67",
+     "seconds": 56.67,
+     "place": "6",
+     "points": 620
     },
     {
      "date": "2026-11-28",
@@ -83533,13 +83438,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:38",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "01:55.48",
-     "seedSeconds": 115.48
+     "timeStr": "01:54.78",
+     "seconds": 114.78,
+     "place": "16",
+     "points": 634
     }
-   ]
+   ],
+   "future": []
   },
   "2007|גרובמן·ערן": {
    "id": "2007|גרובמן·ערן",
@@ -85908,22 +85813,6 @@ window.SWIM_DATA = {
      "seconds": 50.95,
      "place": "9",
      "points": 681
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "10:09",
-     "heat": "17",
-     "lane": "7",
-     "seedStr": "00:23.73",
-     "seedSeconds": 23.73
     },
     {
      "date": "2026-11-28",
@@ -85933,13 +85822,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "19:41",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "01:51.93",
-     "seedSeconds": 111.93
+     "timeStr": "01:55.48",
+     "seconds": 115.48,
+     "place": "20",
+     "points": 622
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:23.87",
+     "seconds": 23.87,
+     "place": "10",
+     "points": 579
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אבו·חרש·ראזי": {
    "id": "2008|אבו·חרש·ראזי",
@@ -86897,9 +86799,7 @@ window.SWIM_DATA = {
      "seconds": 27.41,
      "place": "16",
      "points": 524
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -86908,11 +86808,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:13",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:59.77",
-     "seedSeconds": 59.77
+     "timeStr": "00:58.78",
+     "seconds": 58.78,
+     "place": "12",
+     "points": 555
     },
     {
      "date": "2026-11-28",
@@ -86922,13 +86821,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:26",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "01:01.71",
-     "seedSeconds": 61.71
+     "timeStr": "01:00.63",
+     "seconds": 60.63,
+     "place": "14",
+     "points": 536
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אפשטיין·מתן": {
    "id": "2009|אפשטיין·מתן",
@@ -88042,9 +87941,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "59",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -88053,13 +87950,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:11",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:00.32",
-     "seedSeconds": 60.32
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "54",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2007|הרצקה·יהלי": {
    "id": "2007|הרצקה·יהלי",
@@ -89327,9 +89224,7 @@ window.SWIM_DATA = {
      "seconds": 28.02,
      "place": "20",
      "points": 491
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -89338,13 +89233,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:15",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "00:58.67",
-     "seedSeconds": 58.67
+     "timeStr": "00:59.55",
+     "seconds": 59.55,
+     "place": "20",
+     "points": 534
     }
-   ]
+   ],
+   "future": []
   },
   "2007|גפי·רפאל": {
    "id": "2007|גפי·רפאל",
@@ -91676,9 +91571,7 @@ window.SWIM_DATA = {
      "seconds": 127.96,
      "place": "11",
      "points": 562
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -91687,11 +91580,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "11:13",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:00.01",
-     "seedSeconds": 60.01
+     "timeStr": "00:59.02",
+     "seconds": 59.02,
+     "place": "15",
+     "points": 549
     },
     {
      "date": "2026-11-28",
@@ -91701,13 +91593,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "19:35",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "01:57.88",
-     "seedSeconds": 117.88
+     "timeStr": "01:57.14",
+     "seconds": 117.14,
+     "place": "23",
+     "points": 596
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אבישי·אברהם·דורון": {
    "id": "2010|אבישי·אברהם·דורון",
@@ -92834,9 +92726,7 @@ window.SWIM_DATA = {
      "seconds": 28.41,
      "place": "25",
      "points": 471
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -92845,11 +92735,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:15",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "00:58.68",
-     "seedSeconds": 58.68
+     "timeStr": "00:58.99",
+     "seconds": 58.99,
+     "place": "13",
+     "points": 549
     },
     {
      "date": "2026-11-28",
@@ -92859,13 +92748,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:32",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:59.24",
-     "seedSeconds": 119.24
+     "timeStr": "02:00.89",
+     "seconds": 120.89,
+     "place": "46",
+     "points": 542
     }
-   ]
+   ],
+   "future": []
   },
   "2009|ליובומסקי·שון": {
    "id": "2009|ליובומסקי·שון",
@@ -96987,9 +96876,7 @@ window.SWIM_DATA = {
      "seconds": 27.49,
      "place": "17",
      "points": 520
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -96998,11 +96885,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:13",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:00.10",
-     "seedSeconds": 60.1
+     "timeStr": "00:59.75",
+     "seconds": 59.75,
+     "place": "22",
+     "points": 529
     },
     {
      "date": "2026-11-28",
@@ -97012,11 +96898,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:24",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "01:03.26",
-     "seedSeconds": 63.26
+     "timeStr": "01:01.35",
+     "seconds": 61.35,
+     "place": "17",
+     "points": 518
     },
     {
      "date": "2026-11-28",
@@ -97026,13 +96911,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:20",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:11.16",
-     "seedSeconds": 131.16
+     "timeStr": "01:59.26",
+     "seconds": 119.26,
+     "place": "31",
+     "points": 565
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דניאל·קרמינסקי": {
    "id": "2010|דניאל·קרמינסקי",
@@ -97873,9 +97758,7 @@ window.SWIM_DATA = {
      "seconds": 28.14,
      "place": "23",
      "points": 485
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -97884,11 +97767,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:13",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:59.35",
-     "seedSeconds": 59.35
+     "timeStr": "00:59.05",
+     "seconds": 59.05,
+     "place": "16",
+     "points": 548
     },
     {
      "date": "2026-11-28",
@@ -97898,13 +97780,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:29",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "02:03.07",
-     "seedSeconds": 123.07
+     "timeStr": "02:01.45",
+     "seconds": 121.45,
+     "place": "49",
+     "points": 535
     }
-   ]
+   ],
+   "future": []
   },
   "2010|יונתן·סטרימובסקי": {
    "id": "2010|יונתן·סטרימובסקי",
@@ -98901,22 +98783,6 @@ window.SWIM_DATA = {
      "seconds": 25.74,
      "place": "9",
      "points": 568
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:09",
-     "heat": "17",
-     "lane": "6",
-     "seedStr": "00:23.62",
-     "seedSeconds": 23.62
     },
     {
      "date": "2026-11-28",
@@ -98926,13 +98792,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:28",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "01:00.49",
-     "seedSeconds": 60.49
+     "timeStr": "00:59.91",
+     "seconds": 59.91,
+     "place": "11",
+     "points": 556
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:23.56",
+     "seconds": 23.56,
+     "place": "7",
+     "points": 602
     }
-   ]
+   ],
+   "future": []
   },
   "2010|חן·שקד": {
    "id": "2010|חן·שקד",
@@ -101975,22 +101854,6 @@ window.SWIM_DATA = {
      "seconds": 29.63,
      "place": "38",
      "points": 415
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:55",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "00:28.22",
-     "seedSeconds": 28.22
     },
     {
      "date": "2026-11-28",
@@ -102000,13 +101863,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:07",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:05.24",
-     "seedSeconds": 65.24
+     "timeStr": "01:07.50",
+     "seconds": 67.5,
+     "place": "49",
+     "points": 367
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:26.15",
+     "seconds": 26.15,
+     "place": "77",
+     "points": 440
     }
-   ]
+   ],
+   "future": []
   },
   "2010|יהונתן·נחום": {
    "id": "2010|יהונתן·נחום",
@@ -104726,9 +104602,7 @@ window.SWIM_DATA = {
      "seconds": 57.62,
      "place": "91",
      "points": 471
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -104737,13 +104611,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ירושלים",
-     "startTime": "09:54",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:26.30",
-     "seedSeconds": 26.3
+     "timeStr": "00:26.03",
+     "seconds": 26.03,
+     "place": "71",
+     "points": 446
     }
-   ]
+   ],
+   "future": []
   },
   "2010|טל·פשצ'נקו": {
    "id": "2010|טל·פשצ'נקו",
@@ -105233,9 +105107,7 @@ window.SWIM_DATA = {
      "seconds": 62.98,
      "place": "24",
      "points": 360
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -105244,13 +105116,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "09:56",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "00:27.70",
-     "seedSeconds": 27.7
+     "timeStr": "00:28.27",
+     "seconds": 28.27,
+     "place": "118",
+     "points": 348
     }
-   ]
+   ],
+   "future": []
   },
   "2009|גוטגליק·יואב": {
    "id": "2009|גוטגליק·יואב",
@@ -110974,22 +110846,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "14",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "17:10",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:07.25",
-     "seedSeconds": 67.25
     },
     {
      "date": "2026-11-28",
@@ -110999,13 +110855,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:02",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:12.79",
-     "seedSeconds": 72.79
+     "timeStr": "01:13.09",
+     "seconds": 73.09,
+     "place": "3",
+     "points": 621
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "01:06.65",
+     "seconds": 66.65,
+     "place": "2",
+     "points": 565
     }
-   ]
+   ],
+   "future": []
   },
   "2008|יובל·פרלמן": {
    "id": "2008|יובל·פרלמן",
@@ -114243,9 +114112,7 @@ window.SWIM_DATA = {
      "seconds": 34.36,
      "place": "49",
      "points": 338
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -114254,13 +114121,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:00",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:18.28",
-     "seedSeconds": 78.28
+     "timeStr": "01:20.80",
+     "seconds": 80.8,
+     "place": "11",
+     "points": 459
     }
-   ]
+   ],
+   "future": []
   },
   "2009|בנצור·תמר": {
    "id": "2009|בנצור·תמר",
@@ -115684,36 +115551,6 @@ window.SWIM_DATA = {
      "seconds": 184.45,
      "place": "3",
      "points": 370
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:48",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "00:29.16",
-     "seedSeconds": 29.16
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "17:04",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:13.90",
-     "seedSeconds": 73.9
     },
     {
      "date": "2026-11-28",
@@ -115723,13 +115560,39 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "18:00",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:19.04",
-     "seedSeconds": 79.04
+     "timeStr": "01:24.64",
+     "seconds": 84.64,
+     "place": "18",
+     "points": 399
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "01:15.41",
+     "seconds": 75.41,
+     "place": "32",
+     "points": 390
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:30.16",
+     "seconds": 30.16,
+     "place": "42",
+     "points": 433
     }
-   ]
+   ],
+   "future": []
   },
   "2009|ירדן·סדן": {
    "id": "2009|ירדן·סדן",
@@ -118709,22 +118572,6 @@ window.SWIM_DATA = {
      "seconds": 331.85,
      "place": "10",
      "points": 456
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:38.77",
-     "seedSeconds": 158.77
     },
     {
      "date": "2026-11-28",
@@ -118734,13 +118581,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:11.41",
-     "seedSeconds": 71.41
+     "timeStr": "01:12.33",
+     "seconds": 72.33,
+     "place": "18",
+     "points": 442
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "02:38.22",
+     "seconds": 158.22,
+     "place": "10",
+     "points": 428
     }
-   ]
+   ],
+   "future": []
   },
   "2010|הולינגר·מאיה": {
    "id": "2010|הולינגר·מאיה",
@@ -120513,9 +120373,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "29",
      "points": 249
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -120524,13 +120382,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:58",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:28.02",
-     "seedSeconds": 88.02
+     "timeStr": "01:30.88",
+     "seconds": 90.88,
+     "place": "23",
+     "points": 323
     }
-   ]
+   ],
+   "future": []
   },
   "2010|נועה·עדן·צוקרמן": {
    "id": "2010|נועה·עדן·צוקרמן",
@@ -121072,9 +120930,7 @@ window.SWIM_DATA = {
      "seconds": 41.37,
      "place": "27",
      "points": 322
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -121083,13 +120939,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:58",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "01:32.39",
-     "seedSeconds": 92.39
+     "timeStr": "01:30.24",
+     "seconds": 90.24,
+     "place": "22",
+     "points": 330
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אורי·יובל": {
    "id": "2011|אורי·יובל",
@@ -122112,22 +121968,6 @@ window.SWIM_DATA = {
      "seconds": 178.64,
      "place": "18",
      "points": 408
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "09:43",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "00:31.06",
-     "seedSeconds": 31.06
     },
     {
      "date": "2026-11-28",
@@ -122137,13 +121977,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:53",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:35.21",
-     "seedSeconds": 95.21
+     "timeStr": "01:21.09 NMin",
+     "seconds": null,
+     "place": "34",
+     "points": 295
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:31.52",
+     "seconds": 31.52,
+     "place": "56",
+     "points": 379
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אוקון·נוגה": {
    "id": "2011|אוקון·נוגה",
@@ -124553,22 +124406,6 @@ window.SWIM_DATA = {
      "seconds": 134.56,
      "place": "2",
      "points": 712
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "17:30",
-     "heat": "10",
-     "lane": "7",
-     "seedStr": "00:58.80",
-     "seedSeconds": 58.8
     },
     {
      "date": "2026-11-28",
@@ -124578,13 +124415,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:14",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:01.09",
-     "seedSeconds": 61.09
+     "timeStr": "01:02.27",
+     "seconds": 62.27,
+     "place": "2",
+     "points": 699
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:58.12",
+     "seconds": 58.12,
+     "place": "3",
+     "points": 609
     }
-   ]
+   ],
+   "future": []
   },
   "2002|וייסבורג·שמואל": {
    "id": "2002|וייסבורג·שמואל",
@@ -125827,9 +125677,7 @@ window.SWIM_DATA = {
      "seconds": 24.91,
      "place": "5",
      "points": 626
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -125838,13 +125686,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:09",
-     "heat": "18",
-     "lane": "4",
-     "seedStr": "00:22.47",
-     "seedSeconds": 22.47
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2001|הרפז·רועי": {
    "id": "2001|הרפז·רועי",
@@ -127073,22 +126921,6 @@ window.SWIM_DATA = {
      "seconds": 28.62,
      "place": "28",
      "points": 461
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:06",
-     "heat": "14",
-     "lane": "8",
-     "seedStr": "00:25.13",
-     "seedSeconds": 25.13
     },
     {
      "date": "2026-11-28",
@@ -127098,13 +126930,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:12",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:04.42",
-     "seedSeconds": 64.42
+     "timeStr": "01:06.56",
+     "seconds": 66.56,
+     "place": "13",
+     "points": 572
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:25.44",
+     "seconds": 25.44,
+     "place": "48",
+     "points": 478
     }
-   ]
+   ],
+   "future": []
   },
   "2005|פלג·שמואלי": {
    "id": "2005|פלג·שמואלי",
@@ -128307,22 +128152,6 @@ window.SWIM_DATA = {
      "seconds": 140.22,
      "place": "8",
      "points": 629
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:07",
-     "heat": "15",
-     "lane": "4",
-     "seedStr": "00:24.34",
-     "seedSeconds": 24.34
     },
     {
      "date": "2026-11-28",
@@ -128332,13 +128161,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:12",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:04.79",
-     "seedSeconds": 64.79
+     "timeStr": "01:04.31",
+     "seconds": 64.31,
+     "place": "7",
+     "points": 635
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:24.63",
+     "seconds": 24.63,
+     "place": "23",
+     "points": 527
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אשקר·סוהיל": {
    "id": "2008|אשקר·סוהיל",
@@ -129257,36 +129099,6 @@ window.SWIM_DATA = {
      "seconds": 142.62,
      "place": "11",
      "points": 598
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "10:05",
-     "heat": "13",
-     "lane": "1",
-     "seedStr": "00:25.55",
-     "seedSeconds": 25.55
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "17:28",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "01:00.76",
-     "seedSeconds": 60.76
     },
     {
      "date": "2026-11-28",
@@ -129296,13 +129108,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:14",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:03.89",
-     "seedSeconds": 63.89
+     "timeStr": "01:05.54",
+     "seconds": 65.54,
+     "place": "10",
+     "points": 600
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:59.07",
+     "seconds": 59.07,
+     "place": "6",
+     "points": 580
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:25.20",
+     "seconds": 25.2,
+     "place": "41",
+     "points": 492
     }
-   ]
+   ],
+   "future": []
   },
   "2010|זילברברג·רון": {
    "id": "2010|זילברברג·רון",
@@ -131479,22 +131317,6 @@ window.SWIM_DATA = {
      "seconds": 27.82,
      "place": "48",
      "points": 450
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "10:04",
-     "heat": "12",
-     "lane": "6",
-     "seedStr": "00:25.73",
-     "seedSeconds": 25.73
     },
     {
      "date": "2026-11-28",
@@ -131504,13 +131326,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:12",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:06.07",
-     "seedSeconds": 66.07
+     "timeStr": "01:07.36",
+     "seconds": 67.36,
+     "place": "14",
+     "points": 552
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:25.86",
+     "seconds": 25.86,
+     "place": "67",
+     "points": 455
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אדר·מושקוביץ": {
    "id": "2008|אדר·מושקוביץ",
@@ -133424,22 +133259,6 @@ window.SWIM_DATA = {
      "seconds": 277.87,
      "place": "9",
      "points": 603
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "12:02",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "02:12.18",
-     "seedSeconds": 132.18
     },
     {
      "date": "2026-11-28",
@@ -133449,13 +133268,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "17:26",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "01:02.02",
-     "seedSeconds": 62.02
+     "timeStr": "01:00.47",
+     "seconds": 60.47,
+     "place": "12",
+     "points": 541
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "02:11.20",
+     "seconds": 131.2,
+     "place": "15",
+     "points": 540
     }
-   ]
+   ],
+   "future": []
   },
   "2010|מתן·פולג": {
    "id": "2010|מתן·פולג",
@@ -134530,22 +134362,6 @@ window.SWIM_DATA = {
      "seconds": 150.39,
      "place": "20",
      "points": 510
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "12:02",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:08.39",
-     "seedSeconds": 128.39
     },
     {
      "date": "2026-11-28",
@@ -134555,13 +134371,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "18:10",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:10.03",
-     "seedSeconds": 70.03
+     "timeStr": "01:10.37",
+     "seconds": 70.37,
+     "place": "21",
+     "points": 484
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "02:10.62",
+     "seconds": 130.62,
+     "place": "14",
+     "points": 547
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אבו·בן·ינאי·קוגן": {
    "id": "2010|אבו·בן·ינאי·קוגן",
@@ -135480,22 +135309,6 @@ window.SWIM_DATA = {
      "seconds": 27.51,
      "place": "39",
      "points": 465
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "17:24",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "01:03.52",
-     "seedSeconds": 63.52
     },
     {
      "date": "2026-11-28",
@@ -135505,13 +135318,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:12",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:07.02",
-     "seedSeconds": 67.02
+     "timeStr": "01:07.73",
+     "seconds": 67.73,
+     "place": "16",
+     "points": 543
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:02.44",
+     "seconds": 62.44,
+     "place": "24",
+     "points": 491
     }
-   ]
+   ],
+   "future": []
   },
   "2010|גלעד·הולנד": {
    "id": "2010|גלעד·הולנד",
@@ -137271,9 +137097,7 @@ window.SWIM_DATA = {
      "seconds": 28.65,
      "place": "71",
      "points": 412
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -137282,13 +137106,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:03",
-     "heat": "11",
-     "lane": "8",
-     "seedStr": "00:26.01",
-     "seedSeconds": 26.01
+     "timeStr": "00:26.55",
+     "seconds": 26.55,
+     "place": "85",
+     "points": 421
     }
-   ]
+   ],
+   "future": []
   },
   "2006|לוינסון·עודד": {
    "id": "2006|לוינסון·עודד",
@@ -138270,22 +138094,6 @@ window.SWIM_DATA = {
      "seconds": 27.67,
      "place": "45",
      "points": 457
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "11:58",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "02:19.90",
-     "seedSeconds": 139.9
     },
     {
      "date": "2026-11-28",
@@ -138295,13 +138103,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:24",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "01:03.98",
-     "seedSeconds": 63.98
+     "timeStr": "01:02.39",
+     "seconds": 62.39,
+     "place": "23",
+     "points": 492
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "34",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אלון·סגל": {
    "id": "2007|אלון·סגל",
@@ -141236,9 +141057,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "113",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -141247,13 +141066,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:38",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "01:55.22",
-     "seedSeconds": 115.22
+     "timeStr": "01:54.87",
+     "seconds": 114.87,
+     "place": "17",
+     "points": 632
     }
-   ]
+   ],
+   "future": []
   },
   "2010|ברובנדר·עידן": {
    "id": "2010|ברובנדר·עידן",
@@ -143702,36 +143521,6 @@ window.SWIM_DATA = {
      "seconds": 58.76,
      "place": "101",
      "points": 444
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:03",
-     "heat": "11",
-     "lane": "5",
-     "seedStr": "00:25.90",
-     "seedSeconds": 25.9
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "17:14",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:09.10",
-     "seedSeconds": 69.1
     },
     {
      "date": "2026-11-28",
@@ -143741,13 +143530,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:06",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:16.01",
-     "seedSeconds": 76.01
+     "timeStr": "01:11.50",
+     "seconds": 71.5,
+     "place": "28",
+     "points": 462
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DQ / SW 9.4",
+     "seconds": null,
+     "place": "74",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:26.12",
+     "seconds": 26.12,
+     "place": "75",
+     "points": 442
     }
-   ]
+   ],
+   "future": []
   },
   "2007|איתן·וייצל": {
    "id": "2007|איתן·וייצל",
@@ -146312,22 +146127,6 @@ window.SWIM_DATA = {
      "seconds": 29.53,
      "place": "6",
      "points": 532
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "09:52",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "00:25.41",
-     "seedSeconds": 25.41
     },
     {
      "date": "2026-11-28",
@@ -146337,11 +146136,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "11:01",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:05.99",
-     "seedSeconds": 65.99
+     "timeStr": "01:08.10",
+     "seconds": 68.1,
+     "place": "12",
+     "points": 499
     },
     {
      "date": "2026-11-28",
@@ -146351,13 +146149,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:11",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:08.49",
-     "seedSeconds": 128.49
+     "timeStr": "02:11.40",
+     "seconds": 131.4,
+     "place": "17",
+     "points": 591
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:26.63",
+     "seconds": 26.63,
+     "place": "1",
+     "points": 630
     }
-   ]
+   ],
+   "future": []
   },
   "2009|טומי·ליטאי": {
    "id": "2009|טומי·ליטאי",
@@ -148145,9 +147956,7 @@ window.SWIM_DATA = {
      "seconds": 29.83,
      "place": "10",
      "points": 516
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -148156,13 +147965,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:10",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:06.90",
-     "seedSeconds": 66.9
+     "timeStr": "01:06.80",
+     "seconds": 66.8,
+     "place": "3",
+     "points": 561
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אלה·דנקוביץ": {
    "id": "2008|אלה·דנקוביץ",
@@ -150016,9 +149825,7 @@ window.SWIM_DATA = {
      "seconds": 301.69,
      "place": "2",
      "points": 607
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -150027,13 +149834,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:48",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "02:19.64",
-     "seedSeconds": 139.64
+     "timeStr": "02:21.33",
+     "seconds": 141.33,
+     "place": "3",
+     "points": 601
     }
-   ]
+   ],
+   "future": []
   },
   "2007|מנה·רעות": {
    "id": "2007|מנה·רעות",
@@ -151600,9 +151407,7 @@ window.SWIM_DATA = {
      "seconds": 306.65,
      "place": "3",
      "points": 578
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -151611,13 +151416,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "18:02",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:11.61",
-     "seedSeconds": 71.61
+     "timeStr": "01:13.01",
+     "seconds": 73.01,
+     "place": "2",
+     "points": 623
     }
-   ]
+   ],
+   "future": []
   },
   "2009|ליאן·נידרהופר": {
    "id": "2009|ליאן·נידרהופר",
@@ -158397,9 +158202,7 @@ window.SWIM_DATA = {
      "seconds": 167.51,
      "place": "10",
      "points": 494
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -158408,11 +158211,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:02",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:16.56",
-     "seedSeconds": 76.56
+     "timeStr": "01:17.07",
+     "seconds": 77.07,
+     "place": "8",
+     "points": 529
     },
     {
      "date": "2026-11-28",
@@ -158422,13 +158224,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:08",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "02:14.29",
-     "seedSeconds": 134.29
+     "timeStr": "02:13.33",
+     "seconds": 133.33,
+     "place": "18",
+     "points": 566
     }
-   ]
+   ],
+   "future": []
   },
   "2009|יקטרינה·שודרנקו": {
    "id": "2009|יקטרינה·שודרנקו",
@@ -160232,22 +160034,6 @@ window.SWIM_DATA = {
      "seconds": 28.79,
      "place": "3",
      "points": 574
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:52",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "00:26.68",
-     "seedSeconds": 26.68
     },
     {
      "date": "2026-11-28",
@@ -160257,13 +160043,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:14",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "02:04.09",
-     "seedSeconds": 124.09
+     "timeStr": "02:06.06",
+     "seconds": 126.06,
+     "place": "6",
+     "points": 670
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:27.29",
+     "seconds": 27.29,
+     "place": "4",
+     "points": 585
     }
-   ]
+   ],
+   "future": []
   },
   "2010|עדן·פרוצנקו": {
    "id": "2010|עדן·פרוצנקו",
@@ -161573,9 +161372,7 @@ window.SWIM_DATA = {
      "seconds": 307.64,
      "place": "4",
      "points": 572
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -161584,13 +161381,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:14",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "02:07.02",
-     "seedSeconds": 127.02
+     "timeStr": "02:04.64",
+     "seconds": 124.64,
+     "place": "3",
+     "points": 693
     }
-   ]
+   ],
+   "future": []
   },
   "2010|ליזה·קרסיוב": {
    "id": "2010|ליזה·קרסיוב",
@@ -171417,22 +171214,6 @@ window.SWIM_DATA = {
      "seconds": 29.78,
      "place": "9",
      "points": 519
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "09:51",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "00:27.89",
-     "seedSeconds": 27.89
     },
     {
      "date": "2026-11-28",
@@ -171442,13 +171223,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:12.98",
-     "seedSeconds": 72.98
+     "timeStr": "01:13.92",
+     "seconds": 73.92,
+     "place": "25",
+     "points": 414
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:28.81",
+     "seconds": 28.81,
+     "place": "21",
+     "points": 497
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלונה·שטיינפלד": {
    "id": "2011|אלונה·שטיינפלד",
@@ -173367,22 +173161,6 @@ window.SWIM_DATA = {
      "seconds": 164.49,
      "place": "5",
      "points": 522
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:11.17",
-     "seedSeconds": 71.17
     },
     {
      "date": "2026-11-28",
@@ -173392,13 +173170,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:02",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:16.10",
-     "seedSeconds": 76.1
+     "timeStr": "01:15.03",
+     "seconds": 75.03,
+     "place": "5",
+     "points": 574
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "01:11.94",
+     "seconds": 71.94,
+     "place": "16",
+     "points": 449
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אדיר·שחף": {
    "id": "2011|אדיר·שחף",
@@ -174344,9 +174135,7 @@ window.SWIM_DATA = {
      "seconds": 287.28,
      "place": "1",
      "points": 514
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -174355,13 +174144,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "19:05",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:17.13",
-     "seedSeconds": 137.13
+     "timeStr": "02:16.99",
+     "seconds": 136.99,
+     "place": "28",
+     "points": 522
     }
-   ]
+   ],
+   "future": []
   },
   "2009|מקליס·נטלי·שרה": {
    "id": "2009|מקליס·נטלי·שרה",
@@ -175216,9 +175005,7 @@ window.SWIM_DATA = {
      "seconds": 1067.06,
      "place": "4",
      "points": 616
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -175227,13 +175014,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "19:08",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "02:12.11",
-     "seedSeconds": 132.11
+     "timeStr": "02:10.55",
+     "seconds": 130.55,
+     "place": "14",
+     "points": 603
     }
-   ]
+   ],
+   "future": []
   },
   "2011|לאורה·ספיר": {
    "id": "2011|לאורה·ספיר",
@@ -177667,22 +177454,6 @@ window.SWIM_DATA = {
      "seconds": 31.66,
      "place": "6",
      "points": 374
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל פתח תקווה",
-     "startTime": "09:46",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "00:29.81",
-     "seedSeconds": 29.81
     },
     {
      "date": "2026-11-28",
@@ -177692,13 +177463,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל פתח תקווה",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:18.21",
-     "seedSeconds": 78.21
+     "timeStr": "01:19.76 NMin",
+     "seconds": null,
+     "place": "37",
+     "points": 329
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל פתח תקווה",
+     "timeStr": "00:30.81",
+     "seconds": 30.81,
+     "place": "50",
+     "points": 406
     }
-   ]
+   ],
+   "future": []
   },
   "2011|עלמה·רם": {
    "id": "2011|עלמה·רם",
@@ -187095,22 +186879,6 @@ window.SWIM_DATA = {
      "seconds": 30.53,
      "place": "15",
      "points": 482
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:52",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "00:27.06",
-     "seedSeconds": 27.06
     },
     {
      "date": "2026-11-28",
@@ -187120,13 +186888,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:14",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "02:08.24",
-     "seedSeconds": 128.24
+     "timeStr": "02:10.12",
+     "seconds": 130.12,
+     "place": "13",
+     "points": 609
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:27.56",
+     "seconds": 27.56,
+     "place": "6",
+     "points": 568
     }
-   ]
+   ],
+   "future": []
   },
   "2005|חי·ניר": {
    "id": "2005|חי·ניר",
@@ -192197,9 +191978,7 @@ window.SWIM_DATA = {
      "seconds": 119.87,
      "place": "2",
      "points": 684
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -192208,11 +191987,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "11:17",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "00:55.71",
-     "seedSeconds": 55.71
+     "timeStr": "00:55.46",
+     "seconds": 55.46,
+     "place": "4",
+     "points": 661
     },
     {
      "date": "2026-11-28",
@@ -192222,13 +192000,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:44",
-     "heat": "10",
-     "lane": "6",
-     "seedStr": "01:49.03",
-     "seedSeconds": 109.03
+     "timeStr": "01:52.15",
+     "seconds": 112.15,
+     "place": "8",
+     "points": 679
     }
-   ]
+   ],
+   "future": []
   },
   "2005|בוט·מרק": {
    "id": "2005|בוט·מרק",
@@ -197011,22 +196789,6 @@ window.SWIM_DATA = {
      "seconds": 25.34,
      "place": "7",
      "points": 595
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:09",
-     "heat": "18",
-     "lane": "5",
-     "seedStr": "00:22.63",
-     "seedSeconds": 22.63
     },
     {
      "date": "2026-11-28",
@@ -197036,13 +196798,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:44",
-     "heat": "10",
-     "lane": "3",
-     "seedStr": "01:48.73",
-     "seedSeconds": 108.73
+     "timeStr": "01:50.49",
+     "seconds": 110.49,
+     "place": "3",
+     "points": 710
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:23.21",
+     "seconds": 23.21,
+     "place": "2",
+     "points": 630
     }
-   ]
+   ],
+   "future": []
   },
   "2007|נובוסד·נתנאל": {
    "id": "2007|נובוסד·נתנאל",
@@ -199374,22 +199149,6 @@ window.SWIM_DATA = {
      "seconds": 234.65,
      "place": "2",
      "points": 740
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל בת ים",
-     "startTime": "12:05",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "02:01.10",
-     "seedSeconds": 121.1
     },
     {
      "date": "2026-11-28",
@@ -199399,13 +199158,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל בת ים",
-     "startTime": "19:44",
-     "heat": "10",
-     "lane": "5",
-     "seedStr": "01:48.71",
-     "seedSeconds": 108.71
+     "timeStr": "01:47.51",
+     "seconds": 107.51,
+     "place": "1",
+     "points": 771
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל בת ים",
+     "timeStr": "02:02.28",
+     "seconds": 122.28,
+     "place": "4",
+     "points": 667
     }
-   ]
+   ],
+   "future": []
   },
   "2007|מרק·קובדלו": {
    "id": "2007|מרק·קובדלו",
@@ -202255,9 +202027,7 @@ window.SWIM_DATA = {
      "seconds": 24.36,
      "place": "2",
      "points": 670
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -202266,11 +202036,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:15",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "00:58.65",
-     "seedSeconds": 58.65
+     "timeStr": "00:57.29",
+     "seconds": 57.29,
+     "place": "8",
+     "points": 600
     },
     {
      "date": "2026-11-28",
@@ -202280,13 +202049,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:41",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "01:53.88",
-     "seedSeconds": 113.88
+     "timeStr": "01:52.87",
+     "seconds": 112.87,
+     "place": "10",
+     "points": 666
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אור·צוזוי": {
    "id": "2008|אור·צוזוי",
@@ -210828,22 +210597,6 @@ window.SWIM_DATA = {
      "seconds": 27.57,
      "place": "42",
      "points": 462
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:04",
-     "heat": "12",
-     "lane": "5",
-     "seedStr": "00:25.70",
-     "seedSeconds": 25.7
     },
     {
      "date": "2026-11-28",
@@ -210853,13 +210606,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:28",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "00:59.93",
-     "seedSeconds": 59.93
+     "timeStr": "01:01.47",
+     "seconds": 61.47,
+     "place": "18",
+     "points": 515
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:25.81",
+     "seconds": 25.81,
+     "place": "64",
+     "points": 458
     }
-   ]
+   ],
+   "future": []
   },
   "2010|קלנדרוב·רועי": {
    "id": "2010|קלנדרוב·רועי",
@@ -213569,22 +213335,6 @@ window.SWIM_DATA = {
      "seconds": 157.2,
      "place": "30",
      "points": 446
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:01",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "00:26.46",
-     "seedSeconds": 26.46
     },
     {
      "date": "2026-11-28",
@@ -213594,13 +213344,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:08",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:13.58",
-     "seedSeconds": 73.58
+     "timeStr": "01:12.26",
+     "seconds": 72.26,
+     "place": "31",
+     "points": 447
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:26.82",
+     "seconds": 26.82,
+     "place": "90",
+     "points": 408
     }
-   ]
+   ],
+   "future": []
   },
   "2009|חווה·עומר": {
    "id": "2009|חווה·עומר",
@@ -225578,22 +225341,6 @@ window.SWIM_DATA = {
      "seconds": 31.13,
      "place": "22",
      "points": 454
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:48",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "02:24.68",
-     "seedSeconds": 144.68
     },
     {
      "date": "2026-11-28",
@@ -225603,13 +225350,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:08",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "02:14.08",
-     "seedSeconds": 134.08
+     "timeStr": "02:14.91",
+     "seconds": 134.91,
+     "place": "22",
+     "points": 546
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "02:22.51",
+     "seconds": 142.51,
+     "place": "4",
+     "points": 586
     }
-   ]
+   ],
+   "future": []
   },
   "2006|אנג‘ל·עדי": {
    "id": "2006|אנג‘ל·עדי",
@@ -226825,22 +226585,6 @@ window.SWIM_DATA = {
      "seconds": 29.36,
      "place": "4",
      "points": 542
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:52",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "00:27.43",
-     "seedSeconds": 27.43
     },
     {
      "date": "2026-11-28",
@@ -226850,13 +226594,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:11",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:08.65",
-     "seedSeconds": 128.65
+     "timeStr": "02:05.32",
+     "seconds": 125.32,
+     "place": "4",
+     "points": 681
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:27.19",
+     "seconds": 27.19,
+     "place": "2",
+     "points": 591
     }
-   ]
+   ],
+   "future": []
   },
   "2009|הכהן·שירה": {
    "id": "2009|הכהן·שירה",
@@ -228332,9 +228089,7 @@ window.SWIM_DATA = {
      "seconds": 25.4,
      "place": "3",
      "points": 659
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -228343,13 +228098,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:44",
-     "heat": "10",
-     "lane": "7",
-     "seedStr": "01:49.35",
-     "seedSeconds": 109.35
+     "timeStr": "01:50.70",
+     "seconds": 110.7,
+     "place": "6",
+     "points": 706
     }
-   ]
+   ],
+   "future": []
   },
   "2008|סתיו·שנער": {
    "id": "2008|סתיו·שנער",
@@ -229335,22 +229090,6 @@ window.SWIM_DATA = {
      "seconds": 23.8,
      "place": "20",
      "points": 584
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:09",
-     "heat": "18",
-     "lane": "2",
-     "seedStr": "00:23.06",
-     "seedSeconds": 23.06
     },
     {
      "date": "2026-11-28",
@@ -229360,13 +229099,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "19:41",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "01:54.36",
-     "seedSeconds": 114.36
+     "timeStr": "01:59.16",
+     "seconds": 119.16,
+     "place": "30",
+     "points": 566
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:23.89",
+     "seconds": 23.89,
+     "place": "11",
+     "points": 577
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אייל·סידיס": {
    "id": "2009|אייל·סידיס",
@@ -231090,22 +230842,6 @@ window.SWIM_DATA = {
      "seconds": 34.11,
      "place": "67",
      "points": 391
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:04",
-     "heat": "12",
-     "lane": "2",
-     "seedStr": "00:25.74",
-     "seedSeconds": 25.74
     },
     {
      "date": "2026-11-28",
@@ -231115,11 +230851,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "11:13",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "00:59.84",
-     "seedSeconds": 59.84
+     "timeStr": "00:59.00",
+     "seconds": 59.0,
+     "place": "14",
+     "points": 549
     },
     {
      "date": "2026-11-28",
@@ -231129,11 +230864,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "17:26",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "01:01.47",
-     "seedSeconds": 61.47
+     "timeStr": "01:02.83",
+     "seconds": 62.83,
+     "place": "27",
+     "points": 482
     },
     {
      "date": "2026-11-28",
@@ -231143,13 +230877,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:38",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "01:55.50",
-     "seedSeconds": 115.5
+     "timeStr": "01:53.76",
+     "seconds": 113.76,
+     "place": "14",
+     "points": 651
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:25.06",
+     "seconds": 25.06,
+     "place": "33",
+     "points": 500
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נקב·עידו": {
    "id": "2009|נקב·עידו",
@@ -233533,22 +233280,6 @@ window.SWIM_DATA = {
      "seconds": 28.47,
      "place": "66",
      "points": 419
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:03",
-     "heat": "11",
-     "lane": "7",
-     "seedStr": "00:25.96",
-     "seedSeconds": 25.96
     },
     {
      "date": "2026-11-28",
@@ -233558,11 +233289,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:07",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:05.56",
-     "seedSeconds": 65.56
+     "timeStr": "01:03.52",
+     "seconds": 63.52,
+     "place": "39",
+     "points": 440
     },
     {
      "date": "2026-11-28",
@@ -233572,13 +233302,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:29",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "02:02.51",
-     "seedSeconds": 122.51
+     "timeStr": "02:00.13",
+     "seconds": 120.13,
+     "place": "36",
+     "points": 553
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:25.46",
+     "seconds": 25.46,
+     "place": "50",
+     "points": 477
     }
-   ]
+   ],
+   "future": []
   },
   "2006|עומר·שורץ": {
    "id": "2006|עומר·שורץ",
@@ -235340,22 +235083,6 @@ window.SWIM_DATA = {
      "seconds": 28.74,
      "place": "2",
      "points": 577
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:52",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "00:27.53",
-     "seedSeconds": 27.53
     },
     {
      "date": "2026-11-28",
@@ -235365,13 +235092,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:08",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:10.07",
-     "seedSeconds": 70.07
+     "timeStr": "01:09.10",
+     "seconds": 69.1,
+     "place": "10",
+     "points": 507
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:27.45",
+     "seconds": 27.45,
+     "place": "5",
+     "points": 575
     }
-   ]
+   ],
+   "future": []
   },
   "2009|דנה·חלדמן": {
    "id": "2009|דנה·חלדמן",
@@ -237445,22 +237185,6 @@ window.SWIM_DATA = {
      "seconds": 323.95,
      "place": "7",
      "points": 490
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "17:10",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:08.62",
-     "seedSeconds": 68.62
     },
     {
      "date": "2026-11-28",
@@ -237470,13 +237194,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:02",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:16.41",
-     "seedSeconds": 76.41
+     "timeStr": "01:16.95",
+     "seconds": 76.95,
+     "place": "7",
+     "points": 532
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:08.14",
+     "seconds": 68.14,
+     "place": "6",
+     "points": 529
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אמה·רייבו": {
    "id": "2009|אמה·רייבו",
@@ -240381,22 +240118,6 @@ window.SWIM_DATA = {
      "seconds": 29.36,
      "place": "4",
      "points": 542
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:52",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "00:27.49",
-     "seedSeconds": 27.49
     },
     {
      "date": "2026-11-28",
@@ -240406,13 +240127,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:08",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "02:12.60",
-     "seedSeconds": 132.6
+     "timeStr": "02:10.04",
+     "seconds": 130.04,
+     "place": "12",
+     "points": 610
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:28.25",
+     "seconds": 28.25,
+     "place": "13",
+     "points": 527
     }
-   ]
+   ],
+   "future": []
   },
   "2009|הילה·לרנר": {
    "id": "2009|הילה·לרנר",
@@ -241487,22 +241221,6 @@ window.SWIM_DATA = {
      "seconds": 29.87,
      "place": "11",
      "points": 514
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:51",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "00:28.18",
-     "seedSeconds": 28.18
     },
     {
      "date": "2026-11-28",
@@ -241512,13 +241230,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:00",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:21.53",
-     "seedSeconds": 81.53
+     "timeStr": "01:19.04",
+     "seconds": 79.04,
+     "place": "10",
+     "points": 491
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:27.74",
+     "seconds": 27.74,
+     "place": "7",
+     "points": 557
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אדלר·סיוון": {
    "id": "2011|אדלר·סיוון",
@@ -242541,9 +242272,7 @@ window.SWIM_DATA = {
      "seconds": 32.64,
      "place": "10",
      "points": 461
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -242552,11 +242281,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "10:59",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:09.40",
-     "seedSeconds": 69.4
+     "timeStr": "01:08.48",
+     "seconds": 68.48,
+     "place": "14",
+     "points": 490
     },
     {
      "date": "2026-11-28",
@@ -242566,13 +242294,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "17:08",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:10.80",
-     "seedSeconds": 70.8
+     "timeStr": "01:12.13",
+     "seconds": 72.13,
+     "place": "17",
+     "points": 446
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אליאנה·בריזגונוב": {
    "id": "2010|אליאנה·בריזגונוב",
@@ -245524,22 +245252,6 @@ window.SWIM_DATA = {
      "seconds": 147.11,
      "place": "7",
      "points": 516
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:48",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "00:28.77",
-     "seedSeconds": 28.77
     },
     {
      "date": "2026-11-28",
@@ -245549,13 +245261,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "19:11",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "02:11.56",
-     "seedSeconds": 131.56
+     "timeStr": "02:10.78",
+     "seconds": 130.78,
+     "place": "15",
+     "points": 600
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:28.42",
+     "seconds": 28.42,
+     "place": "15",
+     "points": 518
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אמה·טייכמן": {
    "id": "2011|אמה·טייכמן",
@@ -246188,9 +245913,7 @@ window.SWIM_DATA = {
      "seconds": 32.79,
      "place": "38",
      "points": 389
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -246199,13 +245922,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:48",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "02:29.41",
-     "seedSeconds": 149.41
+     "timeStr": "DQ / SW 8.5",
+     "seconds": null,
+     "place": "17",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2011|חסדשוילי·לינוי": {
    "id": "2011|חסדשוילי·לינוי",
@@ -247395,9 +247118,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "52",
      "points": 298
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -247406,13 +247127,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:55",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:16.48",
-     "seedSeconds": 76.48
+     "timeStr": "01:21.21 NMin",
+     "seconds": null,
+     "place": "35",
+     "points": 294
     }
-   ]
+   ],
+   "future": []
   },
   "2011|רותם·שגב": {
    "id": "2011|רותם·שגב",
@@ -251532,22 +251253,6 @@ window.SWIM_DATA = {
      "seconds": 26.17,
      "place": "7",
      "points": 603
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "12:05",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:55.67",
-     "seedSeconds": 115.67
     },
     {
      "date": "2026-11-28",
@@ -251557,13 +251262,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:30",
-     "heat": "10",
-     "lane": "4",
-     "seedStr": "00:56.82",
-     "seedSeconds": 56.82
+     "timeStr": "00:57.42",
+     "seconds": 57.42,
+     "place": "2",
+     "points": 632
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "02:00.30",
+     "seconds": 120.3,
+     "place": "3",
+     "points": 700
     }
-   ]
+   ],
+   "future": []
   },
   "2006|אלון·דותן": {
    "id": "2006|אלון·דותן",
@@ -256189,22 +255907,6 @@ window.SWIM_DATA = {
      "seconds": 271.93,
      "place": "7",
      "points": 643
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "10:08",
-     "heat": "16",
-     "lane": "1",
-     "seedStr": "00:24.25",
-     "seedSeconds": 24.25
     },
     {
      "date": "2026-11-28",
@@ -256214,13 +255916,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "19:41",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "01:53.14",
-     "seedSeconds": 113.14
+     "timeStr": "01:50.58",
+     "seconds": 110.58,
+     "place": "4",
+     "points": 709
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:24.34",
+     "seconds": 24.34,
+     "place": "14",
+     "points": 546
     }
-   ]
+   ],
+   "future": []
   },
   "2007|איתן·קוצר": {
    "id": "2007|איתן·קוצר",
@@ -257892,22 +257607,6 @@ window.SWIM_DATA = {
      "seconds": 290.85,
      "place": "12",
      "points": 526
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "12:02",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:07.28",
-     "seedSeconds": 127.28
     },
     {
      "date": "2026-11-28",
@@ -257917,13 +257616,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:35",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "01:57.74",
-     "seedSeconds": 117.74
+     "timeStr": "02:00.62",
+     "seconds": 120.62,
+     "place": "42",
+     "points": 546
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "02:09.06",
+     "seconds": 129.06,
+     "place": "10",
+     "points": 567
     }
-   ]
+   ],
+   "future": []
   },
   "2009|איתי·ארקה": {
    "id": "2009|איתי·ארקה",
@@ -259954,22 +259666,6 @@ window.SWIM_DATA = {
      "seconds": 26.7,
      "place": "21",
      "points": 509
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "10:09",
-     "heat": "17",
-     "lane": "8",
-     "seedStr": "00:23.82",
-     "seedSeconds": 23.82
     },
     {
      "date": "2026-11-28",
@@ -259979,13 +259675,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "19:35",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "01:58.41",
-     "seedSeconds": 118.41
+     "timeStr": "01:58.66",
+     "seconds": 118.66,
+     "place": "29",
+     "points": 573
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:24.62",
+     "seconds": 24.62,
+     "place": "22",
+     "points": 528
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אביטל·נועם": {
    "id": "2010|אביטל·נועם",
@@ -260787,36 +260496,6 @@ window.SWIM_DATA = {
      "seconds": 27.54,
      "place": "41",
      "points": 463
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:02",
-     "heat": "10",
-     "lane": "3",
-     "seedStr": "00:26.13",
-     "seedSeconds": 26.13
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "11:55",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "02:28.13",
-     "seedSeconds": 148.13
     },
     {
      "date": "2026-11-28",
@@ -260826,13 +260505,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:26",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "02:06.77",
-     "seedSeconds": 126.77
+     "timeStr": "02:04.57",
+     "seconds": 124.57,
+     "place": "59",
+     "points": 496
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "02:23.30",
+     "seconds": 143.3,
+     "place": "28",
+     "points": 414
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:25.57",
+     "seconds": 25.57,
+     "place": "58",
+     "points": 471
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אלון·ברקאי": {
    "id": "2007|אלון·ברקאי",
@@ -262800,22 +262505,6 @@ window.SWIM_DATA = {
      "seconds": 28.32,
      "place": "62",
      "points": 426
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "11:58",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "02:16.09",
-     "seedSeconds": 136.09
     },
     {
      "date": "2026-11-28",
@@ -262825,13 +262514,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "17:16",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:08.13",
-     "seedSeconds": 68.13
+     "timeStr": "01:06.71",
+     "seconds": 66.71,
+     "place": "54",
+     "points": 403
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "02:17.76",
+     "seconds": 137.76,
+     "place": "22",
+     "points": 466
     }
-   ]
+   ],
+   "future": []
   },
   "2009|גבריאלי·עידו": {
    "id": "2009|גבריאלי·עידו",
@@ -263555,9 +263257,7 @@ window.SWIM_DATA = {
      "seconds": 28.05,
      "place": "54",
      "points": 439
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -263566,13 +263266,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:07",
-     "heat": "15",
-     "lane": "2",
-     "seedStr": "00:24.61",
-     "seedSeconds": 24.61
+     "timeStr": "00:24.68",
+     "seconds": 24.68,
+     "place": "24",
+     "points": 524
     }
-   ]
+   ],
+   "future": []
   },
   "2009|הראל·קרבצ'וק": {
    "id": "2009|הראל·קרבצ'וק",
@@ -264905,22 +264605,6 @@ window.SWIM_DATA = {
      "seconds": 29.34,
      "place": "83",
      "points": 383
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "10:00",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "00:26.47",
-     "seedSeconds": 26.47
     },
     {
      "date": "2026-11-28",
@@ -264930,13 +264614,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "19:32",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "02:01.59",
-     "seedSeconds": 121.59
+     "timeStr": "02:00.27",
+     "seconds": 120.27,
+     "place": "38",
+     "points": 551
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:26.18",
+     "seconds": 26.18,
+     "place": "79",
+     "points": 439
     }
-   ]
+   ],
+   "future": []
   },
   "2010|יוסף·מור·שלמה": {
    "id": "2010|יוסף·מור·שלמה",
@@ -266553,9 +266250,7 @@ window.SWIM_DATA = {
      "seconds": 28.06,
      "place": "21",
      "points": 489
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -266564,25 +266259,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:11",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:00.40",
-     "seedSeconds": 60.4
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:55",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:25.09",
-     "seedSeconds": 145.09
+     "timeStr": "00:59.09",
+     "seconds": 59.09,
+     "place": "17",
+     "points": 547
     },
     {
      "date": "2026-11-28",
@@ -266592,13 +266272,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "19:26",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "02:06.33",
-     "seedSeconds": 126.33
+     "timeStr": "01:58.54",
+     "seconds": 118.54,
+     "place": "27",
+     "points": 575
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "02:15.84",
+     "seconds": 135.84,
+     "place": "20",
+     "points": 486
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דרור·חסידי": {
    "id": "2010|דרור·חסידי",
@@ -267673,9 +267366,7 @@ window.SWIM_DATA = {
      "seconds": 26.81,
      "place": "10",
      "points": 560
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -267684,13 +267375,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:15",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "00:58.03",
-     "seedSeconds": 58.03
+     "timeStr": "00:57.03",
+     "seconds": 57.03,
+     "place": "7",
+     "points": 608
     }
-   ]
+   ],
+   "future": []
   },
   "2010|איתי·פקלר": {
    "id": "2010|איתי·פקלר",
@@ -268635,9 +268326,7 @@ window.SWIM_DATA = {
      "seconds": 28.66,
      "place": "72",
      "points": 411
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -268646,13 +268335,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:55",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:23.08",
-     "seedSeconds": 143.08
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "36",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אורי·לוין": {
    "id": "2010|אורי·לוין",
@@ -271201,22 +270890,6 @@ window.SWIM_DATA = {
      "seconds": 25.28,
      "place": "6",
      "points": 599
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "10:09",
-     "heat": "17",
-     "lane": "1",
-     "seedStr": "00:23.77",
-     "seedSeconds": 23.77
     },
     {
      "date": "2026-11-28",
@@ -271226,13 +270899,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:28",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "01:00.61",
-     "seedSeconds": 60.61
+     "timeStr": "01:00.59",
+     "seconds": 60.59,
+     "place": "13",
+     "points": 538
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "ע.ל.ה עצמה רעננה",
+     "timeStr": "00:24.25",
+     "seconds": 24.25,
+     "place": "12",
+     "points": 552
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אורי·דשא": {
    "id": "2009|אורי·דשא",
@@ -273759,9 +273445,7 @@ window.SWIM_DATA = {
      "seconds": 31.88,
      "place": "27",
      "points": 423
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -273770,13 +273454,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:49",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "00:28.64",
-     "seedSeconds": 28.64
+     "timeStr": "00:29.22",
+     "seconds": 29.22,
+     "place": "31",
+     "points": 476
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אריאל·מזרחי": {
    "id": "2010|אריאל·מזרחי",
@@ -274825,9 +274509,7 @@ window.SWIM_DATA = {
      "seconds": 32.2,
      "place": "30",
      "points": 410
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -274836,13 +274518,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:46",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "00:29.86",
-     "seedSeconds": 29.86
+     "timeStr": "00:29.86",
+     "seconds": 29.86,
+     "place": "38",
+     "points": 446
     }
-   ]
+   ],
+   "future": []
   },
   "2011|חיניץ·מאיה": {
    "id": "2011|חיניץ·מאיה",
@@ -278403,22 +278085,6 @@ window.SWIM_DATA = {
      "seconds": 26.15,
      "place": "13",
      "points": 541
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "12:02",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:08.27",
-     "seedSeconds": 128.27
     },
     {
      "date": "2026-11-28",
@@ -278428,13 +278094,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:24",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "01:03.23",
-     "seedSeconds": 63.23
+     "timeStr": "01:01.75",
+     "seconds": 61.75,
+     "place": "20",
+     "points": 508
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "02:07.19",
+     "seconds": 127.19,
+     "place": "8",
+     "points": 592
     }
-   ]
+   ],
+   "future": []
   },
   "2003|וינר·עומר": {
    "id": "2003|וינר·עומר",
@@ -281206,22 +280885,6 @@ window.SWIM_DATA = {
      "seconds": 31.75,
      "place": "2",
      "points": 501
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:49",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "00:28.53",
-     "seedSeconds": 28.53
     },
     {
      "date": "2026-11-28",
@@ -281231,11 +280894,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "10:55",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:12.87",
-     "seedSeconds": 72.87
+     "timeStr": "01:10.01",
+     "seconds": 70.01,
+     "place": "17",
+     "points": 459
     },
     {
      "date": "2026-11-28",
@@ -281245,11 +280907,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "17:08",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:10.96",
-     "seedSeconds": 70.96
+     "timeStr": "01:11.77",
+     "seconds": 71.77,
+     "place": "15",
+     "points": 452
     },
     {
      "date": "2026-11-28",
@@ -281259,13 +280920,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "19:08",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "02:13.10",
-     "seedSeconds": 133.1
+     "timeStr": "02:16.67",
+     "seconds": 136.67,
+     "place": "27",
+     "points": 525
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:28.76",
+     "seconds": 28.76,
+     "place": "20",
+     "points": 500
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אמילי·חנוכייב": {
    "id": "2010|אמילי·חנוכייב",
@@ -282288,22 +281962,6 @@ window.SWIM_DATA = {
      "seconds": 153.43,
      "place": "15",
      "points": 455
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "09:51",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "00:28.20",
-     "seedSeconds": 28.2
     },
     {
      "date": "2026-11-28",
@@ -282313,13 +281971,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "19:11",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "02:11.81",
-     "seedSeconds": 131.81
+     "timeStr": "02:11.20",
+     "seconds": 131.2,
+     "place": "16",
+     "points": 594
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:28.47",
+     "seconds": 28.47,
+     "place": "17",
+     "points": 515
     }
-   ]
+   ],
+   "future": []
   },
   "2010|הללי·פרנס": {
    "id": "2010|הללי·פרנס",
@@ -284341,9 +284012,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "14",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -284352,13 +284021,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:49",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:28.34",
-     "seedSeconds": 28.34
+     "timeStr": "00:28.30",
+     "seconds": 28.3,
+     "place": "14",
+     "points": 524
     }
-   ]
+   ],
+   "future": []
   },
   "2011|נטע·נצר": {
    "id": "2011|נטע·נצר",
@@ -285069,22 +284738,6 @@ window.SWIM_DATA = {
      "seconds": 31.53,
      "place": "24",
      "points": 437
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:43",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:30.22",
-     "seedSeconds": 30.22
     },
     {
      "date": "2026-11-28",
@@ -285094,11 +284747,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:53",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:17.11",
-     "seedSeconds": 77.11
+     "timeStr": "01:15.58",
+     "seconds": 75.58,
+     "place": "33",
+     "points": 365
     },
     {
      "date": "2026-11-28",
@@ -285108,13 +284760,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "01:17.83",
-     "seedSeconds": 77.83
+     "timeStr": "01:16.63",
+     "seconds": 76.63,
+     "place": "35",
+     "points": 371
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:30.23",
+     "seconds": 30.23,
+     "place": "43",
+     "points": 430
     }
-   ]
+   ],
+   "future": []
   },
   "2011|בר·חביב": {
    "id": "2011|בר·חביב",
@@ -286044,9 +285709,7 @@ window.SWIM_DATA = {
      "seconds": 31.14,
      "place": "18",
      "points": 394
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -286055,13 +285718,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "09:45",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "00:29.99",
-     "seedSeconds": 29.99
+     "timeStr": "00:30.87",
+     "seconds": 30.87,
+     "place": "51",
+     "points": 404
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ולריה·טרנטייב": {
    "id": "2011|ולריה·טרנטייב",
@@ -286993,9 +286656,7 @@ window.SWIM_DATA = {
      "seconds": 65.33,
      "place": "44",
      "points": 455
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -287004,13 +286665,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "09:46",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "00:29.87",
-     "seedSeconds": 29.87
+     "timeStr": "00:30.36",
+     "seconds": 30.36,
+     "place": "44",
+     "points": 425
     }
-   ]
+   ],
+   "future": []
   },
   "2010|איתי·פירוגובסקי": {
    "id": "2010|איתי·פירוגובסקי",
@@ -287979,22 +287640,6 @@ window.SWIM_DATA = {
      "seconds": 54.27,
      "place": "36",
      "points": 564
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:06",
-     "heat": "14",
-     "lane": "5",
-     "seedStr": "00:24.78",
-     "seedSeconds": 24.78
     },
     {
      "date": "2026-11-28",
@@ -288004,13 +287649,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:35",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "01:58.97",
-     "seedSeconds": 118.97
+     "timeStr": "02:01.43",
+     "seconds": 121.43,
+     "place": "48",
+     "points": 535
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:25.18",
+     "seconds": 25.18,
+     "place": "40",
+     "points": 493
     }
-   ]
+   ],
+   "future": []
   },
   "2008|גמליאל·עידן": {
    "id": "2008|גמליאל·עידן",
@@ -291039,22 +290697,6 @@ window.SWIM_DATA = {
      "seconds": 26.62,
      "place": "3",
      "points": 513
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "12:05",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "02:06.82",
-     "seedSeconds": 126.82
     },
     {
      "date": "2026-11-28",
@@ -291064,13 +290706,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "17:22",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:04.50",
-     "seedSeconds": 64.5
+     "timeStr": "01:04.71",
+     "seconds": 64.71,
+     "place": "39",
+     "points": 441
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "02:13.36",
+     "seconds": 133.36,
+     "place": "17",
+     "points": 514
     }
-   ]
+   ],
+   "future": []
   },
   "2010|הרשקוביץ·מיכאל": {
    "id": "2010|הרשקוביץ·מיכאל",
@@ -292403,22 +292058,6 @@ window.SWIM_DATA = {
      "seconds": 973.62,
      "place": "5",
      "points": 658
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "11:58",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "02:16.64",
-     "seedSeconds": 136.64
     },
     {
      "date": "2026-11-28",
@@ -292428,11 +292067,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "17:20",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:05.56",
-     "seedSeconds": 65.56
+     "timeStr": "01:05.29",
+     "seconds": 65.29,
+     "place": "42",
+     "points": 430
     },
     {
      "date": "2026-11-28",
@@ -292442,13 +292080,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "19:32",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "02:00.76",
-     "seedSeconds": 120.76
+     "timeStr": "01:57.24",
+     "seconds": 117.24,
+     "place": "25",
+     "points": 595
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "02:14.95",
+     "seconds": 134.95,
+     "place": "19",
+     "points": 496
     }
-   ]
+   ],
+   "future": []
   },
   "2009|דגן·סער": {
    "id": "2009|דגן·סער",
@@ -294245,22 +293896,6 @@ window.SWIM_DATA = {
      "seconds": 28.18,
      "place": "60",
      "points": 433
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:57",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "00:27.40",
-     "seedSeconds": 27.4
     },
     {
      "date": "2026-11-28",
@@ -294270,13 +293905,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:16",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:08.76",
-     "seedSeconds": 68.76
+     "timeStr": "01:07.32",
+     "seconds": 67.32,
+     "place": "58",
+     "points": 392
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:27.56",
+     "seconds": 27.56,
+     "place": "105",
+     "points": 376
     }
-   ]
+   ],
+   "future": []
   },
   "2005|אופק·פרץ": {
    "id": "2005|אופק·פרץ",
@@ -295260,22 +294908,6 @@ window.SWIM_DATA = {
      "seconds": 25.58,
      "place": "8",
      "points": 578
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "10:09",
-     "heat": "17",
-     "lane": "5",
-     "seedStr": "00:23.59",
-     "seedSeconds": 23.59
     },
     {
      "date": "2026-11-28",
@@ -295285,13 +294917,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:17",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "00:52.88",
-     "seedSeconds": 52.88
+     "timeStr": "00:58.12",
+     "seconds": 58.12,
+     "place": "10",
+     "points": 575
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:23.85",
+     "seconds": 23.85,
+     "place": "9",
+     "points": 580
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דנאל·צד": {
    "id": "2010|דנאל·צד",
@@ -296015,22 +295660,6 @@ window.SWIM_DATA = {
      "seconds": 30.36,
      "place": "98",
      "points": 346
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:01",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "00:26.31",
-     "seedSeconds": 26.31
     },
     {
      "date": "2026-11-28",
@@ -296040,13 +295669,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:05",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:09.00",
-     "seedSeconds": 69.0
+     "timeStr": "01:09.06 NMin",
+     "seconds": null,
+     "place": "52",
+     "points": 342
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:28.45",
+     "seconds": 28.45,
+     "place": "121",
+     "points": 342
     }
-   ]
+   ],
+   "future": []
   },
   "2010|עודי·רועי": {
    "id": "2010|עודי·רועי",
@@ -299609,9 +299251,7 @@ window.SWIM_DATA = {
      "seconds": 31.75,
      "place": "26",
      "points": 428
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -299620,13 +299260,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:57",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:10.64",
-     "seedSeconds": 70.64
+     "timeStr": "01:10.42",
+     "seconds": 70.42,
+     "place": "20",
+     "points": 451
     }
-   ]
+   ],
+   "future": []
   },
   "2011|לוי·מאי": {
    "id": "2011|לוי·מאי",
@@ -302181,22 +301821,6 @@ window.SWIM_DATA = {
      "seconds": 34.75,
      "place": "20",
      "points": 382
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:15",
-     "heat": "11",
-     "lane": "3",
-     "seedStr": "00:30.21",
-     "seedSeconds": 30.21
     },
     {
      "date": "2026-11-28",
@@ -302206,13 +301830,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:28",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "01:12.77",
-     "seedSeconds": 72.77
+     "timeStr": "01:12.48",
+     "seconds": 72.48,
+     "place": "16",
+     "points": 414
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:30.67",
+     "seconds": 30.67,
+     "place": "50",
+     "points": 412
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מעיין·שניר": {
    "id": "2011|מעיין·שניר",
@@ -303881,22 +303518,6 @@ window.SWIM_DATA = {
      "seconds": 35.88,
      "place": "34",
      "points": 347
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:10",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "00:31.92",
-     "seedSeconds": 31.92
     },
     {
      "date": "2026-11-28",
@@ -303906,11 +303527,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "10:23",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:18.33",
-     "seedSeconds": 78.33
+     "timeStr": "01:17.09",
+     "seconds": 77.09,
+     "place": "37",
+     "points": 344
     },
     {
      "date": "2026-11-28",
@@ -303920,13 +303540,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "18:27",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:26.24",
-     "seedSeconds": 146.24
+     "timeStr": "02:25.68",
+     "seconds": 145.68,
+     "place": "31",
+     "points": 434
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:29.92",
+     "seconds": 29.92,
+     "place": "37",
+     "points": 444
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלה·אנקורי": {
    "id": "2012|אלה·אנקורי",
@@ -305219,9 +304852,7 @@ window.SWIM_DATA = {
      "seconds": 143.34,
      "place": "12",
      "points": 400
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -305230,11 +304861,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:48",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "01:08.82",
-     "seedSeconds": 68.82
+     "timeStr": "01:06.25",
+     "seconds": 66.25,
+     "place": "13",
+     "points": 388
     },
     {
      "date": "2026-11-28",
@@ -305244,13 +304874,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "18:48",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "02:17.81",
-     "seedSeconds": 137.81
+     "timeStr": "02:10.97",
+     "seconds": 130.97,
+     "place": "21",
+     "points": 426
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גלוזברג·ירדן": {
    "id": "2012|גלוזברג·ירדן",
@@ -306078,9 +305708,7 @@ window.SWIM_DATA = {
      "seconds": 30.6,
      "place": "31",
      "points": 338
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -306089,11 +305717,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:38",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:17.84",
-     "seedSeconds": 77.84
+     "timeStr": "01:09.40",
+     "seconds": 69.4,
+     "place": "22",
+     "points": 337
     },
     {
      "date": "2026-11-28",
@@ -306103,13 +305730,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:58",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:08.73",
-     "seedSeconds": 68.73
+     "timeStr": "01:07.99",
+     "seconds": 67.99,
+     "place": "14",
+     "points": 380
     }
-   ]
+   ],
+   "future": []
   },
   "2007|נעם·שחר": {
    "id": "2007|נעם·שחר",
@@ -307780,22 +307407,6 @@ window.SWIM_DATA = {
      "seconds": 26.34,
      "place": "16",
      "points": 530
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "10:08",
-     "heat": "16",
-     "lane": "3",
-     "seedStr": "00:24.05",
-     "seedSeconds": 24.05
     },
     {
      "date": "2026-11-28",
@@ -307805,13 +307416,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "11:17",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "00:55.06",
-     "seedSeconds": 55.06
+     "timeStr": "00:56.45",
+     "seconds": 56.45,
+     "place": "5",
+     "points": 627
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:24.43",
+     "seconds": 24.43,
+     "place": "18",
+     "points": 540
     }
-   ]
+   ],
+   "future": []
   },
   "2011|טל·עידו": {
    "id": "2011|טל·עידו",
@@ -309534,22 +309158,6 @@ window.SWIM_DATA = {
      "seconds": 131.15,
      "place": "20",
      "points": 522
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "10:04",
-     "heat": "12",
-     "lane": "3",
-     "seedStr": "00:25.70",
-     "seedSeconds": 25.7
     },
     {
      "date": "2026-11-28",
@@ -309559,11 +309167,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "11:11",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:00.80",
-     "seedSeconds": 60.8
+     "timeStr": "01:01.45",
+     "seconds": 61.45,
+     "place": "30",
+     "points": 486
     },
     {
      "date": "2026-11-28",
@@ -309573,13 +309180,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "19:32",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:59.26",
-     "seedSeconds": 119.26
+     "timeStr": "01:57.70",
+     "seconds": 117.7,
+     "place": "26",
+     "points": 588
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:24.92",
+     "seconds": 24.92,
+     "place": "28",
+     "points": 509
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלון·ארויה·בן": {
    "id": "2012|אלון·ארויה·בן",
@@ -310095,9 +309715,7 @@ window.SWIM_DATA = {
      "seconds": 31.29,
      "place": "44",
      "points": 316
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -310106,13 +309724,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "10:41",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:14.98",
-     "seedSeconds": 74.98
+     "timeStr": "01:16.05",
+     "seconds": 76.05,
+     "place": "48",
+     "points": 256
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אורי·סבג": {
    "id": "2010|אורי·סבג",
@@ -311947,9 +311565,7 @@ window.SWIM_DATA = {
      "seconds": 29.03,
      "place": "31",
      "points": 441
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -311958,13 +311574,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:07",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:06.25",
-     "seedSeconds": 66.25
+     "timeStr": "01:04.07",
+     "seconds": 64.07,
+     "place": "40",
+     "points": 429
     }
-   ]
+   ],
+   "future": []
   },
   "2008|עיליי·פז": {
    "id": "2008|עיליי·פז",
@@ -315036,22 +314652,6 @@ window.SWIM_DATA = {
      "seconds": 32.09,
      "place": "28",
      "points": 415
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:40.60",
-     "seedSeconds": 160.6
     },
     {
      "date": "2026-11-28",
@@ -315061,13 +314661,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:04",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:13.67",
-     "seedSeconds": 73.67
+     "timeStr": "01:14.45",
+     "seconds": 74.45,
+     "place": "28",
+     "points": 405
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:39.02",
+     "seconds": 159.02,
+     "place": "11",
+     "points": 422
     }
-   ]
+   ],
+   "future": []
   },
   "2010|כרמל·תמר": {
    "id": "2010|כרמל·תמר",
@@ -316981,36 +316594,6 @@ window.SWIM_DATA = {
      "seconds": 31.09,
      "place": "10",
      "points": 456
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:16",
-     "heat": "12",
-     "lane": "5",
-     "seedStr": "00:29.78",
-     "seedSeconds": 29.78
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "11:22",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:37.74",
-     "seedSeconds": 157.74
     },
     {
      "date": "2026-11-28",
@@ -317020,13 +316603,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:46",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "01:13.76",
-     "seedSeconds": 73.76
+     "timeStr": "01:13.81",
+     "seconds": 73.81,
+     "place": "13",
+     "points": 416
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "16",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:29.11",
+     "seconds": 29.11,
+     "place": "19",
+     "points": 482
     }
-   ]
+   ],
+   "future": []
   },
   "2012|פלסיאן·שי": {
    "id": "2012|פלסיאן·שי",
@@ -319252,9 +318861,7 @@ window.SWIM_DATA = {
      "seconds": 54.94,
      "place": "42",
      "points": 543
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -319263,13 +318870,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "10:08",
-     "heat": "16",
-     "lane": "7",
-     "seedStr": "00:24.18",
-     "seedSeconds": 24.18
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2007|גיל·שאול": {
    "id": "2007|גיל·שאול",
@@ -320394,9 +320001,7 @@ window.SWIM_DATA = {
      "seconds": 28.76,
      "place": "73",
      "points": 407
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -320405,13 +320010,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "17:20",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:05.70",
-     "seedSeconds": 65.7
+     "timeStr": "01:05.82",
+     "seconds": 65.82,
+     "place": "44",
+     "points": 419
     }
-   ]
+   ],
+   "future": []
   },
   "2011|גר-שיקיאר·נועם": {
    "id": "2011|גר-שיקיאר·נועם",
@@ -323285,22 +322890,6 @@ window.SWIM_DATA = {
      "seconds": 29.55,
      "place": "86",
      "points": 375
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:58",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:27.13",
-     "seedSeconds": 27.13
     },
     {
      "date": "2026-11-28",
@@ -323310,13 +322899,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "17:26",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "01:01.96",
-     "seedSeconds": 61.96
+     "timeStr": "01:07.57",
+     "seconds": 67.57,
+     "place": "61",
+     "points": 387
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:25.86",
+     "seconds": 25.86,
+     "place": "67",
+     "points": 455
     }
-   ]
+   ],
+   "future": []
   },
   "2008|יעקוב·מרקוב": {
    "id": "2008|יעקוב·מרקוב",
@@ -326577,22 +326179,6 @@ window.SWIM_DATA = {
      "seconds": 34.82,
      "place": "35",
      "points": 256
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "09:24",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "00:34.72",
-     "seedSeconds": 34.72
     },
     {
      "date": "2026-11-28",
@@ -326602,13 +326188,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:18.51",
-     "seedSeconds": 78.51
+     "timeStr": "01:17.16 NMin",
+     "seconds": null,
+     "place": "52",
+     "points": 245
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "ע.ל.ה עצמה רעננה",
+     "timeStr": "00:31.96",
+     "seconds": 31.96,
+     "place": "87",
+     "points": 241
     }
-   ]
+   ],
+   "future": []
   },
   "2010|מחמוד·עתאמנה": {
    "id": "2010|מחמוד·עתאמנה",
@@ -327772,9 +327371,7 @@ window.SWIM_DATA = {
      "seconds": 64.1,
      "place": "36",
      "points": 481
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -327783,13 +327380,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "17:08",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:08.92",
-     "seedSeconds": 68.92
+     "timeStr": "01:09.55",
+     "seconds": 69.55,
+     "place": "12",
+     "points": 497
     }
-   ]
+   ],
+   "future": []
   },
   "2008|יהלי·פקטרוביץ": {
    "id": "2008|יהלי·פקטרוביץ",
@@ -328797,22 +328394,6 @@ window.SWIM_DATA = {
      "seconds": 334.79,
      "place": "12",
      "points": 444
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל קרית טבעון",
-     "startTime": "09:10",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "00:31.64",
-     "seedSeconds": 31.64
     },
     {
      "date": "2026-11-28",
@@ -328822,13 +328403,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "16:44",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "01:16.13",
-     "seedSeconds": 76.13
+     "timeStr": "01:14.34",
+     "seconds": 74.34,
+     "place": "15",
+     "points": 407
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל קרית טבעון",
+     "timeStr": "00:31.08",
+     "seconds": 31.08,
+     "place": "58",
+     "points": 396
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מעיין·עתיר": {
    "id": "2011|מעיין·עתיר",
@@ -331082,22 +330676,6 @@ window.SWIM_DATA = {
      "seconds": 34.77,
      "place": "51",
      "points": 326
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:43",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:30.90",
-     "seedSeconds": 30.9
     },
     {
      "date": "2026-11-28",
@@ -331107,13 +330685,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "18:00",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:22.69",
-     "seedSeconds": 82.69
+     "timeStr": "01:21.85",
+     "seconds": 81.85,
+     "place": "14",
+     "points": 442
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:30.74",
+     "seconds": 30.74,
+     "place": "49",
+     "points": 409
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אנטמן·יובל": {
    "id": "2012|אנטמן·יובל",
@@ -331968,9 +331559,7 @@ window.SWIM_DATA = {
      "seconds": 177.9,
      "place": "12",
      "points": 413
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -331979,13 +331568,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:40",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:30.37",
-     "seedSeconds": 90.37
+     "timeStr": "01:23.88",
+     "seconds": 83.88,
+     "place": "15",
+     "points": 410
     }
-   ]
+   ],
+   "future": []
   },
   "2012|רוני·שילה": {
    "id": "2012|רוני·שילה",
@@ -334574,36 +334163,6 @@ window.SWIM_DATA = {
      "seconds": 157.15,
      "place": "29",
      "points": 447
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:59",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "00:26.75",
-     "seedSeconds": 26.75
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:20",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:05.75",
-     "seedSeconds": 65.75
     },
     {
      "date": "2026-11-28",
@@ -334613,13 +334172,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:10",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:10.20",
-     "seedSeconds": 70.2
+     "timeStr": "01:11.35",
+     "seconds": 71.35,
+     "place": "27",
+     "points": 465
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:05.93",
+     "seconds": 65.93,
+     "place": "47",
+     "points": 417
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:27.18",
+     "seconds": 27.18,
+     "place": "99",
+     "points": 392
     }
-   ]
+   ],
+   "future": []
   },
   "2011|יובל·כץ": {
    "id": "2011|יובל·כץ",
@@ -336251,9 +335836,7 @@ window.SWIM_DATA = {
      "seconds": 156.34,
      "place": "4",
      "points": 454
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -336262,11 +335845,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:56",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:12.98",
-     "seedSeconds": 72.98
+     "timeStr": "01:11.13",
+     "seconds": 71.13,
+     "place": "3",
+     "points": 469
     },
     {
      "date": "2026-11-28",
@@ -336276,13 +335858,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:58",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "02:05.96",
-     "seedSeconds": 125.96
+     "timeStr": "02:02.30",
+     "seconds": 122.3,
+     "place": "5",
+     "points": 524
     }
-   ]
+   ],
+   "future": []
   },
   "2010|גילאי·דעבול·יהונתן": {
    "id": "2010|גילאי·דעבול·יהונתן",
@@ -341952,9 +341534,7 @@ window.SWIM_DATA = {
      "seconds": 27.33,
      "place": "15",
      "points": 529
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -341963,13 +341543,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "18:08",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:12.06",
-     "seedSeconds": 72.06
+     "timeStr": "01:10.87",
+     "seconds": 70.87,
+     "place": "24",
+     "points": 474
     }
-   ]
+   ],
+   "future": []
   },
   "2009|הלל·סלע": {
    "id": "2009|הלל·סלע",
@@ -343754,9 +343334,7 @@ window.SWIM_DATA = {
      "seconds": 32.31,
      "place": "16",
      "points": 320
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -343765,11 +343343,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי כוכב יאיר - צור יגאל",
-     "startTime": "10:48",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "01:09.99",
-     "seedSeconds": 69.99
+     "timeStr": "01:09.96",
+     "seconds": 69.96,
+     "place": "23",
+     "points": 329
     },
     {
      "date": "2026-11-28",
@@ -343779,13 +343356,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי כוכב יאיר - צור יגאל",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:14.47",
-     "seedSeconds": 74.47
+     "timeStr": "01:11.88",
+     "seconds": 71.88,
+     "place": "28",
+     "points": 322
     }
-   ]
+   ],
+   "future": []
   },
   "2007|נעמה·פנחס": {
    "id": "2007|נעמה·פנחס",
@@ -345053,22 +344630,6 @@ window.SWIM_DATA = {
      "seconds": 31.61,
      "place": "25",
      "points": 434
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:48",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "00:28.94",
-     "seedSeconds": 28.94
     },
     {
      "date": "2026-11-28",
@@ -345078,13 +344639,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:57",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:10.46",
-     "seedSeconds": 70.46
+     "timeStr": "01:10.34",
+     "seconds": 70.34,
+     "place": "18",
+     "points": 452
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:29.14",
+     "seconds": 29.14,
+     "place": "29",
+     "points": 480
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלמור·מורוז": {
    "id": "2011|אלמור·מורוז",
@@ -345902,9 +345476,7 @@ window.SWIM_DATA = {
      "seconds": 31.42,
      "place": "23",
      "points": 442
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -345913,13 +345485,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "09:49",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "00:28.69",
-     "seedSeconds": 28.69
+     "timeStr": "00:28.99",
+     "seconds": 28.99,
+     "place": "25",
+     "points": 488
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ליה·מאיר": {
    "id": "2011|ליה·מאיר",
@@ -350878,9 +350450,7 @@ window.SWIM_DATA = {
      "seconds": 27.08,
      "place": "28",
      "points": 487
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -350889,13 +350459,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "11:09",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:02.44",
-     "seedSeconds": 62.44
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "54",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2010|יהונתן·רבין": {
    "id": "2010|יהונתן·רבין",
@@ -351866,22 +351436,6 @@ window.SWIM_DATA = {
      "seconds": 265.19,
      "place": "2",
      "points": 694
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "12:02",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "02:11.70",
-     "seedSeconds": 131.7
     },
     {
      "date": "2026-11-28",
@@ -351891,13 +351445,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:30",
-     "heat": "10",
-     "lane": "1",
-     "seedStr": "00:59.38",
-     "seedSeconds": 59.38
+     "timeStr": "00:59.52",
+     "seconds": 59.52,
+     "place": "9",
+     "points": 567
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:13.76",
+     "seconds": 133.76,
+     "place": "18",
+     "points": 509
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נועם·פרבר": {
    "id": "2009|נועם·פרבר",
@@ -353722,9 +353289,7 @@ window.SWIM_DATA = {
      "seconds": 28.27,
      "place": "61",
      "points": 428
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -353733,13 +353298,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "11:09",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:04.08",
-     "seedSeconds": 64.08
+     "timeStr": "01:02.93",
+     "seconds": 62.93,
+     "place": "36",
+     "points": 452
     }
-   ]
+   ],
+   "future": []
   },
   "2009|איתי·סלע": {
    "id": "2009|איתי·סלע",
@@ -355124,22 +354689,6 @@ window.SWIM_DATA = {
      "seconds": 26.72,
      "place": "22",
      "points": 507
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "10:00",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "00:26.54",
-     "seedSeconds": 26.54
     },
     {
      "date": "2026-11-28",
@@ -355149,13 +354698,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:28",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "01:01.44",
-     "seedSeconds": 61.44
+     "timeStr": "01:01.18",
+     "seconds": 61.18,
+     "place": "16",
+     "points": 522
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:25.73",
+     "seconds": 25.73,
+     "place": "61",
+     "points": 462
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ינאי·קרן": {
    "id": "2011|ינאי·קרן",
@@ -356269,22 +355831,6 @@ window.SWIM_DATA = {
      "seconds": 153.75,
      "place": "24",
      "points": 477
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "11:55",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "02:24.45",
-     "seedSeconds": 144.45
     },
     {
      "date": "2026-11-28",
@@ -356294,13 +355840,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "19:26",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:04.41",
-     "seedSeconds": 124.41
+     "timeStr": "02:04.14",
+     "seconds": 124.14,
+     "place": "57",
+     "points": 501
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:16.03",
+     "seconds": 136.03,
+     "place": "21",
+     "points": 484
     }
-   ]
+   ],
+   "future": []
   },
   "2012|חיים·עידו": {
    "id": "2012|חיים·עידו",
@@ -359719,22 +359278,6 @@ window.SWIM_DATA = {
      "seconds": 30.33,
      "place": "14",
      "points": 491
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "11:48",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "02:28.06",
-     "seedSeconds": 148.06
     },
     {
      "date": "2026-11-28",
@@ -359744,13 +359287,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "19:14",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "02:07.74",
-     "seedSeconds": 127.74
+     "timeStr": "02:07.72",
+     "seconds": 127.72,
+     "place": "9",
+     "points": 644
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:26.36",
+     "seconds": 146.36,
+     "place": "7",
+     "points": 541
     }
-   ]
+   ],
+   "future": []
   },
   "2009|לירי·נידם": {
    "id": "2009|לירי·נידם",
@@ -361434,22 +360990,6 @@ window.SWIM_DATA = {
      "seconds": 34.79,
      "place": "19",
      "points": 381
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:45",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "00:29.99",
-     "seedSeconds": 29.99
     },
     {
      "date": "2026-11-28",
@@ -361459,13 +360999,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "19:05",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:17.65",
-     "seedSeconds": 137.65
+     "timeStr": "02:14.47",
+     "seconds": 134.47,
+     "place": "21",
+     "points": 552
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:29.84",
+     "seconds": 29.84,
+     "place": "37",
+     "points": 447
     }
-   ]
+   ],
+   "future": []
   },
   "2011|גרונאו·נטלי": {
    "id": "2011|גרונאו·נטלי",
@@ -363409,22 +362962,6 @@ window.SWIM_DATA = {
      "seconds": 35.23,
      "place": "25",
      "points": 367
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:12",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "00:31.04",
-     "seedSeconds": 31.04
     },
     {
      "date": "2026-11-28",
@@ -363434,13 +362971,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:34",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "02:20.30",
-     "seedSeconds": 140.3
+     "timeStr": "02:17.89",
+     "seconds": 137.89,
+     "place": "14",
+     "points": 511
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:30.78",
+     "seconds": 30.78,
+     "place": "52",
+     "points": 408
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אלה·מלול": {
    "id": "2014|אלה·מלול",
@@ -364177,9 +363727,7 @@ window.SWIM_DATA = {
      "seconds": 38.01,
      "place": "53",
      "points": 292
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -364188,11 +363736,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "10:18",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:21.90",
-     "seedSeconds": 81.9
+     "timeStr": "01:18.48",
+     "seconds": 78.48,
+     "place": "45",
+     "points": 326
     },
     {
      "date": "2026-11-28",
@@ -364202,13 +363749,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "18:20",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "02:42.84",
-     "seedSeconds": 162.84
+     "timeStr": "02:33.77 NMin",
+     "seconds": null,
+     "place": "46",
+     "points": 369
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ויסברוט·רותם": {
    "id": "2013|ויסברוט·רותם",
@@ -365151,22 +364698,6 @@ window.SWIM_DATA = {
      "seconds": 34.41,
      "place": "45",
      "points": 336
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:07",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "00:32.60",
-     "seedSeconds": 32.6
     },
     {
      "date": "2026-11-28",
@@ -365176,13 +364707,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "16:38",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:21.98",
-     "seedSeconds": 81.98
+     "timeStr": "01:18.98",
+     "seconds": 78.98,
+     "place": "41",
+     "points": 339
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:31.95",
+     "seconds": 31.95,
+     "place": "76",
+     "points": 364
     }
-   ]
+   ],
+   "future": []
   },
   "2013|זלינגר·נדב": {
    "id": "2013|זלינגר·נדב",
@@ -366840,9 +366384,7 @@ window.SWIM_DATA = {
      "seconds": 32.72,
      "place": "18",
      "points": 308
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -366851,11 +366393,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:46",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:10.62",
-     "seedSeconds": 70.62
+     "timeStr": "01:09.20",
+     "seconds": 69.2,
+     "place": "20",
+     "points": 340
     },
     {
      "date": "2026-11-28",
@@ -366865,11 +366406,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:54",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:13.75",
-     "seedSeconds": 73.75
+     "timeStr": "01:11.98",
+     "seconds": 71.98,
+     "place": "29",
+     "points": 320
     },
     {
      "date": "2026-11-28",
@@ -366879,13 +366419,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:44",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:21.47",
-     "seedSeconds": 141.47
+     "timeStr": "02:18.84",
+     "seconds": 138.84,
+     "place": "38",
+     "points": 358
     }
-   ]
+   ],
+   "future": []
   },
   "2011|לפל·תום": {
    "id": "2011|לפל·תום",
@@ -367533,9 +367073,7 @@ window.SWIM_DATA = {
      "seconds": 28.85,
      "place": "74",
      "points": 403
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -367544,13 +367082,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:18",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:07.14",
-     "seedSeconds": 67.14
+     "timeStr": "01:07.52",
+     "seconds": 67.52,
+     "place": "60",
+     "points": 388
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אחמד·עזבה": {
    "id": "2013|אחמד·עזבה",
@@ -367964,9 +367502,7 @@ window.SWIM_DATA = {
      "seconds": 36.41,
      "place": "50",
      "points": 223
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -367975,13 +367511,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "09:24",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:34.48",
-     "seedSeconds": 34.48
+     "timeStr": "00:31.63",
+     "seconds": 31.63,
+     "place": "84",
+     "points": 249
     }
-   ]
+   ],
+   "future": []
   },
   "2011|יונתן·סייג": {
    "id": "2011|יונתן·סייג",
@@ -369299,9 +368835,7 @@ window.SWIM_DATA = {
      "seconds": 34.87,
      "place": "51",
      "points": 323
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -369310,13 +368844,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "09:06",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "00:33.13",
-     "seedSeconds": 33.13
+     "timeStr": "00:31.54",
+     "seconds": 31.54,
+     "place": "65",
+     "points": 379
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אופק·נועם": {
    "id": "2008|אופק·נועם",
@@ -370571,9 +370105,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "108",
      "points": 310
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -370582,13 +370114,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "09:54",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:29.00",
-     "seedSeconds": 29.0
+     "timeStr": "00:29.05",
+     "seconds": 29.05,
+     "place": "124",
+     "points": 321
     }
-   ]
+   ],
+   "future": []
   },
   "2005|אן·מרסי·נגירה": {
    "id": "2005|אן·מרסי·נגירה",
@@ -373727,22 +373259,6 @@ window.SWIM_DATA = {
      "seconds": 312.19,
      "place": "5",
      "points": 548
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:30.11",
-     "seedSeconds": 150.11
     },
     {
      "date": "2026-11-28",
@@ -373752,13 +373268,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:12.32",
-     "seedSeconds": 72.32
+     "timeStr": "01:08.88",
+     "seconds": 68.88,
+     "place": "9",
+     "points": 512
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "18",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אלה·בלאו": {
    "id": "2010|אלה·בלאו",
@@ -376790,36 +376319,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "15",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:57",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "00:27.40",
-     "seedSeconds": 27.4
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "11:55",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "02:30.04",
-     "seedSeconds": 150.04
     },
     {
      "date": "2026-11-28",
@@ -376829,13 +376328,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:18",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:07.10",
-     "seedSeconds": 67.1
+     "timeStr": "01:05.70",
+     "seconds": 65.7,
+     "place": "43",
+     "points": 422
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:22.94",
+     "seconds": 142.94,
+     "place": "27",
+     "points": 417
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:27.59",
+     "seconds": 27.59,
+     "place": "107",
+     "points": 375
     }
-   ]
+   ],
+   "future": []
   },
   "2011|רייכמן·תום": {
    "id": "2011|רייכמן·תום",
@@ -378014,9 +377539,7 @@ window.SWIM_DATA = {
      "seconds": 29.88,
      "place": "40",
      "points": 405
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -378025,11 +377548,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "11:09",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:04.44",
-     "seedSeconds": 64.44
+     "timeStr": "01:03.47",
+     "seconds": 63.47,
+     "place": "38",
+     "points": 441
     },
     {
      "date": "2026-11-28",
@@ -378039,13 +377561,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:24",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "01:03.42",
-     "seedSeconds": 63.42
+     "timeStr": "01:03.44",
+     "seconds": 63.44,
+     "place": "32",
+     "points": 468
     }
-   ]
+   ],
+   "future": []
   },
   "2011|הלמן·נטלי": {
    "id": "2011|הלמן·נטלי",
@@ -379302,22 +378824,6 @@ window.SWIM_DATA = {
      "seconds": 314.17,
      "place": "6",
      "points": 537
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:51",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "00:27.73",
-     "seedSeconds": 27.73
     },
     {
      "date": "2026-11-28",
@@ -379327,11 +378833,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:59",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:06.56",
-     "seedSeconds": 66.56
+     "timeStr": "01:07.94",
+     "seconds": 67.94,
+     "place": "11",
+     "points": 502
     },
     {
      "date": "2026-11-28",
@@ -379341,13 +378846,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:10",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:07.63",
-     "seedSeconds": 67.63
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "39",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:27.93",
+     "seconds": 27.93,
+     "place": "9",
+     "points": 546
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מאיה·רנדלר": {
    "id": "2011|מאיה·רנדלר",
@@ -380202,9 +379720,7 @@ window.SWIM_DATA = {
      "seconds": 159.54,
      "place": "20",
      "points": 405
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -380213,11 +379729,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:55",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:15.15",
-     "seedSeconds": 75.15
+     "timeStr": "01:14.19",
+     "seconds": 74.19,
+     "place": "29",
+     "points": 386
     },
     {
      "date": "2026-11-28",
@@ -380227,13 +379742,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:17.28",
-     "seedSeconds": 77.28
+     "timeStr": "01:12.73",
+     "seconds": 72.73,
+     "place": "20",
+     "points": 435
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מיכל·פורת": {
    "id": "2011|מיכל·פורת",
@@ -380775,9 +380290,7 @@ window.SWIM_DATA = {
      "seconds": 33.68,
      "place": "46",
      "points": 359
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -380786,13 +380299,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "09:42",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "00:33.10",
-     "seedSeconds": 33.1
+     "timeStr": "00:32.92",
+     "seconds": 32.92,
+     "place": "63",
+     "points": 333
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דגן·יוני": {
    "id": "2010|דגן·יוני",
@@ -382723,36 +382236,6 @@ window.SWIM_DATA = {
      "seconds": 26.78,
      "place": "2",
      "points": 504
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:36",
-     "heat": "10",
-     "lane": "4",
-     "seedStr": "00:27.73",
-     "seedSeconds": 27.73
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:00",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:02.73",
-     "seedSeconds": 62.73
     },
     {
      "date": "2026-11-28",
@@ -382762,13 +382245,39 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:56",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:08.36",
-     "seedSeconds": 68.36
+     "timeStr": "01:07.74",
+     "seconds": 67.74,
+     "place": "1",
+     "points": 543
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:01.80",
+     "seconds": 61.8,
+     "place": "2",
+     "points": 507
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:26.15",
+     "seconds": 26.15,
+     "place": "12",
+     "points": 440
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בן·גיא·ישראל": {
    "id": "2012|בן·גיא·ישראל",
@@ -383583,22 +383092,6 @@ window.SWIM_DATA = {
      "seconds": 32.16,
      "place": "53",
      "points": 291
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "11:33",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "02:30.85",
-     "seedSeconds": 150.85
     },
     {
      "date": "2026-11-28",
@@ -383608,13 +383101,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:52",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:23.13",
-     "seedSeconds": 83.13
+     "timeStr": "01:16.80",
+     "seconds": 76.8,
+     "place": "14",
+     "points": 372
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:29.61",
+     "seconds": 149.61,
+     "place": "14",
+     "points": 364
     }
-   ]
+   ],
+   "future": []
   },
   "2008|איתן·קניז'ניק": {
    "id": "2008|איתן·קניז'ניק",
@@ -385544,22 +385050,6 @@ window.SWIM_DATA = {
      "seconds": 32.57,
      "place": "23",
      "points": 397
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "09:19",
-     "heat": "14",
-     "lane": "1",
-     "seedStr": "00:29.19",
-     "seedSeconds": 29.19
     },
     {
      "date": "2026-11-28",
@@ -385569,13 +385059,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "18:34",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "02:20.51",
-     "seedSeconds": 140.51
+     "timeStr": "02:23.14",
+     "seconds": 143.14,
+     "place": "25",
+     "points": 457
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "ע.ל.ה עצמה רעננה",
+     "timeStr": "00:29.41",
+     "seconds": 29.41,
+     "place": "24",
+     "points": 467
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אוזן·איתן": {
    "id": "2012|אוזן·איתן",
@@ -386364,22 +385867,6 @@ window.SWIM_DATA = {
      "seconds": 294.85,
      "place": "13",
      "points": 505
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "11:37",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "02:17.47",
-     "seedSeconds": 137.47
     },
     {
      "date": "2026-11-28",
@@ -386389,13 +385876,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:58",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "02:06.30",
-     "seedSeconds": 126.3
+     "timeStr": "02:00.43",
+     "seconds": 120.43,
+     "place": "1",
+     "points": 548
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:15.02",
+     "seconds": 135.02,
+     "place": "1",
+     "points": 495
     }
-   ]
+   ],
+   "future": []
   },
   "2012|יואב·שמיר": {
    "id": "2012|יואב·שמיר",
@@ -387236,22 +386736,6 @@ window.SWIM_DATA = {
      "seconds": 60.93,
      "place": "38",
      "points": 398
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "11:37",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:23.50",
-     "seedSeconds": 143.5
     },
     {
      "date": "2026-11-28",
@@ -387261,11 +386745,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:54",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:13.97",
-     "seedSeconds": 73.97
+     "timeStr": "01:10.86",
+     "seconds": 70.86,
+     "place": "22",
+     "points": 336
     },
     {
      "date": "2026-11-28",
@@ -387275,13 +386758,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:55",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "02:09.95",
-     "seedSeconds": 129.95
+     "timeStr": "02:13.03",
+     "seconds": 133.03,
+     "place": "27",
+     "points": 407
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:22.26",
+     "seconds": 142.26,
+     "place": "7",
+     "points": 423
     }
-   ]
+   ],
+   "future": []
   },
   "2010|כנרת·נתן": {
    "id": "2010|כנרת·נתן",
@@ -388278,22 +387774,6 @@ window.SWIM_DATA = {
      "seconds": 31.03,
      "place": "21",
      "points": 459
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:51",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "00:27.87",
-     "seedSeconds": 27.87
     },
     {
      "date": "2026-11-28",
@@ -388303,13 +387783,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "19:11",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "02:10.89",
-     "seedSeconds": 130.89
+     "timeStr": "02:15.10",
+     "seconds": 135.1,
+     "place": "23",
+     "points": 544
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:28.70",
+     "seconds": 28.7,
+     "place": "19",
+     "points": 503
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אביגיל·פורת": {
    "id": "2008|אביגיל·פורת",
@@ -391879,9 +391372,7 @@ window.SWIM_DATA = {
      "seconds": 265.49,
      "place": "3",
      "points": 691
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -391890,11 +391381,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "11:13",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:00.04",
-     "seedSeconds": 60.04
+     "timeStr": "00:59.57",
+     "seconds": 59.57,
+     "place": "21",
+     "points": 534
     },
     {
      "date": "2026-11-28",
@@ -391904,13 +391394,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "19:41",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "01:54.64",
-     "seedSeconds": 114.64
+     "timeStr": "01:53.39",
+     "seconds": 113.39,
+     "place": "12",
+     "points": 657
     }
-   ]
+   ],
+   "future": []
   },
   "2007|יואב·סגל": {
    "id": "2007|יואב·סגל",
@@ -393085,22 +392575,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "114",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "10:01",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "00:26.27",
-     "seedSeconds": 26.27
     },
     {
      "date": "2026-11-28",
@@ -393110,13 +392584,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "11:58",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "02:22.38",
-     "seedSeconds": 142.38
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "36",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2009|איוונוב·דניס": {
    "id": "2009|איוונוב·דניס",
@@ -395073,22 +394560,6 @@ window.SWIM_DATA = {
      "seconds": 30.0,
      "place": "12",
      "points": 508
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:48",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "02:22.11",
-     "seedSeconds": 142.11
     },
     {
      "date": "2026-11-28",
@@ -395098,13 +394569,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:05",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:16.15",
-     "seedSeconds": 136.15
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "39",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "02:32.67",
+     "seconds": 152.67,
+     "place": "8",
+     "points": 477
     }
-   ]
+   ],
+   "future": []
   },
   "2011|הסל·מאיה": {
    "id": "2011|הסל·מאיה",
@@ -396697,9 +396181,7 @@ window.SWIM_DATA = {
      "seconds": 565.32,
      "place": "14",
      "points": 602
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -396708,13 +396190,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "19:11",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:08.83",
-     "seedSeconds": 128.83
+     "timeStr": "02:07.87",
+     "seconds": 127.87,
+     "place": "10",
+     "points": 642
     }
-   ]
+   ],
+   "future": []
   },
   "2011|נטע·פרופס": {
    "id": "2011|נטע·פרופס",
@@ -397464,22 +396946,6 @@ window.SWIM_DATA = {
      "seconds": 75.12,
      "place": "5",
      "points": 394
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:48",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "00:29.28",
-     "seedSeconds": 29.28
     },
     {
      "date": "2026-11-28",
@@ -397489,13 +396955,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:04",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:15.12",
-     "seedSeconds": 75.12
+     "timeStr": "01:15.06",
+     "seconds": 75.06,
+     "place": "30",
+     "points": 395
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:29.94",
+     "seconds": 29.94,
+     "place": "39",
+     "points": 443
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מעוז·עדי": {
    "id": "2013|מעוז·עדי",
@@ -398492,22 +397971,6 @@ window.SWIM_DATA = {
      "seconds": 29.75,
      "place": "2",
      "points": 609
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:21",
-     "heat": "15",
-     "lane": "5",
-     "seedStr": "00:27.31",
-     "seedSeconds": 27.31
     },
     {
      "date": "2026-11-28",
@@ -398517,11 +397980,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:31",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "01:03.59",
-     "seedSeconds": 63.59
+     "timeStr": "01:03.77",
+     "seconds": 63.77,
+     "place": "2",
+     "points": 607
     },
     {
      "date": "2026-11-28",
@@ -398531,13 +397993,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:48",
-     "heat": "10",
-     "lane": "5",
-     "seedStr": "01:06.28",
-     "seedSeconds": 66.28
+     "timeStr": "01:05.98",
+     "seconds": 65.98,
+     "place": "1",
+     "points": 582
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:27.26",
+     "seconds": 27.26,
+     "place": "2",
+     "points": 587
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מאיה·קרבקוב": {
    "id": "2012|מאיה·קרבקוב",
@@ -399287,22 +398762,6 @@ window.SWIM_DATA = {
      "seconds": 65.13,
      "place": "32",
      "points": 459
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:18",
-     "heat": "13",
-     "lane": "5",
-     "seedStr": "00:29.42",
-     "seedSeconds": 29.42
     },
     {
      "date": "2026-11-28",
@@ -399312,13 +398771,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:46",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "01:20.62",
-     "seedSeconds": 80.62
+     "timeStr": "01:24.59",
+     "seconds": 84.59,
+     "place": "19",
+     "points": 400
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:29.38",
+     "seconds": 29.38,
+     "place": "23",
+     "points": 469
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלה·רג'יניאנו": {
    "id": "2012|אלה·רג'יניאנו",
@@ -400807,22 +400279,6 @@ window.SWIM_DATA = {
      "seconds": 178.02,
      "place": "17",
      "points": 412
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "02:45.88",
-     "seedSeconds": 165.88
     },
     {
      "date": "2026-11-28",
@@ -400832,13 +400288,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "19:02",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "02:24.93",
-     "seedSeconds": 144.93
+     "timeStr": "02:15.13",
+     "seconds": 135.13,
+     "place": "24",
+     "points": 543
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:45.46",
+     "seconds": 165.46,
+     "place": "13",
+     "points": 375
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בקר·לינוי": {
    "id": "2012|בקר·לינוי",
@@ -401692,22 +401161,6 @@ window.SWIM_DATA = {
      "seconds": 140.35,
      "place": "22",
      "points": 485
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:13",
-     "heat": "10",
-     "lane": "1",
-     "seedStr": "00:30.84",
-     "seedSeconds": 30.84
     },
     {
      "date": "2026-11-28",
@@ -401717,13 +401170,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "11:22",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:33.31",
-     "seedSeconds": 153.31
+     "timeStr": "02:28.98",
+     "seconds": 148.98,
+     "place": "2",
+     "points": 513
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:29.03",
+     "seconds": 29.03,
+     "place": "17",
+     "points": 486
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דרור·קרן": {
    "id": "2012|דרור·קרן",
@@ -402525,22 +401991,6 @@ window.SWIM_DATA = {
      "seconds": 74.64,
      "place": "2",
      "points": 402
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:15",
-     "heat": "11",
-     "lane": "5",
-     "seedStr": "00:30.16",
-     "seedSeconds": 30.16
     },
     {
      "date": "2026-11-28",
@@ -402550,13 +402000,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:46",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "01:14.64",
-     "seedSeconds": 74.64
+     "timeStr": "01:13.65",
+     "seconds": 73.65,
+     "place": "12",
+     "points": 418
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:29.31",
+     "seconds": 29.31,
+     "place": "22",
+     "points": 472
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אליזבט·קריב": {
    "id": "2012|אליזבט·קריב",
@@ -402994,22 +402457,6 @@ window.SWIM_DATA = {
      "seconds": 65.37,
      "place": "2",
      "points": 454
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:18",
-     "heat": "13",
-     "lane": "3",
-     "seedStr": "00:29.61",
-     "seedSeconds": 29.61
     },
     {
      "date": "2026-11-28",
@@ -403019,13 +402466,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:26",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "01:15.06",
-     "seedSeconds": 75.06
+     "timeStr": "01:16.02",
+     "seconds": 76.02,
+     "place": "30",
+     "points": 358
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:29.50",
+     "seconds": 29.5,
+     "place": "29",
+     "points": 463
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יודולוביץ·מילנה": {
    "id": "2013|יודולוביץ·מילנה",
@@ -403840,9 +403300,7 @@ window.SWIM_DATA = {
      "seconds": 33.46,
      "place": "38",
      "points": 366
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -403851,11 +403309,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "10:23",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:16.42",
-     "seedSeconds": 76.42
+     "timeStr": "01:12.74",
+     "seconds": 72.74,
+     "place": "19",
+     "points": 409
     },
     {
      "date": "2026-11-28",
@@ -403865,13 +403322,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "18:34",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "02:20.36",
-     "seedSeconds": 140.36
+     "timeStr": "02:16.24",
+     "seconds": 136.24,
+     "place": "11",
+     "points": 530
     }
-   ]
+   ],
+   "future": []
   },
   "2011|דניאל·קופרשטיין": {
    "id": "2011|דניאל·קופרשטיין",
@@ -404736,9 +404193,7 @@ window.SWIM_DATA = {
      "seconds": 37.04,
      "place": "44",
      "points": 316
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -404747,13 +404202,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "09:07",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:32.43",
-     "seedSeconds": 32.43
+     "timeStr": "00:32.97",
+     "seconds": 32.97,
+     "place": "93",
+     "points": 332
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אמה·סופיר": {
    "id": "2012|אמה·סופיר",
@@ -405516,9 +404971,7 @@ window.SWIM_DATA = {
      "seconds": 183.94,
      "place": "27",
      "points": 373
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -405527,13 +404980,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:42",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:26.49",
-     "seedSeconds": 86.49
+     "timeStr": "01:26.17",
+     "seconds": 86.17,
+     "place": "28",
+     "points": 379
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אילה·ואלצר": {
    "id": "2011|אילה·ואלצר",
@@ -406281,9 +405734,7 @@ window.SWIM_DATA = {
      "seconds": 34.08,
      "place": "17",
      "points": 405
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -406292,11 +405743,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "10:26",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "01:15.09",
-     "seedSeconds": 75.09
+     "timeStr": "01:12.43",
+     "seconds": 72.43,
+     "place": "15",
+     "points": 414
     },
     {
      "date": "2026-11-28",
@@ -406306,13 +405756,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "16:32",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:27.31",
-     "seedSeconds": 87.31
+     "timeStr": "01:20.15",
+     "seconds": 80.15,
+     "place": "50",
+     "points": 325
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גוזוב·יעל": {
    "id": "2013|גוזוב·יעל",
@@ -406946,9 +406396,7 @@ window.SWIM_DATA = {
      "seconds": 87.31,
      "place": "24",
      "points": 364
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -406957,11 +406405,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:40",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:20.20",
-     "seedSeconds": 80.2
+     "timeStr": "01:17.09",
+     "seconds": 77.09,
+     "place": "28",
+     "points": 365
     },
     {
      "date": "2026-11-28",
@@ -406971,13 +406418,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:23",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "02:30.97",
-     "seedSeconds": 150.97
+     "timeStr": "02:25.04",
+     "seconds": 145.04,
+     "place": "30",
+     "points": 439
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ארלין·גרין": {
    "id": "2013|ארלין·גרין",
@@ -407556,22 +407003,6 @@ window.SWIM_DATA = {
      "seconds": 37.13,
      "place": "45",
      "points": 313
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:09",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "00:32.28",
-     "seedSeconds": 32.28
     },
     {
      "date": "2026-11-28",
@@ -407581,13 +407012,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "10:13",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:26.72",
-     "seedSeconds": 86.72
+     "timeStr": "01:22.34",
+     "seconds": 82.34,
+     "place": "58",
+     "points": 282
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:32.11",
+     "seconds": 32.11,
+     "place": "78",
+     "points": 359
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ליטבינוב·לילך": {
    "id": "2011|ליטבינוב·לילך",
@@ -408363,22 +407807,6 @@ window.SWIM_DATA = {
      "seconds": 159.97,
      "place": "3",
      "points": 439
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:45",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "00:30.11",
-     "seedSeconds": 30.11
     },
     {
      "date": "2026-11-28",
@@ -408388,13 +407816,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:04",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:13.44",
-     "seedSeconds": 73.44
+     "timeStr": "01:14.43",
+     "seconds": 74.43,
+     "place": "27",
+     "points": 405
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:30.59",
+     "seconds": 30.59,
+     "place": "46",
+     "points": 415
     }
-   ]
+   ],
+   "future": []
   },
   "2008|ברונפמן·מארק": {
    "id": "2008|ברונפמן·מארק",
@@ -409467,22 +408908,6 @@ window.SWIM_DATA = {
      "seconds": 24.24,
      "place": "2",
      "points": 553
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:08",
-     "heat": "16",
-     "lane": "2",
-     "seedStr": "00:24.16",
-     "seedSeconds": 24.16
     },
     {
      "date": "2026-11-28",
@@ -409492,13 +408917,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:26",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "01:02.66",
-     "seedSeconds": 62.66
+     "timeStr": "01:02.79",
+     "seconds": 62.79,
+     "place": "26",
+     "points": 483
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:25.10",
+     "seconds": 25.1,
+     "place": "35",
+     "points": 498
     }
-   ]
+   ],
+   "future": []
   },
   "2011|קוטרו·שגיב": {
    "id": "2011|קוטרו·שגיב",
@@ -411066,9 +410504,7 @@ window.SWIM_DATA = {
      "seconds": 529.76,
      "place": "26",
      "points": 574
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -411077,13 +410513,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "19:32",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:59.37",
-     "seedSeconds": 119.37
+     "timeStr": "01:56.78",
+     "seconds": 116.78,
+     "place": "21",
+     "points": 602
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתן·שץ": {
    "id": "2012|איתן·שץ",
@@ -411990,9 +411426,7 @@ window.SWIM_DATA = {
      "seconds": 28.66,
      "place": "15",
      "points": 411
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -412001,11 +411435,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "10:48",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "01:09.12",
-     "seedSeconds": 69.12
+     "timeStr": "01:00.96",
+     "seconds": 60.96,
+     "place": "3",
+     "points": 498
     },
     {
      "date": "2026-11-28",
@@ -412015,13 +411448,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:55",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "02:12.44",
-     "seedSeconds": 132.44
+     "timeStr": "02:03.52",
+     "seconds": 123.52,
+     "place": "6",
+     "points": 508
     }
-   ]
+   ],
+   "future": []
   },
   "2010|יניב·ספוקוייני": {
    "id": "2010|יניב·ספוקוייני",
@@ -413380,9 +412813,7 @@ window.SWIM_DATA = {
      "seconds": 27.21,
      "place": "16",
      "points": 536
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -413391,11 +412822,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "11:15",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "00:59.18",
-     "seedSeconds": 59.18
+     "timeStr": "00:59.30",
+     "seconds": 59.3,
+     "place": "19",
+     "points": 541
     },
     {
      "date": "2026-11-28",
@@ -413405,13 +412835,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:24",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "01:02.93",
-     "seedSeconds": 62.93
+     "timeStr": "00:59.79",
+     "seconds": 59.79,
+     "place": "10",
+     "points": 559
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דניאל·פלייטמן": {
    "id": "2010|דניאל·פלייטמן",
@@ -414356,36 +413786,6 @@ window.SWIM_DATA = {
      "seconds": 54.74,
      "place": "40",
      "points": 549
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "10:03",
-     "heat": "11",
-     "lane": "2",
-     "seedStr": "00:25.94",
-     "seedSeconds": 25.94
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:58",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "02:17.66",
-     "seedSeconds": 137.66
     },
     {
      "date": "2026-11-28",
@@ -414395,13 +413795,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "19:23",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "02:08.00",
-     "seedSeconds": 128.0
+     "timeStr": "02:01.52",
+     "seconds": 121.52,
+     "place": "50",
+     "points": 534
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:18.21",
+     "seconds": 138.21,
+     "place": "23",
+     "points": 462
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:25.46",
+     "seconds": 25.46,
+     "place": "50",
+     "points": 477
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אבדייאב·גל": {
    "id": "2012|אבדייאב·גל",
@@ -415320,22 +414746,6 @@ window.SWIM_DATA = {
      "seconds": 26.96,
      "place": "4",
      "points": 494
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:39",
-     "heat": "12",
-     "lane": "5",
-     "seedStr": "00:26.33",
-     "seedSeconds": 26.33
     },
     {
      "date": "2026-11-28",
@@ -415345,13 +414755,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:00",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:04.83",
-     "seedSeconds": 64.83
+     "timeStr": "01:04.27",
+     "seconds": 64.27,
+     "place": "7",
+     "points": 450
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:26.11",
+     "seconds": 26.11,
+     "place": "11",
+     "points": 442
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אילנצ'קו·מטביי": {
    "id": "2011|אילנצ'קו·מטביי",
@@ -416463,22 +415886,6 @@ window.SWIM_DATA = {
      "seconds": 295.59,
      "place": "38",
      "points": 501
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:40",
-     "heat": "13",
-     "lane": "5",
-     "seedStr": "00:25.67",
-     "seedSeconds": 25.67
     },
     {
      "date": "2026-11-28",
@@ -416488,13 +415895,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:00",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:02.80",
-     "seedSeconds": 62.8
+     "timeStr": "01:00.26",
+     "seconds": 60.26,
+     "place": "1",
+     "points": 546
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:25.10",
+     "seconds": 25.1,
+     "place": "2",
+     "points": 498
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אריאל·גרונטווגה": {
    "id": "2011|אריאל·גרונטווגה",
@@ -417569,22 +416989,6 @@ window.SWIM_DATA = {
      "seconds": 130.05,
      "place": "17",
      "points": 535
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:51",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "03:06.81",
-     "seedSeconds": 186.81
     },
     {
      "date": "2026-11-28",
@@ -417594,13 +416998,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "19:17",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "02:20.79",
-     "seedSeconds": 140.79
+     "timeStr": "02:00.56",
+     "seconds": 120.56,
+     "place": "41",
+     "points": 547
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:18.71",
+     "seconds": 138.71,
+     "place": "24",
+     "points": 457
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אליאם·מדבדב": {
    "id": "2012|אליאם·מדבדב",
@@ -418442,22 +417859,6 @@ window.SWIM_DATA = {
      "seconds": 144.33,
      "place": "14",
      "points": 392
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "09:37",
-     "heat": "11",
-     "lane": "8",
-     "seedStr": "00:27.73",
-     "seedSeconds": 27.73
     },
     {
      "date": "2026-11-28",
@@ -418467,11 +417868,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:56",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:12.11",
-     "seedSeconds": 72.11
+     "timeStr": "01:06.82",
+     "seconds": 66.82,
+     "place": "11",
+     "points": 401
     },
     {
      "date": "2026-11-28",
@@ -418481,13 +417881,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:58",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "02:08.10",
-     "seedSeconds": 128.1
+     "timeStr": "02:04.06",
+     "seconds": 124.06,
+     "place": "8",
+     "points": 502
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:27.09",
+     "seconds": 27.09,
+     "place": "21",
+     "points": 396
     }
-   ]
+   ],
+   "future": []
   },
   "2010|גורלוב·לוקיאן": {
    "id": "2010|גורלוב·לוקיאן",
@@ -419894,22 +419307,6 @@ window.SWIM_DATA = {
      "seconds": 27.36,
      "place": "6",
      "points": 473
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:39",
-     "heat": "12",
-     "lane": "4",
-     "seedStr": "00:26.16",
-     "seedSeconds": 26.16
     },
     {
      "date": "2026-11-28",
@@ -419919,11 +419316,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "10:50",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "01:05.72",
-     "seedSeconds": 65.72
+     "timeStr": "01:03.39",
+     "seconds": 63.39,
+     "place": "8",
+     "points": 443
     },
     {
      "date": "2026-11-28",
@@ -419933,13 +419329,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:00",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:05.16",
-     "seedSeconds": 65.16
+     "timeStr": "01:05.44",
+     "seconds": 65.44,
+     "place": "9",
+     "points": 427
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:26.03",
+     "seconds": 26.03,
+     "place": "10",
+     "points": 446
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ארי·ניתאי": {
    "id": "2012|ארי·ניתאי",
@@ -420767,22 +420176,6 @@ window.SWIM_DATA = {
      "seconds": 28.22,
      "place": "10",
      "points": 431
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:39",
-     "heat": "12",
-     "lane": "2",
-     "seedStr": "00:26.64",
-     "seedSeconds": 26.64
     },
     {
      "date": "2026-11-28",
@@ -420792,11 +420185,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "16:58",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:09.26",
-     "seedSeconds": 69.26
+     "timeStr": "01:09.65",
+     "seconds": 69.65,
+     "place": "16",
+     "points": 354
     },
     {
      "date": "2026-11-28",
@@ -420806,13 +420198,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "18:55",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "02:10.55",
-     "seedSeconds": 130.55
+     "timeStr": "02:04.52",
+     "seconds": 124.52,
+     "place": "10",
+     "points": 496
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:25.68",
+     "seconds": 25.68,
+     "place": "7",
+     "points": 465
     }
-   ]
+   ],
+   "future": []
   },
   "2012|נדב·עמיהוד": {
    "id": "2012|נדב·עמיהוד",
@@ -421523,9 +420928,7 @@ window.SWIM_DATA = {
      "seconds": 154.64,
      "place": "3",
      "points": 469
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -421534,13 +420937,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:56",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:16.44",
-     "seedSeconds": 76.44
+     "timeStr": "01:12.05",
+     "seconds": 72.05,
+     "place": "4",
+     "points": 451
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איגור·מורבסקי": {
    "id": "2012|איגור·מורבסקי",
@@ -422264,22 +421667,6 @@ window.SWIM_DATA = {
      "seconds": 123.94,
      "place": "2",
      "points": 503
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:40",
-     "heat": "13",
-     "lane": "7",
-     "seedStr": "00:25.98",
-     "seedSeconds": 25.98
     },
     {
      "date": "2026-11-28",
@@ -422289,13 +421676,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:58",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "02:03.94",
-     "seedSeconds": 123.94
+     "timeStr": "02:04.21",
+     "seconds": 124.21,
+     "place": "9",
+     "points": 500
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:25.92",
+     "seconds": 25.92,
+     "place": "9",
+     "points": 452
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אשלי·נמסניקוב": {
    "id": "2012|אשלי·נמסניקוב",
@@ -423418,22 +422818,6 @@ window.SWIM_DATA = {
      "seconds": 34.2,
      "place": "47",
      "points": 388
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:58",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "00:27.30",
-     "seedSeconds": 27.3
     },
     {
      "date": "2026-11-28",
@@ -423443,13 +422827,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "19:29",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "02:03.15",
-     "seedSeconds": 123.15
+     "timeStr": "02:00.78",
+     "seconds": 120.78,
+     "place": "45",
+     "points": 544
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:26.01",
+     "seconds": 26.01,
+     "place": "69",
+     "points": 447
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גיא·לוי": {
    "id": "2012|גיא·לוי",
@@ -424017,9 +423414,7 @@ window.SWIM_DATA = {
      "seconds": 170.53,
      "place": "20",
      "points": 349
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -424028,13 +423423,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:50",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:30.10",
-     "seedSeconds": 90.1
+     "timeStr": "01:18.17",
+     "seconds": 78.17,
+     "place": "19",
+     "points": 353
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גיא·לביא": {
    "id": "2012|גיא·לביא",
@@ -425144,22 +424539,6 @@ window.SWIM_DATA = {
      "seconds": 31.34,
      "place": "11",
      "points": 351
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:27",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "00:32.30",
-     "seedSeconds": 32.3
     },
     {
      "date": "2026-11-28",
@@ -425169,13 +424548,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "10:46",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:11.68",
-     "seedSeconds": 71.68
+     "timeStr": "01:06.22",
+     "seconds": 66.22,
+     "place": "12",
+     "points": 388
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:28.47",
+     "seconds": 28.47,
+     "place": "44",
+     "points": 341
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בריסקין·גיל": {
    "id": "2012|בריסקין·גיל",
@@ -425858,9 +425250,7 @@ window.SWIM_DATA = {
      "seconds": 309.71,
      "place": "158",
      "points": 321
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -425869,13 +425259,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "09:30",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "00:30.71",
-     "seedSeconds": 30.71
+     "timeStr": "00:30.78",
+     "seconds": 30.78,
+     "place": "73",
+     "points": 270
     }
-   ]
+   ],
+   "future": []
   },
   "2011|שטרנפיין·שלו": {
    "id": "2011|שטרנפיין·שלו",
@@ -426714,36 +426104,6 @@ window.SWIM_DATA = {
      "seconds": 30.03,
      "place": "93",
      "points": 357
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "09:55",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "00:28.62",
-     "seedSeconds": 28.62
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:51",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -426753,13 +426113,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:14",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:10.10",
-     "seedSeconds": 70.1
+     "timeStr": "01:08.95",
+     "seconds": 68.95,
+     "place": "68",
+     "points": 365
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:32.79",
+     "seconds": 152.79,
+     "place": "31",
+     "points": 342
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:28.12",
+     "seconds": 28.12,
+     "place": "115",
+     "points": 354
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלן·דוידוב": {
    "id": "2012|אלן·דוידוב",
@@ -427973,22 +427359,6 @@ window.SWIM_DATA = {
      "seconds": 62.74,
      "place": "53",
      "points": 365
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:37",
-     "heat": "11",
-     "lane": "2",
-     "seedStr": "00:27.64",
-     "seedSeconds": 27.64
     },
     {
      "date": "2026-11-28",
@@ -427998,13 +427368,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "18:44",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "02:23.00",
-     "seedSeconds": 143.0
+     "timeStr": "02:17.36",
+     "seconds": 137.36,
+     "place": "36",
+     "points": 369
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:27.95",
+     "seconds": 27.95,
+     "place": "31",
+     "points": 360
     }
-   ]
+   ],
+   "future": []
   },
   "2011|טומצ'ינסקי·מישאל·מישל": {
    "id": "2011|טומצ'ינסקי·מישאל·מישל",
@@ -429545,36 +428928,6 @@ window.SWIM_DATA = {
      "seconds": 33.77,
      "place": "2",
      "points": 592
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:49",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:28.50",
-     "seedSeconds": 28.5
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:11.06",
-     "seedSeconds": 71.06
     },
     {
      "date": "2026-11-28",
@@ -429584,13 +428937,39 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:02",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:14.08",
-     "seedSeconds": 74.08
+     "timeStr": "01:13.11",
+     "seconds": 73.11,
+     "place": "4",
+     "points": 620
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:07.90",
+     "seconds": 67.9,
+     "place": "5",
+     "points": 534
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:28.11",
+     "seconds": 28.11,
+     "place": "12",
+     "points": 535
     }
-   ]
+   ],
+   "future": []
   },
   "2012|נועה·קמינסקי": {
    "id": "2012|נועה·קמינסקי",
@@ -430509,36 +429888,6 @@ window.SWIM_DATA = {
      "seconds": 156.83,
      "place": "2",
      "points": 603
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:21",
-     "heat": "15",
-     "lane": "1",
-     "seedStr": "00:28.03",
-     "seedSeconds": 28.03
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:48",
-     "heat": "10",
-     "lane": "3",
-     "seedStr": "01:08.49",
-     "seedSeconds": 68.49
     },
     {
      "date": "2026-11-28",
@@ -430548,13 +429897,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:46",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "01:14.40",
-     "seedSeconds": 74.4
+     "timeStr": "01:13.54",
+     "seconds": 73.54,
+     "place": "2",
+     "points": 609
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:07.17",
+     "seconds": 67.17,
+     "place": "2",
+     "points": 552
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:28.00",
+     "seconds": 28.0,
+     "place": "6",
+     "points": 542
     }
-   ]
+   ],
+   "future": []
   },
   "2013|עדן·שץ": {
    "id": "2013|עדן·שץ",
@@ -431487,22 +430862,6 @@ window.SWIM_DATA = {
      "seconds": 32.59,
      "place": "25",
      "points": 396
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:46",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "01:13.29",
-     "seedSeconds": 73.29
     },
     {
      "date": "2026-11-28",
@@ -431512,13 +430871,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:44",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:23.88",
-     "seedSeconds": 83.88
+     "timeStr": "01:17.90",
+     "seconds": 77.9,
+     "place": "3",
+     "points": 512
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:11.72",
+     "seconds": 71.72,
+     "place": "7",
+     "points": 453
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דניאל·יהודיאן": {
    "id": "2012|דניאל·יהודיאן",
@@ -432697,36 +432069,6 @@ window.SWIM_DATA = {
      "seconds": 171.11,
      "place": "8",
      "points": 464
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "09:16",
-     "heat": "12",
-     "lane": "1",
-     "seedStr": "00:30.00",
-     "seedSeconds": 30.0
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:22",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "02:48.69",
-     "seedSeconds": 168.69
     },
     {
      "date": "2026-11-28",
@@ -432736,13 +432078,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:44",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:23.00",
-     "seedSeconds": 83.0
+     "timeStr": "01:22.16",
+     "seconds": 82.16,
+     "place": "10",
+     "points": 437
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:57.54 NMin",
+     "seconds": null,
+     "place": "10",
+     "points": 303
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:29.50",
+     "seconds": 29.5,
+     "place": "29",
+     "points": 463
     }
-   ]
+   ],
+   "future": []
   },
   "2012|עלמה·פלדמן": {
    "id": "2012|עלמה·פלדמן",
@@ -433401,22 +432769,6 @@ window.SWIM_DATA = {
      "seconds": 31.59,
      "place": "13",
      "points": 435
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:18",
-     "heat": "13",
-     "lane": "2",
-     "seedStr": "00:29.64",
-     "seedSeconds": 29.64
     },
     {
      "date": "2026-11-28",
@@ -433426,13 +432778,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "16:46",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "01:14.99",
-     "seedSeconds": 74.99
+     "timeStr": "01:12.95",
+     "seconds": 72.95,
+     "place": "10",
+     "points": 431
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:29.49",
+     "seconds": 29.49,
+     "place": "27",
+     "points": 463
     }
-   ]
+   ],
+   "future": []
   },
   "2012|נחמין·סופי": {
    "id": "2012|נחמין·סופי",
@@ -434520,22 +433885,6 @@ window.SWIM_DATA = {
      "seconds": 181.69,
      "place": "22",
      "points": 387
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:44",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "01:16.38",
-     "seedSeconds": 76.38
     },
     {
      "date": "2026-11-28",
@@ -434545,13 +433894,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:44",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:22.75",
-     "seedSeconds": 82.75
+     "timeStr": "01:24.24",
+     "seconds": 84.24,
+     "place": "16",
+     "points": 405
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "DQ / SW 9.4",
+     "seconds": null,
+     "place": "74",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2011|לוזין·מייקל": {
    "id": "2011|לוזין·מייקל",
@@ -435457,22 +434819,6 @@ window.SWIM_DATA = {
      "seconds": 276.74,
      "place": "8",
      "points": 610
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:30",
-     "heat": "10",
-     "lane": "6",
-     "seedStr": "00:58.15",
-     "seedSeconds": 58.15
     },
     {
      "date": "2026-11-28",
@@ -435482,13 +434828,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:14",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:03.75",
-     "seedSeconds": 63.75
+     "timeStr": "01:03.76",
+     "seconds": 63.76,
+     "place": "5",
+     "points": 651
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:58.14",
+     "seconds": 58.14,
+     "place": "4",
+     "points": 608
     }
-   ]
+   ],
+   "future": []
   },
   "2008|בוייקה·מיקיטה": {
    "id": "2008|בוייקה·מיקיטה",
@@ -437521,36 +436880,6 @@ window.SWIM_DATA = {
      "seconds": 29.72,
      "place": "88",
      "points": 369
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "09:58",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "00:27.20",
-     "seedSeconds": 27.2
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "17:22",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:04.48",
-     "seedSeconds": 64.48
     },
     {
      "date": "2026-11-28",
@@ -437560,13 +436889,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:06",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:14.17",
-     "seedSeconds": 74.17
+     "timeStr": "01:15.86",
+     "seconds": 75.86,
+     "place": "37",
+     "points": 386
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:07.19",
+     "seconds": 67.19,
+     "place": "57",
+     "points": 394
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:27.27",
+     "seconds": 27.27,
+     "place": "100",
+     "points": 388
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ולדי·פיסחוב": {
    "id": "2012|ולדי·פיסחוב",
@@ -438875,9 +438230,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "36",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -438886,11 +438239,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "10:50",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "01:02.24",
-     "seedSeconds": 62.24
+     "timeStr": "01:02.05",
+     "seconds": 62.05,
+     "place": "6",
+     "points": 472
     },
     {
      "date": "2026-11-28",
@@ -438900,13 +438252,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:56",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:08.44",
-     "seedSeconds": 68.44
+     "timeStr": "01:09.23",
+     "seconds": 69.23,
+     "place": "2",
+     "points": 509
     }
-   ]
+   ],
+   "future": []
   },
   "2011|איליה·שאמדקו": {
    "id": "2011|איליה·שאמדקו",
@@ -440590,22 +439942,6 @@ window.SWIM_DATA = {
      "seconds": 29.27,
      "place": "81",
      "points": 386
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "09:59",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "00:26.70",
-     "seedSeconds": 26.7
     },
     {
      "date": "2026-11-28",
@@ -440615,13 +439951,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:06",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:15.32",
-     "seedSeconds": 75.32
+     "timeStr": "01:11.93",
+     "seconds": 71.93,
+     "place": "30",
+     "points": 453
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:26.86",
+     "seconds": 26.86,
+     "place": "92",
+     "points": 406
     }
-   ]
+   ],
+   "future": []
   },
   "2011|בן·יפתח·צבי": {
    "id": "2011|בן·יפתח·צבי",
@@ -441397,22 +440746,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "52",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:58",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "00:27.31",
-     "seedSeconds": 27.31
     },
     {
      "date": "2026-11-28",
@@ -441422,13 +440755,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:24",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "01:03.87",
-     "seedSeconds": 63.87
+     "timeStr": "01:02.04",
+     "seconds": 62.04,
+     "place": "22",
+     "points": 501
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:25.79",
+     "seconds": 25.79,
+     "place": "63",
+     "points": 459
     }
-   ]
+   ],
+   "future": []
   },
   "2011|לאון·סמיאוסוב": {
    "id": "2011|לאון·סמיאוסוב",
@@ -443850,22 +443196,6 @@ window.SWIM_DATA = {
      "seconds": 33.28,
      "place": "62",
      "points": 262
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:31",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "00:30.03",
-     "seedSeconds": 30.03
     },
     {
      "date": "2026-11-28",
@@ -443875,13 +443205,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "10:38",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:17.54",
-     "seedSeconds": 77.54
+     "timeStr": "01:14.38",
+     "seconds": 74.38,
+     "place": "43",
+     "points": 274
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:29.78",
+     "seconds": 29.78,
+     "place": "62",
+     "points": 298
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מיכאל·נוביקוב": {
    "id": "2012|מיכאל·נוביקוב",
@@ -444670,36 +444013,6 @@ window.SWIM_DATA = {
      "seconds": 33.33,
      "place": "63",
      "points": 261
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "09:24",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "00:35.28",
-     "seedSeconds": 35.28
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:26",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:58.56",
-     "seedSeconds": 178.56
     },
     {
      "date": "2026-11-28",
@@ -444709,13 +444022,39 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:54",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:14.30",
-     "seedSeconds": 74.3
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "47",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:43.84 NMin",
+     "seconds": null,
+     "place": "23",
+     "points": 277
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:30.90",
+     "seconds": 30.9,
+     "place": "75",
+     "points": 267
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מקסים·קסיאננקו": {
    "id": "2011|מקסים·קסיאננקו",
@@ -455521,9 +454860,7 @@ window.SWIM_DATA = {
      "seconds": 41.15,
      "place": "6",
      "points": 327
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -455532,25 +454869,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "10:18",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:22.26",
-     "seedSeconds": 82.26
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "16:40",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:20.85",
-     "seedSeconds": 80.85
+     "timeStr": "01:23.64 NMin",
+     "seconds": null,
+     "place": "62",
+     "points": 269
     },
     {
      "date": "2026-11-28",
@@ -455560,13 +454882,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "17:42",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:28.41",
-     "seedSeconds": 88.41
+     "timeStr": "01:30.24",
+     "seconds": 90.24,
+     "place": "40",
+     "points": 330
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "01:21.01",
+     "seconds": 81.01,
+     "place": "56",
+     "points": 314
     }
-   ]
+   ],
+   "future": []
   },
   "2012|נועם·פורת": {
    "id": "2012|נועם·פורת",
@@ -497865,22 +497200,6 @@ window.SWIM_DATA = {
      "seconds": 34.97,
      "place": "12",
      "points": 184
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:25",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "00:33.92",
-     "seedSeconds": 33.92
     },
     {
      "date": "2026-11-28",
@@ -497890,13 +497209,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:27.46",
-     "seedSeconds": 87.46
+     "timeStr": "01:28.23 NMin",
+     "seconds": null,
+     "place": "44",
+     "points": 174
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "DQ / SW 4.4",
+     "seconds": null,
+     "place": "103",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אלמוג·דן": {
    "id": "2015|אלמוג·דן",
@@ -505523,9 +504855,7 @@ window.SWIM_DATA = {
      "seconds": 36.52,
      "place": "77",
      "points": 281
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -505534,13 +504864,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "09:10",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "00:31.63",
-     "seedSeconds": 31.63
+     "timeStr": "00:31.98",
+     "seconds": 31.98,
+     "place": "77",
+     "points": 363
     }
-   ]
+   ],
+   "future": []
   },
   "2014|סיני·תבור": {
    "id": "2014|סיני·תבור",
@@ -506199,22 +505529,6 @@ window.SWIM_DATA = {
      "seconds": 192.01,
      "place": "39",
      "points": 328
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:01",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:35.63",
-     "seedSeconds": 35.63
     },
     {
      "date": "2026-11-28",
@@ -506224,13 +505538,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "17:38",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:31.79",
-     "seedSeconds": 91.79
+     "timeStr": "01:30.29",
+     "seconds": 90.29,
+     "place": "41",
+     "points": 329
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:34.65",
+     "seconds": 34.65,
+     "place": "112",
+     "points": 286
     }
-   ]
+   ],
+   "future": []
   },
   "2015|הראל·יובל": {
    "id": "2015|הראל·יובל",
@@ -515406,22 +514733,6 @@ window.SWIM_DATA = {
      "seconds": 178.31,
      "place": "14",
      "points": 410
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:07",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:32.45",
-     "seedSeconds": 32.45
     },
     {
      "date": "2026-11-28",
@@ -515431,13 +514742,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "17:44",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:24.66",
-     "seedSeconds": 84.66
+     "timeStr": "01:23.83",
+     "seconds": 83.83,
+     "place": "14",
+     "points": 411
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:30.96",
+     "seconds": 30.96,
+     "place": "54",
+     "points": 400
     }
-   ]
+   ],
+   "future": []
   },
   "2015|דניאל·קרפ": {
    "id": "2015|דניאל·קרפ",
@@ -517235,22 +516559,6 @@ window.SWIM_DATA = {
      "seconds": 64.86,
      "place": "72",
      "points": 330
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל פליפר חדרה",
-     "startTime": "09:30",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:30.30",
-     "seedSeconds": 30.3
     },
     {
      "date": "2026-11-28",
@@ -517260,13 +516568,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "10:43",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:14.94",
-     "seedSeconds": 74.94
+     "timeStr": "01:10.87",
+     "seconds": 70.87,
+     "place": "29",
+     "points": 317
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל פליפר חדרה",
+     "timeStr": "00:29.81",
+     "seconds": 29.81,
+     "place": "63",
+     "points": 297
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ינאי·פרופיס": {
    "id": "2014|ינאי·פרופיס",
@@ -518456,22 +517777,6 @@ window.SWIM_DATA = {
      "seconds": 33.57,
      "place": "64",
      "points": 256
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל פליפר חדרה",
-     "startTime": "09:24",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:34.65",
-     "seedSeconds": 34.65
     },
     {
      "date": "2026-11-28",
@@ -518481,13 +517786,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "11:26",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "03:04.28",
-     "seedSeconds": 184.28
+     "timeStr": "02:45.72 NMin",
+     "seconds": null,
+     "place": "24",
+     "points": 268
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל פליפר חדרה",
+     "timeStr": "00:30.50",
+     "seconds": 30.5,
+     "place": "68",
+     "points": 277
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אדם·סיאפין": {
    "id": "2015|אדם·סיאפין",
@@ -519081,22 +518399,6 @@ window.SWIM_DATA = {
      "seconds": 36.61,
      "place": "51",
      "points": 220
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל פליפר חדרה",
-     "startTime": "09:27",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "00:33.07",
-     "seedSeconds": 33.07
     },
     {
      "date": "2026-11-28",
@@ -519106,13 +518408,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "10:33",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:23.90",
-     "seedSeconds": 83.9
+     "timeStr": "01:19.70 NMin",
+     "seconds": null,
+     "place": "55",
+     "points": 222
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל פליפר חדרה",
+     "timeStr": "00:32.48 NMin",
+     "seconds": null,
+     "place": "88",
+     "points": 229
     }
-   ]
+   ],
+   "future": []
   },
   "2014|איסקוב·רעי": {
    "id": "2014|איסקוב·רעי",
@@ -520510,22 +519825,6 @@ window.SWIM_DATA = {
      "seconds": 30.98,
      "place": "19",
      "points": 461
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "09:46",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "00:29.76",
-     "seedSeconds": 29.76
     },
     {
      "date": "2026-11-28",
@@ -520535,13 +519834,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "02:47.76",
-     "seedSeconds": 167.76
+     "timeStr": "02:41.66",
+     "seconds": 161.66,
+     "place": "12",
+     "points": 402
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:29.11",
+     "seconds": 29.11,
+     "place": "27",
+     "points": 482
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מרי·פלייטמן": {
    "id": "2012|מרי·פלייטמן",
@@ -521785,22 +521097,6 @@ window.SWIM_DATA = {
      "seconds": 29.97,
      "place": "5",
      "points": 509
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "09:19",
-     "heat": "14",
-     "lane": "5",
-     "seedStr": "00:28.51",
-     "seedSeconds": 28.51
     },
     {
      "date": "2026-11-28",
@@ -521810,13 +521106,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:22",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:28.23",
-     "seedSeconds": 148.23
+     "timeStr": "02:29.44",
+     "seconds": 149.44,
+     "place": "3",
+     "points": 509
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:28.38",
+     "seconds": 28.38,
+     "place": "11",
+     "points": 520
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אמיליה·מרצ'נקו": {
    "id": "2010|אמיליה·מרצ'נקו",
@@ -522785,22 +522094,6 @@ window.SWIM_DATA = {
      "seconds": 78.78,
      "place": "4",
      "points": 299
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:16",
-     "heat": "12",
-     "lane": "4",
-     "seedStr": "00:29.78",
-     "seedSeconds": 29.78
     },
     {
      "date": "2026-11-28",
@@ -522810,13 +522103,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:46",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "01:14.10",
-     "seedSeconds": 74.1
+     "timeStr": "01:15.07",
+     "seconds": 75.07,
+     "place": "19",
+     "points": 395
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:29.07",
+     "seconds": 29.07,
+     "place": "18",
+     "points": 484
     }
-   ]
+   ],
+   "future": []
   },
   "2011|סלבסקי·עידן": {
    "id": "2011|סלבסקי·עידן",
@@ -523930,22 +523236,6 @@ window.SWIM_DATA = {
      "seconds": 27.5,
      "place": "38",
      "points": 465
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:58",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "02:14.60",
-     "seedSeconds": 134.6
     },
     {
      "date": "2026-11-28",
@@ -523955,13 +523245,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "19:32",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "02:00.47",
-     "seedSeconds": 120.47
+     "timeStr": "02:00.64",
+     "seconds": 120.64,
+     "place": "43",
+     "points": 546
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:10.11",
+     "seconds": 130.11,
+     "place": "12",
+     "points": 553
     }
-   ]
+   ],
+   "future": []
   },
   "2011|דניאל·נויקס": {
    "id": "2011|דניאל·נויקס",
@@ -524672,22 +523975,6 @@ window.SWIM_DATA = {
      "seconds": 27.09,
      "place": "4",
      "points": 487
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:03",
-     "heat": "11",
-     "lane": "1",
-     "seedStr": "00:26.00",
-     "seedSeconds": 26.0
     },
     {
      "date": "2026-11-28",
@@ -524697,13 +523984,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:20",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:05.34",
-     "seedSeconds": 65.34
+     "timeStr": "01:03.30",
+     "seconds": 63.3,
+     "place": "30",
+     "points": 471
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:25.72",
+     "seconds": 25.72,
+     "place": "60",
+     "points": 463
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אביב·פרידמן": {
    "id": "2012|אביב·פרידמן",
@@ -525843,22 +525143,6 @@ window.SWIM_DATA = {
      "seconds": 29.59,
      "place": "22",
      "points": 374
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:37",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "02:29.73",
-     "seedSeconds": 149.73
     },
     {
      "date": "2026-11-28",
@@ -525868,13 +525152,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:44",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "02:20.04",
-     "seedSeconds": 140.04
+     "timeStr": "02:07.73",
+     "seconds": 127.73,
+     "place": "16",
+     "points": 460
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:21.61",
+     "seconds": 141.61,
+     "place": "5",
+     "points": 429
     }
-   ]
+   ],
+   "future": []
   },
   "2011|יונתן·קונסון": {
    "id": "2011|יונתן·קונסון",
@@ -526728,36 +526025,6 @@ window.SWIM_DATA = {
      "seconds": 29.98,
      "place": "92",
      "points": 359
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "09:55",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "00:28.79",
-     "seedSeconds": 28.79
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:51",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:39.00",
-     "seedSeconds": 159.0
     },
     {
      "date": "2026-11-28",
@@ -526767,13 +526034,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:14",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:09.37",
-     "seedSeconds": 69.37
+     "timeStr": "01:08.35",
+     "seconds": 68.35,
+     "place": "65",
+     "points": 374
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:34.70",
+     "seconds": 154.7,
+     "place": "32",
+     "points": 329
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:28.54",
+     "seconds": 28.54,
+     "place": "123",
+     "points": 338
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלין·רטנר": {
    "id": "2011|אלין·רטנר",
@@ -527653,9 +526946,7 @@ window.SWIM_DATA = {
      "seconds": 32.64,
      "place": "27",
      "points": 461
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -527664,11 +526955,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:59",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:07.31",
-     "seedSeconds": 67.31
+     "timeStr": "01:08.18",
+     "seconds": 68.18,
+     "place": "13",
+     "points": 497
     },
     {
      "date": "2026-11-28",
@@ -527678,13 +526968,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:08",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:10.78",
-     "seedSeconds": 70.78
+     "timeStr": "01:12.45",
+     "seconds": 72.45,
+     "place": "19",
+     "points": 440
     }
-   ]
+   ],
+   "future": []
   },
   "2011|דמלין·תהל": {
    "id": "2011|דמלין·תהל",
@@ -528668,9 +527958,7 @@ window.SWIM_DATA = {
      "seconds": 614.38,
      "place": "64",
      "points": 469
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -528679,11 +527967,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:59",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:06.61",
-     "seedSeconds": 66.61
+     "timeStr": "01:06.12",
+     "seconds": 66.12,
+     "place": "7",
+     "points": 545
     },
     {
      "date": "2026-11-28",
@@ -528693,13 +527980,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:08",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:10.50",
-     "seedSeconds": 70.5
+     "timeStr": "01:09.10",
+     "seconds": 69.1,
+     "place": "10",
+     "points": 507
     }
-   ]
+   ],
+   "future": []
   },
   "2011|קרן·רומם": {
    "id": "2011|קרן·רומם",
@@ -529462,9 +528749,7 @@ window.SWIM_DATA = {
      "seconds": 29.78,
      "place": "29",
      "points": 450
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -529473,11 +528758,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:59",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:08.10",
-     "seedSeconds": 68.1
+     "timeStr": "01:08.99",
+     "seconds": 68.99,
+     "place": "16",
+     "points": 480
     },
     {
      "date": "2026-11-28",
@@ -529487,13 +528771,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:12.89",
-     "seedSeconds": 72.89
+     "timeStr": "01:13.84",
+     "seconds": 73.84,
+     "place": "24",
+     "points": 415
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אלון·מנדל": {
    "id": "2008|אלון·מנדל",
@@ -530746,9 +530030,7 @@ window.SWIM_DATA = {
      "seconds": 27.75,
      "place": "22",
      "points": 505
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -530757,11 +530039,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "11:11",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:02.42",
-     "seedSeconds": 62.42
+     "timeStr": "01:00.85",
+     "seconds": 60.85,
+     "place": "29",
+     "points": 501
     },
     {
      "date": "2026-11-28",
@@ -530771,13 +530052,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:20",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:06.38",
-     "seedSeconds": 66.38
+     "timeStr": "01:03.83",
+     "seconds": 63.83,
+     "place": "34",
+     "points": 460
     }
-   ]
+   ],
+   "future": []
   },
   "2012|קליין·שגיב": {
    "id": "2012|קליין·שגיב",
@@ -531733,9 +531014,7 @@ window.SWIM_DATA = {
      "seconds": 167.27,
      "place": "6",
      "points": 370
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -531744,13 +531023,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:06",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:15.20",
-     "seedSeconds": 75.2
+     "timeStr": "01:15.25",
+     "seconds": 75.25,
+     "place": "35",
+     "points": 396
     }
-   ]
+   ],
+   "future": []
   },
   "2011|דרוניצ'ב·תומר": {
    "id": "2011|דרוניצ'ב·תומר",
@@ -532628,9 +531907,7 @@ window.SWIM_DATA = {
      "seconds": 31.46,
      "place": "46",
      "points": 311
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -532639,13 +531916,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:15.76",
-     "seedSeconds": 75.76
+     "timeStr": "01:13.92",
+     "seconds": 73.92,
+     "place": "39",
+     "points": 296
     }
-   ]
+   ],
+   "future": []
   },
   "2015|לורין·עומר": {
    "id": "2015|לורין·עומר",
@@ -540478,22 +539755,6 @@ window.SWIM_DATA = {
      "seconds": 30.69,
      "place": "4",
      "points": 411
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:15",
-     "heat": "11",
-     "lane": "7",
-     "seedStr": "00:30.37",
-     "seedSeconds": 30.37
     },
     {
      "date": "2026-11-28",
@@ -540503,11 +539764,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "10:16",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:23.27",
-     "seedSeconds": 83.27
+     "timeStr": "01:23.21 NMin",
+     "seconds": null,
+     "place": "61",
+     "points": 273
     },
     {
      "date": "2026-11-28",
@@ -540517,11 +539777,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:34",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:24.96",
-     "seedSeconds": 84.96
+     "timeStr": "01:20.68",
+     "seconds": 80.68,
+     "place": "52",
+     "points": 318
     },
     {
      "date": "2026-11-28",
@@ -540531,13 +539790,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "18:23",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "02:33.03",
-     "seedSeconds": 153.03
+     "timeStr": "02:32.33 NMin",
+     "seconds": null,
+     "place": "42",
+     "points": 379
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:30.40",
+     "seconds": 30.4,
+     "place": "44",
+     "points": 423
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אלמה·גולברג": {
    "id": "2015|אלמה·גולברג",
@@ -552892,22 +552164,6 @@ window.SWIM_DATA = {
      "seconds": 135.22,
      "place": "1",
      "points": 387
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "11:30",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "02:58.48",
-     "seedSeconds": 178.48
     },
     {
      "date": "2026-11-28",
@@ -552917,11 +552173,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:58",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:07.48",
-     "seedSeconds": 67.48
+     "timeStr": "01:06.65",
+     "seconds": 66.65,
+     "place": "10",
+     "points": 404
     },
     {
      "date": "2026-11-28",
@@ -552931,13 +552186,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "18:58",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "02:06.50",
-     "seedSeconds": 126.5
+     "timeStr": "02:03.62",
+     "seconds": 123.62,
+     "place": "7",
+     "points": 507
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "02:23.93",
+     "seconds": 143.93,
+     "place": "9",
+     "points": 409
     }
-   ]
+   ],
+   "future": []
   },
   "2013|דניאל·כהן": {
    "id": "2013|דניאל·כהן",
@@ -558158,22 +557426,6 @@ window.SWIM_DATA = {
      "seconds": 162.53,
      "place": "10",
      "points": 284
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "11:30",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:42.53",
-     "seedSeconds": 162.53
     },
     {
      "date": "2026-11-28",
@@ -558183,11 +557435,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:15.42",
-     "seedSeconds": 75.42
+     "timeStr": "01:13.40",
+     "seconds": 73.4,
+     "place": "34",
+     "points": 302
     },
     {
      "date": "2026-11-28",
@@ -558197,13 +557448,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "18:51",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:16.84",
-     "seedSeconds": 136.84
+     "timeStr": "02:15.32",
+     "seconds": 135.32,
+     "place": "32",
+     "points": 386
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "02:39.72",
+     "seconds": 159.72,
+     "place": "22",
+     "points": 299
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גלעד·ישראל": {
    "id": "2013|גלעד·ישראל",
@@ -560115,22 +559379,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "12",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:34",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "00:28.78",
-     "seedSeconds": 28.78
     },
     {
      "date": "2026-11-28",
@@ -560140,11 +559388,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "10:46",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:10.42",
-     "seedSeconds": 70.42
+     "timeStr": "01:10.83",
+     "seconds": 70.83,
+     "place": "28",
+     "points": 317
     },
     {
      "date": "2026-11-28",
@@ -560154,13 +559401,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:54",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:13.67",
-     "seedSeconds": 73.67
+     "timeStr": "01:12.31",
+     "seconds": 72.31,
+     "place": "31",
+     "points": 316
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:28.62",
+     "seconds": 28.62,
+     "place": "47",
+     "points": 336
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איל·פורת": {
    "id": "2013|איל·פורת",
@@ -561208,36 +560468,6 @@ window.SWIM_DATA = {
      "seconds": 42.19,
      "place": "11",
      "points": 206
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "11:26",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "03:08.95",
-     "seedSeconds": 188.95
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:16.86",
-     "seedSeconds": 76.86
     },
     {
      "date": "2026-11-28",
@@ -561247,13 +560477,39 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "17:48",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:04.29",
-     "seedSeconds": 124.29
+     "timeStr": "01:33.32 NMin",
+     "seconds": null,
+     "place": "33",
+     "points": 207
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "01:17.57 NMin",
+     "seconds": null,
+     "place": "41",
+     "points": 256
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "02:53.85 NMin",
+     "seconds": null,
+     "place": "26",
+     "points": 232
     }
-   ]
+   ],
+   "future": []
   },
   "2015|ירדן·מורנו": {
    "id": "2015|ירדן·מורנו",
@@ -565911,9 +565167,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "65",
      "points": 241
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -565922,13 +565176,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "09:27",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "00:32.19",
-     "seedSeconds": 32.19
+     "timeStr": "DQ / SW 4.4",
+     "seconds": null,
+     "place": "103",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2014|יאן·סידלב": {
    "id": "2014|יאן·סידלב",
@@ -566637,22 +565891,6 @@ window.SWIM_DATA = {
      "seconds": 35.91,
      "place": "46",
      "points": 233
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל פליפר חדרה",
-     "startTime": "09:28",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "00:31.93",
-     "seedSeconds": 31.93
     },
     {
      "date": "2026-11-28",
@@ -566662,13 +565900,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "10:38",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:18.26",
-     "seedSeconds": 78.26
+     "timeStr": "01:18.44 NMin",
+     "seconds": null,
+     "place": "54",
+     "points": 233
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל פליפר חדרה",
+     "timeStr": "00:30.68",
+     "seconds": 30.68,
+     "place": "71",
+     "points": 272
     }
-   ]
+   ],
+   "future": []
   },
   "2014|כץ·מיכאל": {
    "id": "2014|כץ·מיכאל",
@@ -567507,9 +566758,7 @@ window.SWIM_DATA = {
      "seconds": 92.72,
      "place": "16",
      "points": 136
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -567518,13 +566767,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "09:22",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:35.81",
-     "seedSeconds": 35.81
+     "timeStr": "00:34.70 NMin",
+     "seconds": null,
+     "place": "99",
+     "points": 188
     }
-   ]
+   ],
+   "future": []
   },
   "2015|לב·סמירנוב": {
    "id": "2015|לב·סמירנוב",
@@ -568040,9 +567289,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "38",
      "points": 202
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -568051,13 +567298,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "09:27",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "00:32.80",
-     "seedSeconds": 32.8
+     "timeStr": "00:33.24 NMin",
+     "seconds": null,
+     "place": "92",
+     "points": 214
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אברמוב·סמיר": {
    "id": "2014|אברמוב·סמיר",
@@ -577923,9 +577170,7 @@ window.SWIM_DATA = {
      "seconds": 58.69,
      "place": "24",
      "points": 445
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -577934,13 +577179,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:30",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "00:26.60",
-     "seedSeconds": 26.6
+     "timeStr": "00:27.75",
+     "seconds": 27.75,
+     "place": "29",
+     "points": 368
     }
-   ]
+   ],
+   "future": []
   },
   "2012|כץ·נועם": {
    "id": "2012|כץ·נועם",
@@ -579442,22 +578687,6 @@ window.SWIM_DATA = {
      "seconds": 30.66,
      "place": "8",
      "points": 375
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:39",
-     "heat": "12",
-     "lane": "8",
-     "seedStr": "00:27.11",
-     "seedSeconds": 27.11
     },
     {
      "date": "2026-11-28",
@@ -579467,11 +578696,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "10:48",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "01:08.32",
-     "seedSeconds": 68.32
+     "timeStr": "01:08.22",
+     "seconds": 68.22,
+     "place": "17",
+     "points": 355
     },
     {
      "date": "2026-11-28",
@@ -579481,13 +578709,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "16:56",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:12.51",
-     "seedSeconds": 72.51
+     "timeStr": "01:12.17",
+     "seconds": 72.17,
+     "place": "30",
+     "points": 318
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:26.87",
+     "seconds": 26.87,
+     "place": "20",
+     "points": 406
     }
-   ]
+   ],
+   "future": []
   },
   "2013|רזניק·שילה": {
    "id": "2013|רזניק·שילה",
@@ -582791,22 +582032,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "29",
      "points": 287
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:36",
-     "heat": "10",
-     "lane": "1",
-     "seedStr": "00:28.28",
-     "seedSeconds": 28.28
     },
     {
      "date": "2026-11-28",
@@ -582816,13 +582041,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "17:50",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:25.93",
-     "seedSeconds": 85.93
+     "timeStr": "01:21.50",
+     "seconds": 81.5,
+     "place": "23",
+     "points": 312
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:29.09",
+     "seconds": 29.09,
+     "place": "54",
+     "points": 320
     }
-   ]
+   ],
+   "future": []
   },
   "2013|עתליה·פרץ": {
    "id": "2013|עתליה·פרץ",
@@ -601917,9 +601155,7 @@ window.SWIM_DATA = {
      "seconds": 296.71,
      "place": "1",
      "points": 638
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -601928,11 +601164,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:31",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "01:05.27",
-     "seedSeconds": 65.27
+     "timeStr": "01:03.70",
+     "seconds": 63.7,
+     "place": "1",
+     "points": 609
     },
     {
      "date": "2026-11-28",
@@ -601942,13 +601177,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:46",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "01:14.51",
-     "seedSeconds": 74.51
+     "timeStr": "01:12.36",
+     "seconds": 72.36,
+     "place": "1",
+     "points": 640
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גנאיים·הלה·יזיד": {
    "id": "2012|גנאיים·הלה·יזיד",
@@ -603439,9 +602674,7 @@ window.SWIM_DATA = {
      "seconds": 61.86,
      "place": "13",
      "points": 536
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -603450,13 +602683,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מועדון שחייה כפר תבור",
-     "startTime": "18:37",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "02:14.36",
-     "seedSeconds": 134.36
+     "timeStr": "02:11.29",
+     "seconds": 131.29,
+     "place": "2",
+     "points": 593
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אבו·איהאב·סילין·ריא": {
    "id": "2012|אבו·איהאב·סילין·ריא",
@@ -604375,9 +603608,7 @@ window.SWIM_DATA = {
      "seconds": 32.41,
      "place": "22",
      "points": 403
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -604386,13 +603617,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "16:42",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "01:18.32",
-     "seedSeconds": 78.32
+     "timeStr": "01:16.18",
+     "seconds": 76.18,
+     "place": "24",
+     "points": 378
     }
-   ]
+   ],
+   "future": []
   },
   "2010|גלי·פרנקל": {
    "id": "2010|גלי·פרנקל",
@@ -605463,9 +604694,7 @@ window.SWIM_DATA = {
      "seconds": 35.41,
      "place": "29",
      "points": 361
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -605474,13 +604703,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "10:23",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:17.52",
-     "seedSeconds": 77.52
+     "timeStr": "01:16.32",
+     "seconds": 76.32,
+     "place": "32",
+     "points": 354
     }
-   ]
+   ],
+   "future": []
   },
   "2013|שיר·שפיגל": {
    "id": "2013|שיר·שפיגל",
@@ -607856,22 +607085,6 @@ window.SWIM_DATA = {
      "seconds": 32.8,
      "place": "29",
      "points": 388
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:16",
-     "heat": "12",
-     "lane": "6",
-     "seedStr": "00:29.90",
-     "seedSeconds": 29.9
     },
     {
      "date": "2026-11-28",
@@ -607881,13 +607094,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:30",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "02:22.19",
-     "seedSeconds": 142.19
+     "timeStr": "02:19.48",
+     "seconds": 139.48,
+     "place": "18",
+     "points": 494
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:29.29",
+     "seconds": 29.29,
+     "place": "21",
+     "points": 473
     }
-   ]
+   ],
+   "future": []
   },
   "2013|די·יעל·קסטרו": {
    "id": "2013|די·יעל·קסטרו",
@@ -608598,9 +607824,7 @@ window.SWIM_DATA = {
      "seconds": 32.64,
      "place": "26",
      "points": 394
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -608609,11 +607833,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:18",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:21.22",
-     "seedSeconds": 81.22
+     "timeStr": "01:17.99",
+     "seconds": 77.99,
+     "place": "41",
+     "points": 332
     },
     {
      "date": "2026-11-28",
@@ -608623,13 +607846,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:38",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:21.51",
-     "seedSeconds": 81.51
+     "timeStr": "01:19.44",
+     "seconds": 79.44,
+     "place": "43",
+     "points": 333
     }
-   ]
+   ],
+   "future": []
   },
   "2012|הדס·ממאן": {
    "id": "2012|הדס·ממאן",
@@ -610310,9 +609533,7 @@ window.SWIM_DATA = {
      "seconds": 66.53,
      "place": "46",
      "points": 430
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -610321,11 +609542,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:16.73",
-     "seedSeconds": 76.73
+     "timeStr": "DQ / SW 6.4",
+     "seconds": null,
+     "place": "65",
+     "points": 0
     },
     {
      "date": "2026-11-28",
@@ -610335,11 +609555,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:42",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "01:17.86",
-     "seedSeconds": 77.86
+     "timeStr": "01:16.62",
+     "seconds": 76.62,
+     "place": "25",
+     "points": 372
     },
     {
      "date": "2026-11-28",
@@ -610349,13 +609568,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:27",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "02:25.46",
-     "seedSeconds": 145.46
+     "timeStr": "02:23.60",
+     "seconds": 143.6,
+     "place": "27",
+     "points": 453
     }
-   ]
+   ],
+   "future": []
   },
   "2014|לפטב·סופיה": {
    "id": "2014|לפטב·סופיה",
@@ -611040,22 +610259,6 @@ window.SWIM_DATA = {
      "seconds": 34.27,
      "place": "18",
      "points": 399
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:03",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "00:34.28",
-     "seedSeconds": 34.28
     },
     {
      "date": "2026-11-28",
@@ -611065,13 +610268,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:23",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:12.65",
-     "seedSeconds": 72.65
+     "timeStr": "01:12.70",
+     "seconds": 72.7,
+     "place": "18",
+     "points": 410
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:31.90",
+     "seconds": 31.9,
+     "place": "73",
+     "points": 366
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אדיסון·רונה": {
    "id": "2013|אדיסון·רונה",
@@ -611393,9 +610609,7 @@ window.SWIM_DATA = {
      "seconds": 37.6,
      "place": "48",
      "points": 302
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -611404,13 +610618,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מועדון שחייה כפר תבור",
-     "startTime": "16:30",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:17.01",
+     "seconds": 77.01,
+     "place": "27",
+     "points": 366
     }
-   ]
+   ],
+   "future": []
   },
   "2012|זבידאת·סאמר·סמא": {
    "id": "2012|זבידאת·סאמר·סמא",
@@ -612286,9 +611500,7 @@ window.SWIM_DATA = {
      "seconds": 34.08,
      "place": "42",
      "points": 346
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -612297,13 +611509,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:32",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:29.81",
-     "seedSeconds": 89.81
+     "timeStr": "01:20.23",
+     "seconds": 80.23,
+     "place": "51",
+     "points": 324
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אליאס·קארול·ראמי": {
    "id": "2008|אליאס·קארול·ראמי",
@@ -612999,9 +612211,7 @@ window.SWIM_DATA = {
      "seconds": 34.74,
      "place": "49",
      "points": 327
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -613010,13 +612220,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "16:36",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:22.22",
-     "seedSeconds": 82.22
+     "timeStr": "01:17.54",
+     "seconds": 77.54,
+     "place": "32",
+     "points": 359
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גוני·צפדיה": {
    "id": "2013|גוני·צפדיה",
@@ -613507,22 +612717,6 @@ window.SWIM_DATA = {
      "seconds": 34.65,
      "place": "48",
      "points": 329
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:04",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "00:33.45",
-     "seedSeconds": 33.45
     },
     {
      "date": "2026-11-28",
@@ -613532,11 +612726,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:13",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:26.12",
-     "seedSeconds": 86.12
+     "timeStr": "01:20.11",
+     "seconds": 80.11,
+     "place": "52",
+     "points": 306
     },
     {
      "date": "2026-11-28",
@@ -613546,11 +612739,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:36",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:34.57",
-     "seedSeconds": 94.57
+     "timeStr": "01:27.92",
+     "seconds": 87.92,
+     "place": "33",
+     "points": 356
     },
     {
      "date": "2026-11-28",
@@ -613560,13 +612752,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:20",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "02:41.73",
-     "seedSeconds": 161.73
+     "timeStr": "02:32.68 NMin",
+     "seconds": null,
+     "place": "43",
+     "points": 377
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:31.87",
+     "seconds": 31.87,
+     "place": "71",
+     "points": 367
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ויינרוט·מאיה": {
    "id": "2013|ויינרוט·מאיה",
@@ -614765,22 +613970,6 @@ window.SWIM_DATA = {
      "seconds": 31.71,
      "place": "1",
      "points": 373
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:10",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "00:31.71",
-     "seedSeconds": 31.71
     },
     {
      "date": "2026-11-28",
@@ -614790,11 +613979,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:18.65",
-     "seedSeconds": 78.65
+     "timeStr": "01:19.11",
+     "seconds": 79.11,
+     "place": "50",
+     "points": 318
     },
     {
      "date": "2026-11-28",
@@ -614804,13 +613992,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:36",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:23.48",
-     "seedSeconds": 83.48
+     "timeStr": "01:22.16",
+     "seconds": 82.16,
+     "place": "59",
+     "points": 301
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:31.75",
+     "seconds": 31.75,
+     "place": "68",
+     "points": 371
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אשד·יעל": {
    "id": "2014|אשד·יעל",
@@ -615417,22 +614618,6 @@ window.SWIM_DATA = {
      "seconds": 70.77,
      "place": "78",
      "points": 357
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "16:38",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:21.90",
-     "seedSeconds": 81.9
     },
     {
      "date": "2026-11-28",
@@ -615442,13 +614627,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:38",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:31.21",
-     "seedSeconds": 91.21
+     "timeStr": "01:29.29",
+     "seconds": 89.29,
+     "place": "37",
+     "points": 340
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:19.30",
+     "seconds": 79.3,
+     "place": "42",
+     "points": 335
     }
-   ]
+   ],
+   "future": []
   },
   "2013|לין·רותם": {
    "id": "2013|לין·רותם",
@@ -616029,22 +615227,6 @@ window.SWIM_DATA = {
      "seconds": 34.75,
      "place": "20",
      "points": 382
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:00",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "00:38.37",
-     "seedSeconds": 38.37
     },
     {
      "date": "2026-11-28",
@@ -616054,13 +615236,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:16",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:23.59",
-     "seedSeconds": 83.59
+     "timeStr": "01:18.42",
+     "seconds": 78.42,
+     "place": "44",
+     "points": 326
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:33.74",
+     "seconds": 33.74,
+     "place": "103",
+     "points": 309
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אמה·דקל": {
    "id": "2014|אמה·דקל",
@@ -616693,9 +615888,7 @@ window.SWIM_DATA = {
      "seconds": 35.48,
      "place": "58",
      "points": 307
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -616704,13 +615897,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:32",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:27.59",
-     "seedSeconds": 87.59
+     "timeStr": "01:25.23 NMin",
+     "seconds": null,
+     "place": "64",
+     "points": 270
     }
-   ]
+   ],
+   "future": []
   },
   "2014|יובל·שנדריי": {
    "id": "2014|יובל·שנדריי",
@@ -617070,22 +616263,6 @@ window.SWIM_DATA = {
      "seconds": 39.43,
      "place": "93",
      "points": 223
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "09:04",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "00:34.00",
-     "seedSeconds": 34.0
     },
     {
      "date": "2026-11-28",
@@ -617095,13 +616272,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "16:32",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:29.37",
-     "seedSeconds": 89.37
+     "timeStr": "01:29.88 NMin",
+     "seconds": null,
+     "place": "73",
+     "points": 230
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "00:34.19",
+     "seconds": 34.19,
+     "place": "108",
+     "points": 297
     }
-   ]
+   ],
+   "future": []
   },
   "2013|בר·נינה·ניר": {
    "id": "2013|בר·נינה·ניר",
@@ -617695,9 +616885,7 @@ window.SWIM_DATA = {
      "seconds": 179.71,
      "place": "17",
      "points": 400
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -617706,13 +616894,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:40",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:29.53",
-     "seedSeconds": 89.53
+     "timeStr": "01:25.01",
+     "seconds": 85.01,
+     "place": "23",
+     "points": 394
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אביגייל·ממדוב": {
    "id": "2015|אביגייל·ממדוב",
@@ -618306,36 +617494,6 @@ window.SWIM_DATA = {
      "seconds": 35.24,
      "place": "57",
      "points": 313
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:01",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "00:35.71",
-     "seedSeconds": 35.71
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "16:40",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:21.16",
-     "seedSeconds": 81.16
     },
     {
      "date": "2026-11-28",
@@ -618345,13 +617503,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:34",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:28.65",
+     "seconds": 88.65,
+     "place": "36",
+     "points": 348
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:19.78",
+     "seconds": 79.78,
+     "place": "46",
+     "points": 329
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:32.16",
+     "seconds": 32.16,
+     "place": "79",
+     "points": 357
     }
-   ]
+   ],
+   "future": []
   },
   "2013|לוי·נגה": {
    "id": "2013|לוי·נגה",
@@ -618674,22 +617858,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "183",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:03",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "00:34.31",
-     "seedSeconds": 34.31
     },
     {
      "date": "2026-11-28",
@@ -618699,13 +617867,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:32",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:28.63",
-     "seedSeconds": 88.63
+     "timeStr": "01:29.17 NMin",
+     "seconds": null,
+     "place": "72",
+     "points": 236
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:34.67",
+     "seconds": 34.67,
+     "place": "113",
+     "points": 285
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גמאמעה·מירה": {
    "id": "2012|גמאמעה·מירה",
@@ -621206,9 +620387,7 @@ window.SWIM_DATA = {
      "seconds": 71.81,
      "place": "82",
      "points": 342
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -621217,13 +620396,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מועדון שחייה כפר תבור",
-     "startTime": "16:30",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:20.79",
+     "seconds": 80.79,
+     "place": "53",
+     "points": 317
     }
-   ]
+   ],
+   "future": []
   },
   "2014|משאהדה·נור·סמי": {
    "id": "2014|משאהדה·נור·סמי",
@@ -624097,22 +623276,6 @@ window.SWIM_DATA = {
      "seconds": 26.84,
      "place": "24",
      "points": 501
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מועדון שחייה כפר תבור",
-     "startTime": "10:07",
-     "heat": "15",
-     "lane": "8",
-     "seedStr": "00:24.73",
-     "seedSeconds": 24.73
     },
     {
      "date": "2026-11-28",
@@ -624122,11 +623285,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מועדון שחייה כפר תבור",
-     "startTime": "11:07",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:05.44",
-     "seedSeconds": 65.44
+     "timeStr": "01:00.02",
+     "seconds": 60.02,
+     "place": "23",
+     "points": 522
     },
     {
      "date": "2026-11-28",
@@ -624136,13 +623298,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מועדון שחייה כפר תבור",
-     "startTime": "17:28",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "01:01.33",
-     "seedSeconds": 61.33
+     "timeStr": "00:59.38",
+     "seconds": 59.38,
+     "place": "8",
+     "points": 571
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מועדון שחייה כפר תבור",
+     "timeStr": "00:24.52",
+     "seconds": 24.52,
+     "place": "20",
+     "points": 534
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלעד·סומינסקי": {
    "id": "2012|אלעד·סומינסקי",
@@ -625748,22 +624923,6 @@ window.SWIM_DATA = {
      "seconds": 27.01,
      "place": "12",
      "points": 548
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:00",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "00:26.61",
-     "seedSeconds": 26.61
     },
     {
      "date": "2026-11-28",
@@ -625773,11 +624932,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:13",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:59.71",
-     "seedSeconds": 59.71
+     "timeStr": "01:00.50",
+     "seconds": 60.5,
+     "place": "26",
+     "points": 509
     },
     {
      "date": "2026-11-28",
@@ -625787,13 +624945,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:20",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:06.04",
-     "seedSeconds": 66.04
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "78",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:25.37",
+     "seconds": 25.37,
+     "place": "46",
+     "points": 482
     }
-   ]
+   ],
+   "future": []
   },
   "2012|באסם·בשיר·עומר": {
    "id": "2012|באסם·בשיר·עומר",
@@ -626842,22 +626013,6 @@ window.SWIM_DATA = {
      "seconds": 29.05,
      "place": "5",
      "points": 440
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל לב הגליל סחנין",
-     "startTime": "11:37",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:22.17",
-     "seedSeconds": 142.17
     },
     {
      "date": "2026-11-28",
@@ -626867,13 +626022,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "17:00",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:02.90",
-     "seedSeconds": 62.9
+     "timeStr": "01:03.15",
+     "seconds": 63.15,
+     "place": "5",
+     "points": 475
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל לב הגליל סחנין",
+     "timeStr": "02:22.33",
+     "seconds": 142.33,
+     "place": "8",
+     "points": 423
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בן·שלו": {
    "id": "2012|בן·שלו",
@@ -627597,9 +626765,7 @@ window.SWIM_DATA = {
      "seconds": 161.82,
      "place": "8",
      "points": 409
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -627608,11 +626774,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:46",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:11.47",
-     "seedSeconds": 71.47
+     "timeStr": "01:08.48",
+     "seconds": 68.48,
+     "place": "19",
+     "points": 351
     },
     {
      "date": "2026-11-28",
@@ -627622,13 +626787,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:52",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:25.81",
-     "seedSeconds": 85.81
+     "timeStr": "01:15.84",
+     "seconds": 75.84,
+     "place": "12",
+     "points": 387
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בארי·מזור": {
    "id": "2012|בארי·מזור",
@@ -628701,22 +627866,6 @@ window.SWIM_DATA = {
      "seconds": 27.84,
      "place": "49",
      "points": 449
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:54",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:29.02",
-     "seedSeconds": 29.02
     },
     {
      "date": "2026-11-28",
@@ -628726,13 +627875,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:12",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:11.92",
-     "seedSeconds": 71.92
+     "timeStr": "01:08.19",
+     "seconds": 68.19,
+     "place": "64",
+     "points": 377
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:27.35",
+     "seconds": 27.35,
+     "place": "102",
+     "points": 385
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלון·הר-שלג": {
    "id": "2012|אלון·הר-שלג",
@@ -629586,22 +628748,6 @@ window.SWIM_DATA = {
      "seconds": 27.08,
      "place": "5",
      "points": 487
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:40",
-     "heat": "13",
-     "lane": "8",
-     "seedStr": "00:26.12",
-     "seedSeconds": 26.12
     },
     {
      "date": "2026-11-28",
@@ -629611,13 +628757,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:00",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:03.92",
-     "seedSeconds": 63.92
+     "timeStr": "01:01.84",
+     "seconds": 61.84,
+     "place": "3",
+     "points": 506
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:25.30",
+     "seconds": 25.3,
+     "place": "4",
+     "points": 486
     }
-   ]
+   ],
+   "future": []
   },
   "2010|איתמר·רוגובסקי": {
    "id": "2010|איתמר·רוגובסקי",
@@ -631312,22 +630471,6 @@ window.SWIM_DATA = {
      "seconds": 29.85,
      "place": "90",
      "points": 364
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:56",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "00:27.70",
-     "seedSeconds": 27.7
     },
     {
      "date": "2026-11-28",
@@ -631337,11 +630480,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:14",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:10.24",
-     "seedSeconds": 70.24
+     "timeStr": "01:06.43",
+     "seconds": 66.43,
+     "place": "51",
+     "points": 408
     },
     {
      "date": "2026-11-28",
@@ -631351,13 +630493,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:20",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "02:09.78",
-     "seedSeconds": 129.78
+     "timeStr": "02:06.41 NMin",
+     "seconds": null,
+     "place": "66",
+     "points": 474
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:26.23",
+     "seconds": 26.23,
+     "place": "81",
+     "points": 436
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ברקליאנסקי·טום": {
    "id": "2011|ברקליאנסקי·טום",
@@ -632263,36 +631418,6 @@ window.SWIM_DATA = {
      "seconds": 28.57,
      "place": "69",
      "points": 415
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:55",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "00:28.35",
-     "seedSeconds": 28.35
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "11:55",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "02:28.96",
-     "seedSeconds": 148.96
     },
     {
      "date": "2026-11-28",
@@ -632302,11 +631427,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:12",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "01:11.44",
-     "seedSeconds": 71.44
+     "timeStr": "01:06.11",
+     "seconds": 66.11,
+     "place": "48",
+     "points": 414
     },
     {
      "date": "2026-11-28",
@@ -632316,13 +631440,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:17",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:13.45",
-     "seedSeconds": 133.45
+     "timeStr": "02:08.59 NMin",
+     "seconds": null,
+     "place": "70",
+     "points": 450
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "02:22.03",
+     "seconds": 142.03,
+     "place": "26",
+     "points": 425
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:26.80",
+     "seconds": 26.8,
+     "place": "89",
+     "points": 409
     }
-   ]
+   ],
+   "future": []
   },
   "2011|חייקין·ניר": {
    "id": "2011|חייקין·ניר",
@@ -633241,9 +632391,7 @@ window.SWIM_DATA = {
      "seconds": 28.56,
      "place": "68",
      "points": 415
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -633252,11 +632400,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:09",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:04.00",
-     "seedSeconds": 64.0
+     "timeStr": "01:02.91",
+     "seconds": 62.91,
+     "place": "35",
+     "points": 453
     },
     {
      "date": "2026-11-28",
@@ -633266,13 +632413,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:18",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:06.83",
-     "seedSeconds": 66.83
+     "timeStr": "01:06.71",
+     "seconds": 66.71,
+     "place": "54",
+     "points": 403
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גוטמן·מיכאל": {
    "id": "2012|גוטמן·מיכאל",
@@ -633853,9 +633000,7 @@ window.SWIM_DATA = {
      "seconds": 32.96,
      "place": "20",
      "points": 301
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -633864,11 +633009,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:41",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:16.45",
-     "seedSeconds": 76.45
+     "timeStr": "01:09.98",
+     "seconds": 69.98,
+     "place": "24",
+     "points": 329
     },
     {
      "date": "2026-11-28",
@@ -633878,13 +633022,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:48",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "02:19.52",
-     "seedSeconds": 139.52
+     "timeStr": "02:23.95 NMin",
+     "seconds": null,
+     "place": "41",
+     "points": 321
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אשל·סטרול": {
    "id": "2012|אשל·סטרול",
@@ -634556,9 +633700,7 @@ window.SWIM_DATA = {
      "seconds": 144.43,
      "place": "15",
      "points": 391
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -634567,11 +633709,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "10:48",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "01:09.72",
-     "seedSeconds": 69.72
+     "timeStr": "01:06.99",
+     "seconds": 66.99,
+     "place": "15",
+     "points": 375
     },
     {
      "date": "2026-11-28",
@@ -634581,13 +633722,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "18:55",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "02:12.46",
-     "seedSeconds": 132.46
+     "timeStr": "02:09.71",
+     "seconds": 129.71,
+     "place": "18",
+     "points": 439
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אפרטין·דניאל": {
    "id": "2013|אפרטין·דניאל",
@@ -635246,22 +634387,6 @@ window.SWIM_DATA = {
      "seconds": 30.16,
      "place": "25",
      "points": 353
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "09:37",
-     "heat": "11",
-     "lane": "6",
-     "seedStr": "00:27.51",
-     "seedSeconds": 27.51
     },
     {
      "date": "2026-11-28",
@@ -635271,11 +634396,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "10:41",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:15.29",
-     "seedSeconds": 75.29
+     "timeStr": "01:12.34",
+     "seconds": 72.34,
+     "place": "38",
+     "points": 298
     },
     {
      "date": "2026-11-28",
@@ -635285,13 +634409,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "16:54",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:12.57",
-     "seedSeconds": 72.57
+     "timeStr": "01:10.30",
+     "seconds": 70.3,
+     "place": "19",
+     "points": 344
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "00:27.23",
+     "seconds": 27.23,
+     "place": "23",
+     "points": 390
     }
-   ]
+   ],
+   "future": []
   },
   "2011|טימסטוט·ניתאי": {
    "id": "2011|טימסטוט·ניתאי",
@@ -636262,9 +635399,7 @@ window.SWIM_DATA = {
      "seconds": 29.02,
      "place": "77",
      "points": 396
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -636273,13 +635408,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:08",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:11.43",
-     "seedSeconds": 71.43
+     "timeStr": "01:11.11",
+     "seconds": 71.11,
+     "place": "26",
+     "points": 469
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איתן·קנדול": {
    "id": "2013|איתן·קנדול",
@@ -638363,22 +637498,6 @@ window.SWIM_DATA = {
      "seconds": 30.81,
      "place": "9",
      "points": 369
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:39",
-     "heat": "12",
-     "lane": "1",
-     "seedStr": "00:26.97",
-     "seedSeconds": 26.97
     },
     {
      "date": "2026-11-28",
@@ -638388,11 +637507,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:48",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "01:09.18",
-     "seedSeconds": 69.18
+     "timeStr": "01:05.25",
+     "seconds": 65.25,
+     "place": "10",
+     "points": 406
     },
     {
      "date": "2026-11-28",
@@ -638402,13 +637520,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:58",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:10.18",
-     "seedSeconds": 70.18
+     "timeStr": "01:03.81",
+     "seconds": 63.81,
+     "place": "6",
+     "points": 460
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:26.66",
+     "seconds": 26.66,
+     "place": "19",
+     "points": 415
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דן·פוקס": {
    "id": "2014|דן·פוקס",
@@ -643148,9 +642279,7 @@ window.SWIM_DATA = {
      "seconds": 35.27,
      "place": "40",
      "points": 246
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -643159,13 +642288,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:41",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:16.27",
-     "seedSeconds": 76.27
+     "timeStr": "01:14.51",
+     "seconds": 74.51,
+     "place": "45",
+     "points": 272
     }
-   ]
+   ],
+   "future": []
   },
   "2014|גולן·עומר": {
    "id": "2014|גולן·עומר",
@@ -643668,9 +642797,7 @@ window.SWIM_DATA = {
      "seconds": 36.62,
      "place": "159",
      "points": 197
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -643679,13 +642806,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:22.26",
-     "seedSeconds": 82.26
+     "timeStr": "01:20.88 NMin",
+     "seconds": null,
+     "place": "56",
+     "points": 213
     }
-   ]
+   ],
+   "future": []
   },
   "2013|נטרוב·פיודור": {
    "id": "2013|נטרוב·פיודור",
@@ -644876,9 +644003,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "73",
      "points": 216
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -644887,13 +644012,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:25",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "00:33.37",
-     "seedSeconds": 33.37
+     "timeStr": "00:32.52 NMin",
+     "seconds": null,
+     "place": "89",
+     "points": 229
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אורן·זינרשיין": {
    "id": "2014|אורן·זינרשיין",
@@ -652294,9 +651419,7 @@ window.SWIM_DATA = {
      "seconds": 66.37,
      "place": "80",
      "points": 308
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -652305,13 +651428,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "09:28",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "00:31.07",
-     "seedSeconds": 31.07
+     "timeStr": "00:30.66",
+     "seconds": 30.66,
+     "place": "70",
+     "points": 273
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אמיר·טבאגא": {
    "id": "2011|אמיר·טבאגא",
@@ -664493,9 +663616,7 @@ window.SWIM_DATA = {
      "seconds": 29.8,
      "place": "3",
      "points": 606
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -664504,11 +663625,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "11:01",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:05.22",
-     "seedSeconds": 65.22
+     "timeStr": "01:05.73",
+     "seconds": 65.73,
+     "place": "6",
+     "points": 555
     },
     {
      "date": "2026-11-28",
@@ -664518,13 +663638,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:08",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:09.57",
-     "seedSeconds": 69.57
+     "timeStr": "01:09.82",
+     "seconds": 69.82,
+     "place": "13",
+     "points": 491
     }
-   ]
+   ],
+   "future": []
   },
   "2008|כהן·שגיא": {
    "id": "2008|כהן·שגיא",
@@ -665469,36 +664589,6 @@ window.SWIM_DATA = {
      "seconds": 24.52,
      "place": "4",
      "points": 657
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:09",
-     "heat": "18",
-     "lane": "3",
-     "seedStr": "00:22.76",
-     "seedSeconds": 22.76
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "12:02",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "02:10.30",
-     "seedSeconds": 130.3
     },
     {
      "date": "2026-11-28",
@@ -665508,13 +664598,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:22",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:04.35",
-     "seedSeconds": 64.35
+     "timeStr": "00:58.14",
+     "seconds": 58.14,
+     "place": "4",
+     "points": 608
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:06.76",
+     "seconds": 126.76,
+     "place": "7",
+     "points": 598
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:22.63",
+     "seconds": 22.63,
+     "place": "1",
+     "points": 679
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אסף·סקל": {
    "id": "2008|אסף·סקל",
@@ -666977,22 +666093,6 @@ window.SWIM_DATA = {
      "seconds": 27.97,
      "place": "33",
      "points": 442
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:08",
-     "heat": "16",
-     "lane": "6",
-     "seedStr": "00:24.16",
-     "seedSeconds": 24.16
     },
     {
      "date": "2026-11-28",
@@ -667002,13 +666102,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "19:38",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "01:54.72",
-     "seedSeconds": 114.72
+     "timeStr": "02:01.99",
+     "seconds": 121.99,
+     "place": "51",
+     "points": 528
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:25.12",
+     "seconds": 25.12,
+     "place": "37",
+     "points": 497
     }
-   ]
+   ],
+   "future": []
   },
   "2007|כרמלי·ניל": {
    "id": "2007|כרמלי·ניל",
@@ -670710,22 +669823,6 @@ window.SWIM_DATA = {
      "seconds": 30.72,
      "place": "7",
      "points": 473
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "11:22",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "02:38.20",
-     "seedSeconds": 158.2
     },
     {
      "date": "2026-11-28",
@@ -670735,13 +669832,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:34",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "02:19.86",
-     "seedSeconds": 139.86
+     "timeStr": "02:19.87",
+     "seconds": 139.87,
+     "place": "21",
+     "points": 490
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "02:34.78",
+     "seconds": 154.78,
+     "place": "5",
+     "points": 458
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מיטל·שטיימן": {
    "id": "2012|מיטל·שטיימן",
@@ -671439,9 +670549,7 @@ window.SWIM_DATA = {
      "seconds": 180.65,
      "place": "19",
      "points": 394
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -671450,13 +670558,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:44",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:24.81",
-     "seedSeconds": 84.81
+     "timeStr": "01:24.49",
+     "seconds": 84.49,
+     "place": "18",
+     "points": 402
     }
-   ]
+   ],
+   "future": []
   },
   "2010|גלסמן·יסמין": {
    "id": "2010|גלסמן·יסמין",
@@ -672528,9 +671636,7 @@ window.SWIM_DATA = {
      "seconds": 170.64,
      "place": "7",
      "points": 468
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -672539,11 +671645,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:23",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:17.82",
-     "seedSeconds": 77.82
+     "timeStr": "01:16.65",
+     "seconds": 76.65,
+     "place": "35",
+     "points": 350
     },
     {
      "date": "2026-11-28",
@@ -672553,13 +671658,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:46",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "01:21.19",
-     "seedSeconds": 81.19
+     "timeStr": "01:19.51",
+     "seconds": 79.51,
+     "place": "5",
+     "points": 482
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אביגיל·קדם": {
    "id": "2013|אביגיל·קדם",
@@ -673309,22 +672414,6 @@ window.SWIM_DATA = {
      "seconds": 33.29,
      "place": "36",
      "points": 371
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "16:44",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "01:17.44",
-     "seedSeconds": 77.44
     },
     {
      "date": "2026-11-28",
@@ -673334,13 +672423,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:42",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:27.68",
-     "seedSeconds": 87.68
+     "timeStr": "01:24.66",
+     "seconds": 84.66,
+     "place": "20",
+     "points": 399
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DQ / SW 9.4",
+     "seconds": null,
+     "place": "74",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2013|סואן·סילין·עומר": {
    "id": "2013|סואן·סילין·עומר",
@@ -674010,36 +673112,6 @@ window.SWIM_DATA = {
      "seconds": 37.12,
      "place": "7",
      "points": 446
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "09:13",
-     "heat": "10",
-     "lane": "7",
-     "seedStr": "00:30.81",
-     "seedSeconds": 30.81
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "16:42",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "01:18.25",
-     "seedSeconds": 78.25
     },
     {
      "date": "2026-11-28",
@@ -674049,13 +673121,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "17:42",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:25.06",
-     "seedSeconds": 85.06
+     "timeStr": "01:23.35",
+     "seconds": 83.35,
+     "place": "13",
+     "points": 418
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "01:14.25",
+     "seconds": 74.25,
+     "place": "14",
+     "points": 408
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "00:30.05",
+     "seconds": 30.05,
+     "place": "39",
+     "points": 438
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ניבה·קוט": {
    "id": "2013|ניבה·קוט",
@@ -675501,22 +674599,6 @@ window.SWIM_DATA = {
      "seconds": 35.33,
      "place": "27",
      "points": 364
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:12",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "00:30.90",
-     "seedSeconds": 30.9
     },
     {
      "date": "2026-11-28",
@@ -675526,11 +674608,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:21",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:20.38",
-     "seedSeconds": 80.38
+     "timeStr": "01:17.34",
+     "seconds": 77.34,
+     "place": "38",
+     "points": 340
     },
     {
      "date": "2026-11-28",
@@ -675540,13 +674621,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:38",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:21.56",
-     "seedSeconds": 81.56
+     "timeStr": "01:17.24",
+     "seconds": 77.24,
+     "place": "30",
+     "points": 363
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:29.45",
+     "seconds": 29.45,
+     "place": "25",
+     "points": 465
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מאיה·מזרחי": {
    "id": "2011|מאיה·מזרחי",
@@ -676697,22 +675791,6 @@ window.SWIM_DATA = {
      "seconds": 33.12,
      "place": "35",
      "points": 377
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:18",
-     "heat": "13",
-     "lane": "4",
-     "seedStr": "00:29.27",
-     "seedSeconds": 29.27
     },
     {
      "date": "2026-11-28",
@@ -676722,11 +675800,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:26",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "01:16.28",
-     "seedSeconds": 76.28
+     "timeStr": "01:16.43",
+     "seconds": 76.43,
+     "place": "34",
+     "points": 353
     },
     {
      "date": "2026-11-28",
@@ -676736,13 +675813,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:34",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "02:17.95",
-     "seedSeconds": 137.95
+     "timeStr": "02:15.81",
+     "seconds": 135.81,
+     "place": "9",
+     "points": 535
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:28.56",
+     "seconds": 28.56,
+     "place": "15",
+     "points": 510
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אילה·חוה·חלמיש": {
    "id": "2011|אילה·חוה·חלמיש",
@@ -677735,9 +676825,7 @@ window.SWIM_DATA = {
      "seconds": 35.18,
      "place": "56",
      "points": 315
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -677746,13 +676834,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:38",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:31.74",
-     "seedSeconds": 91.74
+     "timeStr": "01:26.91",
+     "seconds": 86.91,
+     "place": "30",
+     "points": 369
     }
-   ]
+   ],
+   "future": []
   },
   "2010|עבאס·רימי": {
    "id": "2010|עבאס·רימי",
@@ -678576,22 +677664,6 @@ window.SWIM_DATA = {
      "seconds": 33.39,
      "place": "37",
      "points": 368
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:07",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "00:32.55",
-     "seedSeconds": 32.55
     },
     {
      "date": "2026-11-28",
@@ -678601,13 +677673,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:34",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:24.88",
-     "seedSeconds": 84.88
+     "timeStr": "01:20.13",
+     "seconds": 80.13,
+     "place": "49",
+     "points": 325
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:30.66",
+     "seconds": 30.66,
+     "place": "49",
+     "points": 412
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אחמד·אמגד·באנה·סייד": {
    "id": "2012|אחמד·אמגד·באנה·סייד",
@@ -679317,9 +678402,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "51",
      "points": 257
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -679328,13 +678411,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:36",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:36.86",
-     "seedSeconds": 96.86
+     "timeStr": "01:37.00",
+     "seconds": 97.0,
+     "place": "52",
+     "points": 265
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אלקסה·שושביץ": {
    "id": "2013|אלקסה·שושביץ",
@@ -680056,36 +679139,6 @@ window.SWIM_DATA = {
      "seconds": 192.48,
      "place": "40",
      "points": 326
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "09:03",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "00:34.05",
-     "seedSeconds": 34.05
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "16:34",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:24.63",
-     "seedSeconds": 84.63
     },
     {
      "date": "2026-11-28",
@@ -680095,13 +679148,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "17:40",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:30.14",
-     "seedSeconds": 90.14
+     "timeStr": "01:30.06",
+     "seconds": 90.06,
+     "place": "39",
+     "points": 331
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "01:22.03",
+     "seconds": 82.03,
+     "place": "58",
+     "points": 303
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "00:32.57",
+     "seconds": 32.57,
+     "place": "87",
+     "points": 344
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אבו·ויסאם·לארא·עלי": {
    "id": "2015|אבו·ויסאם·לארא·עלי",
@@ -680927,9 +680006,7 @@ window.SWIM_DATA = {
      "seconds": 43.06,
      "place": "47",
      "points": 285
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -680938,13 +680015,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "17:36",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:35.00",
-     "seedSeconds": 95.0
+     "timeStr": "01:31.47",
+     "seconds": 91.47,
+     "place": "45",
+     "points": 316
     }
-   ]
+   ],
+   "future": []
   },
   "2013|דראושה·קנאר·שריף": {
    "id": "2013|דראושה·קנאר·שריף",
@@ -681330,9 +680407,7 @@ window.SWIM_DATA = {
      "seconds": 36.44,
      "place": "40",
      "points": 331
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -681341,13 +680416,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "10:18",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:21.81",
-     "seedSeconds": 81.81
+     "timeStr": "01:22.34",
+     "seconds": 82.34,
+     "place": "58",
+     "points": 282
     }
-   ]
+   ],
+   "future": []
   },
   "2015|איילה·קרמר": {
    "id": "2015|איילה·קרמר",
@@ -682897,9 +681972,7 @@ window.SWIM_DATA = {
      "seconds": 34.36,
      "place": "44",
      "points": 338
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -682908,13 +681981,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "17:36",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:34.66",
-     "seedSeconds": 94.66
+     "timeStr": "01:35.70",
+     "seconds": 95.7,
+     "place": "50",
+     "points": 276
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יעקובוביץ·מאיה": {
    "id": "2013|יעקובוביץ·מאיה",
@@ -686233,9 +685306,7 @@ window.SWIM_DATA = {
      "seconds": 27.6,
      "place": "44",
      "points": 460
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -686244,13 +685315,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "18:12",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:06.03",
-     "seedSeconds": 66.03
+     "timeStr": "DQ / SW 7.1",
+     "seconds": null,
+     "place": "41",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2006|עדן·פלורס·פרטין": {
    "id": "2006|עדן·פלורס·פרטין",
@@ -687789,22 +686860,6 @@ window.SWIM_DATA = {
      "seconds": 27.33,
      "place": "31",
      "points": 474
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:07",
-     "heat": "15",
-     "lane": "1",
-     "seedStr": "00:24.64",
-     "seedSeconds": 24.64
     },
     {
      "date": "2026-11-28",
@@ -687814,13 +686869,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:10",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:09.62",
-     "seedSeconds": 69.62
+     "timeStr": "01:07.95",
+     "seconds": 67.95,
+     "place": "17",
+     "points": 538
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:24.71",
+     "seconds": 24.71,
+     "place": "25",
+     "points": 522
     }
-   ]
+   ],
+   "future": []
   },
   "2009|ויסאם·חאג·מוחמד": {
    "id": "2009|ויסאם·חאג·מוחמד",
@@ -688750,22 +687818,6 @@ window.SWIM_DATA = {
      "seconds": 55.9,
      "place": "64",
      "points": 516
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:00",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "00:26.61",
-     "seedSeconds": 26.61
     },
     {
      "date": "2026-11-28",
@@ -688775,13 +687827,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:08",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:12.98",
-     "seedSeconds": 72.98
+     "timeStr": "01:09.24",
+     "seconds": 69.24,
+     "place": "19",
+     "points": 508
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:25.45",
+     "seconds": 25.45,
+     "place": "49",
+     "points": 478
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אריק·לוקין": {
    "id": "2009|אריק·לוקין",
@@ -690589,22 +689654,6 @@ window.SWIM_DATA = {
      "seconds": 58.43,
      "place": "20",
      "points": 451
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:37",
-     "heat": "11",
-     "lane": "3",
-     "seedStr": "00:27.48",
-     "seedSeconds": 27.48
     },
     {
      "date": "2026-11-28",
@@ -690614,11 +689663,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:33",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:24.62",
-     "seedSeconds": 84.62
+     "timeStr": "01:12.11",
+     "seconds": 72.11,
+     "place": "36",
+     "points": 301
     },
     {
      "date": "2026-11-28",
@@ -690628,13 +689676,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:54",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:20.58",
-     "seedSeconds": 80.58
+     "timeStr": "01:20.94",
+     "seconds": 80.94,
+     "place": "22",
+     "points": 318
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:26.43",
+     "seconds": 26.43,
+     "place": "16",
+     "points": 426
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נתנאל·עוז·קופרמן": {
    "id": "2009|נתנאל·עוז·קופרמן",
@@ -691693,22 +690754,6 @@ window.SWIM_DATA = {
      "seconds": 161.09,
      "place": "7",
      "points": 415
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:33",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "00:29.26",
-     "seedSeconds": 29.26
     },
     {
      "date": "2026-11-28",
@@ -691718,13 +690763,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:52",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:25.91",
-     "seedSeconds": 85.91
+     "timeStr": "01:14.88",
+     "seconds": 74.88,
+     "place": "10",
+     "points": 402
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:28.10",
+     "seconds": 28.1,
+     "place": "32",
+     "points": 355
     }
-   ]
+   ],
+   "future": []
   },
   "2011|כהן·שגיא": {
    "id": "2011|כהן·שגיא",
@@ -692756,22 +691814,6 @@ window.SWIM_DATA = {
      "seconds": 162.7,
      "place": "9",
      "points": 402
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "09:31",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "00:30.03",
-     "seedSeconds": 30.03
     },
     {
      "date": "2026-11-28",
@@ -692781,13 +691823,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "17:54",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:17.36",
-     "seedSeconds": 77.36
+     "timeStr": "DQ / SW 4.4",
+     "seconds": null,
+     "place": "34",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "00:27.55",
+     "seconds": 27.55,
+     "place": "28",
+     "points": 376
     }
-   ]
+   ],
+   "future": []
   },
   "2010|גנאים·פאדי·פראס": {
    "id": "2010|גנאים·פאדי·פראס",
@@ -693056,22 +692111,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "107",
      "points": 317
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל לב הגליל סחנין",
-     "startTime": "09:57",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "00:27.33",
-     "seedSeconds": 27.33
     },
     {
      "date": "2026-11-28",
@@ -693081,13 +692120,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "17:12",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:10.60",
-     "seedSeconds": 70.6
+     "timeStr": "01:10.78 NMin",
+     "seconds": null,
+     "place": "72",
+     "points": 337
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל לב הגליל סחנין",
+     "timeStr": "00:27.85",
+     "seconds": 27.85,
+     "place": "111",
+     "points": 364
     }
-   ]
+   ],
+   "future": []
   },
   "2013|בלו·נועם": {
    "id": "2013|בלו·נועם",
@@ -693759,22 +692811,6 @@ window.SWIM_DATA = {
      "seconds": 66.73,
      "place": "83",
      "points": 303
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "09:28",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "00:31.60",
-     "seedSeconds": 31.6
     },
     {
      "date": "2026-11-28",
@@ -693784,25 +692820,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "10:43",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:14.15",
-     "seedSeconds": 74.15
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "16:54",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:14.36",
-     "seedSeconds": 74.36
+     "timeStr": "01:12.90",
+     "seconds": 72.9,
+     "place": "40",
+     "points": 291
     },
     {
      "date": "2026-11-28",
@@ -693812,13 +692833,39 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "17:50",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:27.56",
-     "seedSeconds": 87.56
+     "timeStr": "01:23.40",
+     "seconds": 83.4,
+     "place": "26",
+     "points": 291
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "01:13.75",
+     "seconds": 73.75,
+     "place": "37",
+     "points": 298
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "00:29.99",
+     "seconds": 29.99,
+     "place": "65",
+     "points": 292
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גל·שרעבי": {
    "id": "2012|גל·שרעבי",
@@ -694568,22 +693615,6 @@ window.SWIM_DATA = {
      "seconds": 156.78,
      "place": "5",
      "points": 450
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:31",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "00:29.69",
-     "seedSeconds": 29.69
     },
     {
      "date": "2026-11-28",
@@ -694593,13 +693624,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:54",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:17.03",
-     "seedSeconds": 77.03
+     "timeStr": "01:13.35",
+     "seconds": 73.35,
+     "place": "7",
+     "points": 428
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:28.31",
+     "seconds": 28.31,
+     "place": "37",
+     "points": 347
     }
-   ]
+   ],
+   "future": []
   },
   "2015|גלינר·נדיר": {
    "id": "2015|גלינר·נדיר",
@@ -695193,9 +694237,7 @@ window.SWIM_DATA = {
      "seconds": 178.35,
      "place": "26",
      "points": 305
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -695204,13 +694246,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:52",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:23.42",
-     "seedSeconds": 83.42
+     "timeStr": "01:22.84",
+     "seconds": 82.84,
+     "place": "24",
+     "points": 297
     }
-   ]
+   ],
+   "future": []
   },
   "2010|ג'וד·שעלאן": {
    "id": "2010|ג'וד·שעלאן",
@@ -696990,9 +696032,7 @@ window.SWIM_DATA = {
      "seconds": 31.04,
      "place": "40",
      "points": 324
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -697001,13 +696041,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "09:36",
-     "heat": "10",
-     "lane": "5",
-     "seedStr": "00:27.76",
-     "seedSeconds": 27.76
+     "timeStr": "00:27.41",
+     "seconds": 27.41,
+     "place": "25",
+     "points": 382
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מיכאל·סמיונוב": {
    "id": "2013|מיכאל·סמיונוב",
@@ -697666,9 +696706,7 @@ window.SWIM_DATA = {
      "seconds": 33.64,
      "place": "29",
      "points": 283
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -697677,13 +696715,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:38",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:17.22",
-     "seedSeconds": 77.22
+     "timeStr": "01:10.98",
+     "seconds": 70.98,
+     "place": "31",
+     "points": 315
     }
-   ]
+   ],
+   "future": []
   },
   "2013|דוד·לדונין": {
    "id": "2013|דוד·לדונין",
@@ -698947,22 +697985,6 @@ window.SWIM_DATA = {
      "seconds": 30.94,
      "place": "36",
      "points": 327
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:34",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "00:28.75",
-     "seedSeconds": 28.75
     },
     {
      "date": "2026-11-28",
@@ -698972,13 +697994,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:15.42",
-     "seedSeconds": 75.42
+     "timeStr": "01:13.07",
+     "seconds": 73.07,
+     "place": "32",
+     "points": 306
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:28.34",
+     "seconds": 28.34,
+     "place": "38",
+     "points": 346
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אלון·דור": {
    "id": "2013|אלון·דור",
@@ -701667,22 +700702,6 @@ window.SWIM_DATA = {
      "seconds": 36.34,
      "place": "49",
      "points": 225
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:22",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -701692,13 +700711,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:18.40",
-     "seedSeconds": 78.4
+     "timeStr": "01:16.27",
+     "seconds": 76.27,
+     "place": "49",
+     "points": 254
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:32.99 NMin",
+     "seconds": null,
+     "place": "91",
+     "points": 219
     }
-   ]
+   ],
+   "future": []
   },
   "2015|ארבל·פינקין": {
    "id": "2015|ארבל·פינקין",
@@ -705854,22 +704886,6 @@ window.SWIM_DATA = {
      "seconds": 28.82,
      "place": "161",
      "points": 329
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:02",
-     "heat": "10",
-     "lane": "8",
-     "seedStr": "00:26.22",
-     "seedSeconds": 26.22
     },
     {
      "date": "2026-11-28",
@@ -705879,13 +704895,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:14",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:03.43",
-     "seedSeconds": 63.43
+     "timeStr": "01:03.34",
+     "seconds": 63.34,
+     "place": "4",
+     "points": 664
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:29.29",
+     "seconds": 29.29,
+     "place": "127",
+     "points": 313
     }
-   ]
+   ],
+   "future": []
   },
   "2006|יואב·רותם": {
    "id": "2006|יואב·רותם",
@@ -706700,22 +705729,6 @@ window.SWIM_DATA = {
      "seconds": 25.38,
      "place": "9",
      "points": 592
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:01",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -706725,13 +705738,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:14",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:01.99",
-     "seedSeconds": 61.99
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "43",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נועם·פישר": {
    "id": "2009|נועם·פישר",
@@ -709191,9 +708217,7 @@ window.SWIM_DATA = {
      "seconds": 30.09,
      "place": "6",
      "points": 503
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -709202,13 +708226,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:21",
-     "heat": "15",
-     "lane": "6",
-     "seedStr": "00:27.81",
-     "seedSeconds": 27.81
+     "timeStr": "00:27.25",
+     "seconds": 27.25,
+     "place": "1",
+     "points": 588
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ליאם·מרים·תורגמן": {
    "id": "2013|ליאם·מרים·תורגמן",
@@ -711386,22 +710410,6 @@ window.SWIM_DATA = {
      "seconds": 164.19,
      "place": "3",
      "points": 525
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "09:16",
-     "heat": "12",
-     "lane": "3",
-     "seedStr": "00:29.79",
-     "seedSeconds": 29.79
     },
     {
      "date": "2026-11-28",
@@ -711411,13 +710419,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:16",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:22.51",
-     "seedSeconds": 82.51
+     "timeStr": "01:18.77",
+     "seconds": 78.77,
+     "place": "46",
+     "points": 322
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:29.52",
+     "seconds": 29.52,
+     "place": "31",
+     "points": 462
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אמה·מנסה": {
    "id": "2013|אמה·מנסה",
@@ -713931,9 +712952,7 @@ window.SWIM_DATA = {
      "seconds": 31.05,
      "place": "9",
      "points": 458
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -713942,13 +712961,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:21",
-     "heat": "15",
-     "lane": "7",
-     "seedStr": "00:28.02",
-     "seedSeconds": 28.02
+     "timeStr": "00:27.38",
+     "seconds": 27.38,
+     "place": "3",
+     "points": 579
     }
-   ]
+   ],
+   "future": []
   },
   "2012|חן·לי·עובדיה": {
    "id": "2012|חן·לי·עובדיה",
@@ -715010,9 +714029,7 @@ window.SWIM_DATA = {
      "seconds": 32.11,
      "place": "18",
      "points": 414
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -715021,13 +714038,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:16",
-     "heat": "12",
-     "lane": "2",
-     "seedStr": "00:29.99",
-     "seedSeconds": 29.99
+     "timeStr": "00:29.49",
+     "seconds": 29.49,
+     "place": "27",
+     "points": 463
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אדל·פרבוזצ'יקוב": {
    "id": "2014|אדל·פרבוזצ'יקוב",
@@ -718072,9 +717089,7 @@ window.SWIM_DATA = {
      "seconds": 191.77,
      "place": "38",
      "points": 329
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -718083,13 +717098,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:06",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "00:33.02",
-     "seedSeconds": 33.02
+     "timeStr": "00:33.11",
+     "seconds": 33.11,
+     "place": "96",
+     "points": 327
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אלמה·עוואד": {
    "id": "2013|אלמה·עוואד",
@@ -720355,22 +719370,6 @@ window.SWIM_DATA = {
      "seconds": 37.63,
      "place": "50",
      "points": 301
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "09:13",
-     "heat": "10",
-     "lane": "6",
-     "seedStr": "00:30.74",
-     "seedSeconds": 30.74
     },
     {
      "date": "2026-11-28",
@@ -720380,13 +719379,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "16:38",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:21.76",
-     "seedSeconds": 81.76
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "76",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:30.54",
+     "seconds": 30.54,
+     "place": "47",
+     "points": 417
     }
-   ]
+   ],
+   "future": []
   },
   "2015|יליזבטה·שטוחינה": {
    "id": "2015|יליזבטה·שטוחינה",
@@ -728727,9 +727739,7 @@ window.SWIM_DATA = {
      "seconds": 36.83,
      "place": "42",
      "points": 321
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -728738,13 +727748,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ירושלים",
-     "startTime": "16:34",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:26.90",
-     "seedSeconds": 86.9
+     "timeStr": "01:25.22 NMin",
+     "seconds": null,
+     "place": "63",
+     "points": 270
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אמה·קצ'לוב": {
    "id": "2012|אמה·קצ'לוב",
@@ -732177,9 +731187,7 @@ window.SWIM_DATA = {
      "seconds": 27.23,
      "place": "30",
      "points": 479
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -732188,13 +731196,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:05",
-     "heat": "13",
-     "lane": "8",
-     "seedStr": "00:25.60",
-     "seedSeconds": 25.6
+     "timeStr": "00:24.92",
+     "seconds": 24.92,
+     "place": "28",
+     "points": 509
     }
-   ]
+   ],
+   "future": []
   },
   "2012|חוג'ה·עילאי": {
    "id": "2012|חוג'ה·עילאי",
@@ -733917,9 +732925,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "117",
      "points": 409
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -733928,13 +732934,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ירושלים",
-     "startTime": "17:12",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:10.36",
-     "seedSeconds": 70.36
+     "timeStr": "01:06.16",
+     "seconds": 66.16,
+     "place": "49",
+     "points": 413
     }
-   ]
+   ],
+   "future": []
   },
   "2011|עזרא·רון": {
    "id": "2011|עזרא·רון",
@@ -735022,9 +734028,7 @@ window.SWIM_DATA = {
      "seconds": 28.92,
      "place": "76",
      "points": 400
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -735033,13 +734037,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:57",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "00:27.54",
-     "seedSeconds": 27.54
+     "timeStr": "00:26.96",
+     "seconds": 26.96,
+     "place": "93",
+     "points": 402
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתן·אפרים·ורדי": {
    "id": "2012|איתן·אפרים·ורדי",
@@ -738578,9 +737582,7 @@ window.SWIM_DATA = {
      "seconds": 288.26,
      "place": "11",
      "points": 540
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -738589,13 +737591,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:58",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "02:12.63",
-     "seedSeconds": 132.63
+     "timeStr": "02:11.40",
+     "seconds": 131.4,
+     "place": "16",
+     "points": 537
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מרואני·עידו·רוברט": {
    "id": "2013|מרואני·עידו·רוברט",
@@ -740006,22 +739008,6 @@ window.SWIM_DATA = {
      "seconds": 29.27,
      "place": "81",
      "points": 386
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "09:58",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:27.04",
-     "seedSeconds": 27.04
     },
     {
      "date": "2026-11-28",
@@ -740031,13 +739017,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:07",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:07.00",
-     "seedSeconds": 67.0
+     "timeStr": "01:07.92 NMin",
+     "seconds": null,
+     "place": "50",
+     "points": 360
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:26.55",
+     "seconds": 26.55,
+     "place": "85",
+     "points": 421
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אבני·איתי": {
    "id": "2011|אבני·איתי",
@@ -741073,22 +740072,6 @@ window.SWIM_DATA = {
      "seconds": 30.61,
      "place": "100",
      "points": 337
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "09:56",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "00:27.77",
-     "seedSeconds": 27.77
     },
     {
      "date": "2026-11-28",
@@ -741098,13 +740081,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:07",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:05.14",
-     "seedSeconds": 65.14
+     "timeStr": "01:05.22",
+     "seconds": 65.22,
+     "place": "42",
+     "points": 406
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:27.47",
+     "seconds": 27.47,
+     "place": "103",
+     "points": 380
     }
-   ]
+   ],
+   "future": []
   },
   "2011|גלבר·עומר": {
    "id": "2011|גלבר·עומר",
@@ -741893,9 +740889,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "59",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -741904,13 +740898,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ירושלים",
-     "startTime": "09:54",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "00:29.20",
-     "seedSeconds": 29.2
+     "timeStr": "00:28.13",
+     "seconds": 28.13,
+     "place": "116",
+     "points": 354
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אזרזר·יהלי": {
    "id": "2012|אזרזר·יהלי",
@@ -742777,22 +741771,6 @@ window.SWIM_DATA = {
      "seconds": 31.11,
      "place": "10",
      "points": 358
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "09:36",
-     "heat": "10",
-     "lane": "6",
-     "seedStr": "00:27.95",
-     "seedSeconds": 27.95
     },
     {
      "date": "2026-11-28",
@@ -742802,13 +741780,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:48",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "01:07.60",
-     "seedSeconds": 67.6
+     "timeStr": "01:07.68",
+     "seconds": 67.68,
+     "place": "16",
+     "points": 364
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:28.24",
+     "seconds": 28.24,
+     "place": "34",
+     "points": 349
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתן·ברק": {
    "id": "2012|איתן·ברק",
@@ -743649,9 +742640,7 @@ window.SWIM_DATA = {
      "seconds": 29.12,
      "place": "6",
      "points": 437
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -743660,13 +742649,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:50",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "01:02.08",
-     "seedSeconds": 62.08
+     "timeStr": "01:01.98",
+     "seconds": 61.98,
+     "place": "5",
+     "points": 474
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אהרוני·איתמר": {
    "id": "2011|אהרוני·איתמר",
@@ -747411,22 +746400,6 @@ window.SWIM_DATA = {
      "seconds": 30.88,
      "place": "35",
      "points": 329
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "09:34",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "00:28.92",
-     "seedSeconds": 28.92
     },
     {
      "date": "2026-11-28",
@@ -747436,13 +746409,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:19.34",
-     "seedSeconds": 79.34
+     "timeStr": "01:14.50",
+     "seconds": 74.5,
+     "place": "44",
+     "points": 273
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:28.87",
+     "seconds": 28.87,
+     "place": "52",
+     "points": 327
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יונתן·עדן": {
    "id": "2013|יונתן·עדן",
@@ -748996,9 +747982,7 @@ window.SWIM_DATA = {
      "seconds": 281.55,
      "place": "98",
      "points": 428
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -749007,13 +747991,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:39",
-     "heat": "12",
-     "lane": "7",
-     "seedStr": "00:26.79",
-     "seedSeconds": 26.79
+     "timeStr": "00:26.60",
+     "seconds": 26.6,
+     "place": "18",
+     "points": 418
     }
-   ]
+   ],
+   "future": []
   },
   "2015|איתמר·לידאי·קלר": {
    "id": "2015|איתמר·לידאי·קלר",
@@ -769135,22 +768119,6 @@ window.SWIM_DATA = {
      "seconds": 69.71,
      "place": "5",
      "points": 353
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:39",
-     "heat": "12",
-     "lane": "6",
-     "seedStr": "00:26.49",
-     "seedSeconds": 26.49
     },
     {
      "date": "2026-11-28",
@@ -769160,13 +768128,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:58",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "02:06.92",
-     "seedSeconds": 126.92
+     "timeStr": "02:05.71",
+     "seconds": 125.71,
+     "place": "12",
+     "points": 482
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:26.25",
+     "seconds": 26.25,
+     "place": "14",
+     "points": 435
     }
-   ]
+   ],
+   "future": []
   },
   "2009|בן·יאיש·שירה": {
    "id": "2009|בן·יאיש·שירה",
@@ -769680,9 +768661,7 @@ window.SWIM_DATA = {
      "seconds": 33.27,
      "place": "42",
      "points": 372
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -769691,13 +768670,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "09:48",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "00:29.37",
-     "seedSeconds": 29.37
+     "timeStr": "00:30.15",
+     "seconds": 30.15,
+     "place": "41",
+     "points": 434
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אבו·איהאב·מרים·ריא": {
    "id": "2010|אבו·איהאב·מרים·ריא",
@@ -770584,22 +769563,6 @@ window.SWIM_DATA = {
      "seconds": 83.41,
      "place": "7",
      "points": 288
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל בית איל",
-     "startTime": "09:03",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "00:34.37",
-     "seedSeconds": 34.37
     },
     {
      "date": "2026-11-28",
@@ -770609,13 +769572,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל בית איל",
-     "startTime": "10:16",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:22.98",
-     "seedSeconds": 82.98
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "66",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל בית איל",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "120",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אור·גפן": {
    "id": "2012|אור·גפן",
@@ -771183,22 +770159,6 @@ window.SWIM_DATA = {
      "seconds": 42.53,
      "place": "46",
      "points": 296
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל בית איל",
-     "startTime": "09:01",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:35.01",
-     "seedSeconds": 35.01
     },
     {
      "date": "2026-11-28",
@@ -771208,13 +770168,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל בית איל",
-     "startTime": "17:34",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:38.43",
-     "seedSeconds": 98.43
+     "timeStr": "01:35.75",
+     "seconds": 95.75,
+     "place": "51",
+     "points": 276
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל בית איל",
+     "timeStr": "00:34.80",
+     "seconds": 34.8,
+     "place": "114",
+     "points": 282
     }
-   ]
+   ],
+   "future": []
   },
   "2011|חוסין·עלאא·תולין": {
    "id": "2011|חוסין·עלאא·תולין",
@@ -772737,9 +771710,7 @@ window.SWIM_DATA = {
      "seconds": 139.55,
      "place": "10",
      "points": 433
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -772748,13 +771719,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "10:48",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "01:07.62",
-     "seedSeconds": 67.62
+     "timeStr": "01:06.06",
+     "seconds": 66.06,
+     "place": "11",
+     "points": 391
     }
-   ]
+   ],
+   "future": []
   },
   "2009|חליל·כמאל·עלי": {
    "id": "2009|חליל·כמאל·עלי",
@@ -773995,9 +772966,7 @@ window.SWIM_DATA = {
      "seconds": 32.01,
      "place": "51",
      "points": 295
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -774006,13 +772975,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל בית איל",
-     "startTime": "09:30",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "00:30.70",
-     "seedSeconds": 30.7
+     "timeStr": "00:29.29",
+     "seconds": 29.29,
+     "place": "59",
+     "points": 313
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אגמון·סיון": {
    "id": "2011|אגמון·סיון",
@@ -774646,36 +773615,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "111",
      "points": 306
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:54",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:29.03",
-     "seedSeconds": 29.03
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "17:12",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "01:27.16",
-     "seedSeconds": 87.16
     },
     {
      "date": "2026-11-28",
@@ -774685,13 +773624,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:08",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:13.28",
-     "seedSeconds": 73.28
+     "timeStr": "01:10.84",
+     "seconds": 70.84,
+     "place": "23",
+     "points": 475
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "01:08.49",
+     "seconds": 68.49,
+     "place": "67",
+     "points": 372
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2012|יואב·צמח": {
    "id": "2012|יואב·צמח",
@@ -775376,22 +774341,6 @@ window.SWIM_DATA = {
      "seconds": 30.35,
      "place": "29",
      "points": 346
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "11:33",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "02:31.89",
-     "seedSeconds": 151.89
     },
     {
      "date": "2026-11-28",
@@ -775401,13 +774350,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:51",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:16.55",
-     "seedSeconds": 136.55
+     "timeStr": "02:13.47",
+     "seconds": 133.47,
+     "place": "29",
+     "points": 403
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "02:24.13",
+     "seconds": 144.13,
+     "place": "10",
+     "points": 407
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איתי·נקלר": {
    "id": "2013|איתי·נקלר",
@@ -777322,22 +776284,6 @@ window.SWIM_DATA = {
      "seconds": 51.15,
      "place": "10",
      "points": 673
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:09",
-     "heat": "17",
-     "lane": "4",
-     "seedStr": "00:23.36",
-     "seedSeconds": 23.36
     },
     {
      "date": "2026-11-28",
@@ -777347,13 +776293,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:44",
-     "heat": "10",
-     "lane": "8",
-     "seedStr": "01:51.49",
-     "seedSeconds": 111.49
+     "timeStr": "01:52.34",
+     "seconds": 112.34,
+     "place": "9",
+     "points": 676
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2008|רום·שלם": {
    "id": "2008|רום·שלם",
@@ -779477,9 +778436,7 @@ window.SWIM_DATA = {
      "seconds": 30.06,
      "place": "24",
      "points": 356
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -779488,13 +778445,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:40",
-     "heat": "13",
-     "lane": "4",
-     "seedStr": "00:24.41",
-     "seedSeconds": 24.41
+     "timeStr": "00:26.16",
+     "seconds": 26.16,
+     "place": "13",
+     "points": 440
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ליבנסון·ניקיטה": {
    "id": "2012|ליבנסון·ניקיטה",
@@ -784400,22 +783357,6 @@ window.SWIM_DATA = {
      "seconds": 26.0,
      "place": "16",
      "points": 551
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "12:05",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "02:04.92",
-     "seedSeconds": 124.92
     },
     {
      "date": "2026-11-28",
@@ -784425,13 +783366,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:26",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "01:02.66",
-     "seedSeconds": 62.66
+     "timeStr": "01:03.03",
+     "seconds": 63.03,
+     "place": "29",
+     "points": 477
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:08.39",
+     "seconds": 128.39,
+     "place": "9",
+     "points": 576
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אייזברוך·ניר": {
    "id": "2009|אייזברוך·ניר",
@@ -785272,22 +784226,6 @@ window.SWIM_DATA = {
      "seconds": 28.72,
      "place": "55",
      "points": 409
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:57",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -785297,13 +784235,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "19:38",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "01:54.94",
-     "seedSeconds": 114.94
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "75",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2004|שוסטר·תומר": {
    "id": "2004|שוסטר·תומר",
@@ -786792,22 +785743,6 @@ window.SWIM_DATA = {
      "seconds": 541.72,
      "place": "2",
      "points": 684
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "11:48",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "02:19.70",
-     "seedSeconds": 139.7
     },
     {
      "date": "2026-11-28",
@@ -786817,13 +785752,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "19:14",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "02:05.59",
-     "seedSeconds": 125.59
+     "timeStr": "02:03.29",
+     "seconds": 123.29,
+     "place": "1",
+     "points": 716
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:18.17",
+     "seconds": 138.17,
+     "place": "1",
+     "points": 644
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אביב·רכאח": {
    "id": "2010|אביב·רכאח",
@@ -787508,22 +786456,6 @@ window.SWIM_DATA = {
      "seconds": 139.41,
      "place": "30",
      "points": 495
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:43",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:30.36",
-     "seedSeconds": 30.36
     },
     {
      "date": "2026-11-28",
@@ -787533,13 +786465,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "19:05",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "02:16.17",
-     "seedSeconds": 136.17
+     "timeStr": "02:20.18 NMin",
+     "seconds": null,
+     "place": "30",
+     "points": 487
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:32.18",
+     "seconds": 32.18,
+     "place": "61",
+     "points": 357
     }
-   ]
+   ],
+   "future": []
   },
   "2004|ירון·מנטין": {
    "id": "2004|ירון·מנטין",
@@ -791945,9 +790890,7 @@ window.SWIM_DATA = {
      "seconds": 176.58,
      "place": "25",
      "points": 315
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -791956,13 +790899,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "18:55",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "02:13.47",
-     "seedSeconds": 133.47
+     "timeStr": "02:11.85",
+     "seconds": 131.85,
+     "place": "24",
+     "points": 418
     }
-   ]
+   ],
+   "future": []
   },
   "2011|איתן·חורץ·לוינסון": {
    "id": "2011|איתן·חורץ·לוינסון",
@@ -793153,9 +792096,7 @@ window.SWIM_DATA = {
      "seconds": 145.26,
      "place": "14",
      "points": 421
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -793164,13 +792105,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מועדון שחייה כפר תבור",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:16.66",
-     "seedSeconds": 76.66
+     "timeStr": "01:07.39",
+     "seconds": 67.39,
+     "place": "13",
+     "points": 391
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דנאל·פינקלבאום": {
    "id": "2012|דנאל·פינקלבאום",
@@ -793699,22 +792640,6 @@ window.SWIM_DATA = {
      "seconds": 59.43,
      "place": "29",
      "points": 429
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:34",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "00:28.55",
-     "seedSeconds": 28.55
     },
     {
      "date": "2026-11-28",
@@ -793724,11 +792649,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:54",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:14.31",
-     "seedSeconds": 74.31
+     "timeStr": "01:09.58",
+     "seconds": 69.58,
+     "place": "15",
+     "points": 355
     },
     {
      "date": "2026-11-28",
@@ -793738,13 +792662,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:44",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:21.03",
-     "seedSeconds": 141.03
+     "timeStr": "02:11.40",
+     "seconds": 131.4,
+     "place": "22",
+     "points": 422
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:27.22",
+     "seconds": 27.22,
+     "place": "22",
+     "points": 390
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתן·כהנוב": {
    "id": "2012|איתן·כהנוב",
@@ -795216,9 +794153,7 @@ window.SWIM_DATA = {
      "seconds": 579.82,
      "place": "9",
      "points": 582
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -795227,13 +794162,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "11:48",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "02:19.50",
-     "seedSeconds": 139.5
+     "timeStr": "02:23.65",
+     "seconds": 143.65,
+     "place": "5",
+     "points": 573
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בן·יוסף·ניתאי": {
    "id": "2012|בן·יוסף·ניתאי",
@@ -796165,9 +795100,7 @@ window.SWIM_DATA = {
      "seconds": 28.79,
      "place": "16",
      "points": 406
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -796176,13 +795109,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:37",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:19.16",
-     "seedSeconds": 139.16
+     "timeStr": "02:26.72",
+     "seconds": 146.72,
+     "place": "12",
+     "points": 386
     }
-   ]
+   ],
+   "future": []
   },
   "2011|איתי·ארונוב": {
    "id": "2011|איתי·ארונוב",
@@ -799035,22 +797968,6 @@ window.SWIM_DATA = {
      "seconds": 55.05,
      "place": "47",
      "points": 540
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:05",
-     "heat": "13",
-     "lane": "2",
-     "seedStr": "00:25.37",
-     "seedSeconds": 25.37
     },
     {
      "date": "2026-11-28",
@@ -799060,13 +797977,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:26",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "02:04.37",
-     "seedSeconds": 124.37
+     "timeStr": "02:05.94",
+     "seconds": 125.94,
+     "place": "64",
+     "points": 480
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:25.09",
+     "seconds": 25.09,
+     "place": "34",
+     "points": 498
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גיא·גרינבלט": {
    "id": "2013|גיא·גרינבלט",
@@ -799699,9 +798629,7 @@ window.SWIM_DATA = {
      "seconds": 66.29,
      "place": "78",
      "points": 309
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -799710,13 +798638,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:30",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:50.13",
-     "seedSeconds": 170.13
+     "timeStr": "02:48.48 NMin",
+     "seconds": null,
+     "place": "25",
+     "points": 255
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גבאי·יהודה": {
    "id": "2012|גבאי·יהודה",
@@ -800012,9 +798940,7 @@ window.SWIM_DATA = {
      "seconds": 154.06,
      "place": "1",
      "points": 474
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -800023,13 +798949,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מועדון שחייה כפר תבור",
-     "startTime": "17:52",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:24.50",
-     "seedSeconds": 84.5
+     "timeStr": "01:13.25",
+     "seconds": 73.25,
+     "place": "6",
+     "points": 429
     }
-   ]
+   ],
+   "future": []
   },
   "2010|יונתן·שטהל": {
    "id": "2010|יונתן·שטהל",
@@ -800881,22 +799807,6 @@ window.SWIM_DATA = {
      "seconds": 33.73,
      "place": "57",
      "points": 281
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:59",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "00:26.95",
-     "seedSeconds": 26.95
     },
     {
      "date": "2026-11-28",
@@ -800906,13 +799816,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:12",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "01:12.72",
-     "seedSeconds": 72.72
+     "timeStr": "01:10.84 NMin",
+     "seconds": null,
+     "place": "73",
+     "points": 336
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:26.63",
+     "seconds": 26.63,
+     "place": "87",
+     "points": 417
     }
-   ]
+   ],
+   "future": []
   },
   "2011|גבידולין·דניאל": {
    "id": "2011|גבידולין·דניאל",
@@ -830143,9 +829066,7 @@ window.SWIM_DATA = {
      "seconds": 29.69,
      "place": "41",
      "points": 422
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -830154,13 +829075,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מועדון שחייה כפר תבור",
-     "startTime": "09:54",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "00:27.41",
-     "seedSeconds": 27.41
+     "timeStr": "00:27.57",
+     "seconds": 27.57,
+     "place": "106",
+     "points": 376
     }
-   ]
+   ],
+   "future": []
   },
   "2008|וליד·יאסין·מוסטפא": {
    "id": "2008|וליד·יאסין·מוסטפא",
@@ -837117,22 +836038,6 @@ window.SWIM_DATA = {
      "seconds": 154.81,
      "place": "22",
      "points": 503
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי נהריה",
-     "startTime": "09:45",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "00:30.00",
-     "seedSeconds": 30.0
     },
     {
      "date": "2026-11-28",
@@ -837142,13 +836047,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "10:57",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:09.92",
-     "seedSeconds": 69.92
+     "timeStr": "01:08.77",
+     "seconds": 68.77,
+     "place": "15",
+     "points": 484
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי נהריה",
+     "timeStr": "00:28.88",
+     "seconds": 28.88,
+     "place": "23",
+     "points": 493
     }
-   ]
+   ],
+   "future": []
   },
   "2010|הילי·פתאל": {
    "id": "2010|הילי·פתאל",
@@ -838560,9 +837478,7 @@ window.SWIM_DATA = {
      "seconds": 147.86,
      "place": "5",
      "points": 508
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -838571,11 +837487,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:28",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "01:10.68",
-     "seedSeconds": 70.68
+     "timeStr": "01:09.67",
+     "seconds": 69.67,
+     "place": "9",
+     "points": 466
     },
     {
      "date": "2026-11-28",
@@ -838585,13 +837500,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:34",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "02:19.34",
-     "seedSeconds": 139.34
+     "timeStr": "02:17.62",
+     "seconds": 137.62,
+     "place": "13",
+     "points": 514
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מאיה·קליינר": {
    "id": "2011|מאיה·קליינר",
@@ -839638,9 +838553,7 @@ window.SWIM_DATA = {
      "seconds": 32.89,
      "place": "30",
      "points": 385
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -839649,13 +838562,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "10:28",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "01:11.54",
-     "seedSeconds": 71.54
+     "timeStr": "01:10.39",
+     "seconds": 70.39,
+     "place": "13",
+     "points": 451
     }
-   ]
+   ],
+   "future": []
   },
   "2011|רוט·תהל": {
    "id": "2011|רוט·תהל",
@@ -840536,22 +839449,6 @@ window.SWIM_DATA = {
      "seconds": 32.71,
      "place": "34",
      "points": 392
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:48",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "00:29.24",
-     "seedSeconds": 29.24
     },
     {
      "date": "2026-11-28",
@@ -840561,13 +839458,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:08",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "02:15.31",
-     "seedSeconds": 135.31
+     "timeStr": "02:14.18",
+     "seconds": 134.18,
+     "place": "20",
+     "points": 555
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:29.05",
+     "seconds": 29.05,
+     "place": "26",
+     "points": 485
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלה·בחמנד·ביטון": {
    "id": "2012|אלה·בחמנד·ביטון",
@@ -841617,9 +840527,7 @@ window.SWIM_DATA = {
      "seconds": 34.57,
      "place": "19",
      "points": 388
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -841628,11 +840536,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:26",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "01:14.51",
-     "seedSeconds": 74.51
+     "timeStr": "01:14.75",
+     "seconds": 74.75,
+     "place": "26",
+     "points": 377
     },
     {
      "date": "2026-11-28",
@@ -841642,13 +840549,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "18:30",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "02:21.77",
-     "seedSeconds": 141.77
+     "timeStr": "02:23.55",
+     "seconds": 143.55,
+     "place": "26",
+     "points": 453
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אדל·גלמגה": {
    "id": "2012|אדל·גלמגה",
@@ -842203,22 +841110,6 @@ window.SWIM_DATA = {
      "seconds": 65.31,
      "place": "33",
      "points": 455
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי נהריה",
-     "startTime": "09:13",
-     "heat": "10",
-     "lane": "3",
-     "seedStr": "00:30.65",
-     "seedSeconds": 30.65
     },
     {
      "date": "2026-11-28",
@@ -842228,13 +841119,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "18:27",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:25.90",
-     "seedSeconds": 145.9
+     "timeStr": "02:22.74",
+     "seconds": 142.74,
+     "place": "24",
+     "points": 461
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי נהריה",
+     "timeStr": "00:30.43",
+     "seconds": 30.43,
+     "place": "46",
+     "points": 422
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלטשול·גילי·יהודית": {
    "id": "2012|אלטשול·גילי·יהודית",
@@ -844384,22 +843288,6 @@ window.SWIM_DATA = {
      "seconds": 25.04,
      "place": "2",
      "points": 688
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "10:09",
-     "heat": "18",
-     "lane": "6",
-     "seedStr": "00:22.78",
-     "seedSeconds": 22.78
     },
     {
      "date": "2026-11-28",
@@ -844409,11 +843297,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "11:17",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "00:53.56",
-     "seedSeconds": 53.56
+     "timeStr": "00:54.16",
+     "seconds": 54.16,
+     "place": "2",
+     "points": 710
     },
     {
      "date": "2026-11-28",
@@ -844423,13 +843310,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "17:30",
-     "heat": "10",
-     "lane": "3",
-     "seedStr": "00:57.65",
-     "seedSeconds": 57.65
+     "timeStr": "00:56.59",
+     "seconds": 56.59,
+     "place": "1",
+     "points": 660
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:23.25",
+     "seconds": 23.25,
+     "place": "3",
+     "points": 627
     }
-   ]
+   ],
+   "future": []
   },
   "2009|איתן·חליקה": {
    "id": "2009|איתן·חליקה",
@@ -845933,9 +844833,7 @@ window.SWIM_DATA = {
      "seconds": 27.67,
      "place": "18",
      "points": 510
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -845944,11 +844842,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:15",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "00:59.10",
-     "seedSeconds": 59.1
+     "timeStr": "01:00.11",
+     "seconds": 60.11,
+     "place": "24",
+     "points": 519
     },
     {
      "date": "2026-11-28",
@@ -845958,13 +844855,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "19:35",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "01:57.92",
-     "seedSeconds": 117.92
+     "timeStr": "01:59.64",
+     "seconds": 119.64,
+     "place": "33",
+     "points": 559
     }
-   ]
+   ],
+   "future": []
   },
   "2008|מקסים·שר": {
    "id": "2008|מקסים·שר",
@@ -848163,22 +847060,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "20",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי נהריה",
-     "startTime": "09:57",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "00:27.67",
-     "seedSeconds": 27.67
     },
     {
      "date": "2026-11-28",
@@ -848188,13 +847069,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "11:05",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:07.56",
-     "seedSeconds": 67.56
+     "timeStr": "01:07.23",
+     "seconds": 67.23,
+     "place": "46",
+     "points": 371
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי נהריה",
+     "timeStr": "00:27.59",
+     "seconds": 27.59,
+     "place": "107",
+     "points": 375
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אורלוב·טימותי": {
    "id": "2008|אורלוב·טימותי",
@@ -850316,22 +849210,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "109",
      "points": 310
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "10:01",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "00:26.38",
-     "seedSeconds": 26.38
     },
     {
      "date": "2026-11-28",
@@ -850341,13 +849219,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "19:29",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "02:04.03",
-     "seedSeconds": 124.03
+     "timeStr": "02:07.85 NMin",
+     "seconds": null,
+     "place": "68",
+     "points": 458
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:26.53",
+     "seconds": 26.53,
+     "place": "84",
+     "points": 422
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אורלנקו·דוד": {
    "id": "2011|אורלנקו·דוד",
@@ -852546,22 +851437,6 @@ window.SWIM_DATA = {
      "seconds": 65.73,
      "place": "38",
      "points": 446
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:18",
-     "heat": "13",
-     "lane": "8",
-     "seedStr": "00:29.77",
-     "seedSeconds": 29.77
     },
     {
      "date": "2026-11-28",
@@ -852571,11 +851446,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:36",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:23.00",
-     "seedSeconds": 83.0
+     "timeStr": "01:18.21",
+     "seconds": 78.21,
+     "place": "37",
+     "points": 349
     },
     {
      "date": "2026-11-28",
@@ -852585,13 +851459,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:30",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "02:23.69",
-     "seedSeconds": 143.69
+     "timeStr": "02:22.69",
+     "seconds": 142.69,
+     "place": "23",
+     "points": 462
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:29.81",
+     "seconds": 29.81,
+     "place": "33",
+     "points": 449
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דרור·ישראלי·ליה·נאוה": {
    "id": "2012|דרור·ישראלי·ליה·נאוה",
@@ -856489,9 +855376,7 @@ window.SWIM_DATA = {
      "seconds": 189.68,
      "place": "6",
      "points": 340
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -856500,13 +855385,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:40",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:28.60",
-     "seedSeconds": 88.6
+     "timeStr": "01:26.08",
+     "seconds": 86.08,
+     "place": "27",
+     "points": 380
     }
-   ]
+   ],
+   "future": []
   },
   "2012|יובל·פרסי": {
    "id": "2012|יובל·פרסי",
@@ -857267,9 +856152,7 @@ window.SWIM_DATA = {
      "seconds": 39.43,
      "place": "63",
      "points": 261
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -857278,13 +856161,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "09:00",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:33.95",
+     "seconds": 33.95,
+     "place": "106",
+     "points": 304
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אווה·מינביץ": {
    "id": "2013|אווה·מינביץ",
@@ -858667,22 +857550,6 @@ window.SWIM_DATA = {
      "seconds": 31.14,
      "place": "11",
      "points": 454
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:18",
-     "heat": "13",
-     "lane": "6",
-     "seedStr": "00:29.62",
-     "seedSeconds": 29.62
     },
     {
      "date": "2026-11-28",
@@ -858692,13 +857559,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:46",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "01:19.28",
-     "seedSeconds": 79.28
+     "timeStr": "01:18.31",
+     "seconds": 78.31,
+     "place": "4",
+     "points": 504
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:29.26",
+     "seconds": 29.26,
+     "place": "20",
+     "points": 475
     }
-   ]
+   ],
+   "future": []
   },
   "2014|יעקוביאן·ליה": {
    "id": "2014|יעקוביאן·ליה",
@@ -863038,22 +861918,6 @@ window.SWIM_DATA = {
      "seconds": 40.01,
      "place": "66",
      "points": 250
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:04",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "00:33.47",
-     "seedSeconds": 33.47
     },
     {
      "date": "2026-11-28",
@@ -863063,13 +861927,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:34",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:24.90",
-     "seedSeconds": 84.9
+     "timeStr": "01:25.97 NMin",
+     "seconds": null,
+     "place": "66",
+     "points": 263
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:33.39",
+     "seconds": 33.39,
+     "place": "101",
+     "points": 319
     }
-   ]
+   ],
+   "future": []
   },
   "2013|דניאל·שנבל": {
    "id": "2013|דניאל·שנבל",
@@ -863546,22 +862423,6 @@ window.SWIM_DATA = {
      "seconds": 85.59,
      "place": "12",
      "points": 266
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:06",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "00:32.82",
-     "seedSeconds": 32.82
     },
     {
      "date": "2026-11-28",
@@ -863571,13 +862432,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:34",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:25.53",
-     "seedSeconds": 85.53
+     "timeStr": "01:25.33 NMin",
+     "seconds": null,
+     "place": "65",
+     "points": 269
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:33.03",
+     "seconds": 33.03,
+     "place": "95",
+     "points": 330
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אודל·ברבי": {
    "id": "2014|אודל·ברבי",
@@ -866825,22 +865699,6 @@ window.SWIM_DATA = {
      "seconds": 83.47,
      "place": "10",
      "points": 287
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:00",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:37.18",
-     "seedSeconds": 37.18
     },
     {
      "date": "2026-11-28",
@@ -866850,13 +865708,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:16",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:22.57",
-     "seedSeconds": 82.57
+     "timeStr": "01:22.95",
+     "seconds": 82.95,
+     "place": "60",
+     "points": 276
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:34.34",
+     "seconds": 34.34,
+     "place": "110",
+     "points": 293
     }
-   ]
+   ],
+   "future": []
   },
   "2014|מאיה·סלנט": {
    "id": "2014|מאיה·סלנט",
@@ -879328,9 +878199,7 @@ window.SWIM_DATA = {
      "seconds": 156.48,
      "place": "3",
      "points": 336
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -879339,13 +878208,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "18:51",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:17.00",
-     "seedSeconds": 137.0
+     "timeStr": "02:18.33",
+     "seconds": 138.33,
+     "place": "37",
+     "points": 362
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אוטוננקו·ניקיטה": {
    "id": "2012|אוטוננקו·ניקיטה",
@@ -879913,22 +878782,6 @@ window.SWIM_DATA = {
      "seconds": 65.26,
      "place": "8",
      "points": 324
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:33",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "00:29.33",
-     "seedSeconds": 29.33
     },
     {
      "date": "2026-11-28",
@@ -879938,13 +878791,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:46",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:10.63",
-     "seedSeconds": 70.63
+     "timeStr": "01:12.73",
+     "seconds": 72.73,
+     "place": "39",
+     "points": 293
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:28.86",
+     "seconds": 28.86,
+     "place": "51",
+     "points": 327
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אביב·עמית": {
    "id": "2013|אביב·עמית",
@@ -881666,9 +880532,7 @@ window.SWIM_DATA = {
      "seconds": 32.05,
      "place": "52",
      "points": 294
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -881677,13 +880541,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "11:30",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:39.45",
-     "seedSeconds": 159.45
+     "timeStr": "02:35.76",
+     "seconds": 155.76,
+     "place": "18",
+     "points": 322
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מארק·מנילוב": {
    "id": "2013|מארק·מנילוב",
@@ -902560,9 +901424,7 @@ window.SWIM_DATA = {
      "seconds": 1016.82,
      "place": "2",
      "points": 712
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -902571,13 +901433,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "19:11",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "02:08.43",
-     "seedSeconds": 128.43
+     "timeStr": "02:07.13",
+     "seconds": 127.13,
+     "place": "8",
+     "points": 653
     }
-   ]
+   ],
+   "future": []
   },
   "2007|ויינר·תמרי": {
    "id": "2007|ויינר·תמרי",
@@ -905059,22 +903921,6 @@ window.SWIM_DATA = {
      "seconds": 33.11,
      "place": "13",
      "points": 442
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל קרית טבעון",
-     "startTime": "09:46",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "00:29.67",
-     "seedSeconds": 29.67
     },
     {
      "date": "2026-11-28",
@@ -905084,11 +903930,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "10:55",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:16.56",
-     "seedSeconds": 76.56
+     "timeStr": "01:13.21",
+     "seconds": 73.21,
+     "place": "28",
+     "points": 401
     },
     {
      "date": "2026-11-28",
@@ -905098,13 +903943,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "17:04",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:15.09",
-     "seedSeconds": 75.09
+     "timeStr": "01:14.67",
+     "seconds": 74.67,
+     "place": "29",
+     "points": 402
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל קרית טבעון",
+     "timeStr": "00:29.74",
+     "seconds": 29.74,
+     "place": "36",
+     "points": 452
     }
-   ]
+   ],
+   "future": []
   },
   "2010|איזי·דטנו": {
    "id": "2010|איזי·דטנו",
@@ -905839,22 +904697,6 @@ window.SWIM_DATA = {
      "seconds": 33.04,
      "place": "41",
      "points": 380
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי נהריה",
-     "startTime": "09:45",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "00:30.01",
-     "seedSeconds": 30.01
     },
     {
      "date": "2026-11-28",
@@ -905864,13 +904706,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "19:02",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "02:22.27",
-     "seedSeconds": 142.27
+     "timeStr": "02:24.44 NMin",
+     "seconds": null,
+     "place": "36",
+     "points": 445
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי נהריה",
+     "timeStr": "00:29.94",
+     "seconds": 29.94,
+     "place": "39",
+     "points": 443
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גבי·כהן": {
    "id": "2012|גבי·כהן",
@@ -908317,22 +907172,6 @@ window.SWIM_DATA = {
      "seconds": 181.04,
      "place": "20",
      "points": 392
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל פליפר חדרה",
-     "startTime": "09:13",
-     "heat": "10",
-     "lane": "5",
-     "seedStr": "00:30.59",
-     "seedSeconds": 30.59
     },
     {
      "date": "2026-11-28",
@@ -908342,13 +907181,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "17:44",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:24.45",
-     "seedSeconds": 84.45
+     "timeStr": "01:24.24",
+     "seconds": 84.24,
+     "place": "16",
+     "points": 405
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל פליפר חדרה",
+     "timeStr": "00:30.12",
+     "seconds": 30.12,
+     "place": "41",
+     "points": 435
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלינה·קוגן": {
    "id": "2011|אלינה·קוגן",
@@ -910852,9 +909704,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "15",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -910863,11 +909713,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:13",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:00.04",
-     "seedSeconds": 60.04
+     "timeStr": "00:59.28",
+     "seconds": 59.28,
+     "place": "18",
+     "points": 541
     },
     {
      "date": "2026-11-28",
@@ -910877,13 +909726,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "19:44",
-     "heat": "10",
-     "lane": "1",
-     "seedStr": "01:49.83",
-     "seedSeconds": 109.83
+     "timeStr": "01:50.66",
+     "seconds": 110.66,
+     "place": "5",
+     "points": 707
     }
-   ]
+   ],
+   "future": []
   },
   "2007|מיכאל·שפובלנקו": {
    "id": "2007|מיכאל·שפובלנקו",
@@ -911282,9 +910131,7 @@ window.SWIM_DATA = {
      "seconds": 26.51,
      "place": "18",
      "points": 520
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -911293,13 +910140,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "11:15",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "00:57.45",
-     "seedSeconds": 57.45
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "54",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2009|איתי·גל": {
    "id": "2009|איתי·גל",
@@ -912142,9 +910989,7 @@ window.SWIM_DATA = {
      "seconds": 26.13,
      "place": "12",
      "points": 543
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -912153,13 +910998,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "10:09",
-     "heat": "18",
-     "lane": "8",
-     "seedStr": "00:23.34",
-     "seedSeconds": 23.34
+     "timeStr": "00:23.39",
+     "seconds": 23.39,
+     "place": "4",
+     "points": 615
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אבידן·קיסלמן": {
    "id": "2007|אבידן·קיסלמן",
@@ -913828,22 +912673,6 @@ window.SWIM_DATA = {
      "seconds": 143.53,
      "place": "13",
      "points": 586
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "10:05",
-     "heat": "13",
-     "lane": "4",
-     "seedStr": "00:25.15",
-     "seedSeconds": 25.15
     },
     {
      "date": "2026-11-28",
@@ -913853,11 +912682,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:03",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:00.30",
+     "seconds": 60.3,
+     "place": "25",
+     "points": 514
     },
     {
      "date": "2026-11-28",
@@ -913867,13 +912695,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:12",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:05.53",
-     "seedSeconds": 65.53
+     "timeStr": "01:05.95",
+     "seconds": 65.95,
+     "place": "11",
+     "points": 588
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:25.00",
+     "seconds": 25.0,
+     "place": "30",
+     "points": 504
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נועם·קגנוביץ": {
    "id": "2009|נועם·קגנוביץ",
@@ -916047,22 +914888,6 @@ window.SWIM_DATA = {
      "seconds": 26.96,
      "place": "25",
      "points": 494
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל קרית אתא",
-     "startTime": "10:07",
-     "heat": "15",
-     "lane": "6",
-     "seedStr": "00:24.41",
-     "seedSeconds": 24.41
     },
     {
      "date": "2026-11-28",
@@ -916072,13 +914897,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית אתא",
-     "startTime": "19:38",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "01:56.27",
-     "seedSeconds": 116.27
+     "timeStr": "01:59.41",
+     "seconds": 119.41,
+     "place": "32",
+     "points": 563
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל קרית אתא",
+     "timeStr": "00:24.37",
+     "seconds": 24.37,
+     "place": "16",
+     "points": 544
     }
-   ]
+   ],
+   "future": []
   },
   "2006|אורלנקו·ארתור": {
    "id": "2006|אורלנקו·ארתור",
@@ -919570,9 +918408,7 @@ window.SWIM_DATA = {
      "seconds": 30.64,
      "place": "102",
      "points": 336
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -919581,13 +918417,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "09:56",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "00:27.75",
-     "seedSeconds": 27.75
+     "timeStr": "00:28.47",
+     "seconds": 28.47,
+     "place": "122",
+     "points": 341
     }
-   ]
+   ],
+   "future": []
   },
   "2009|זועבי·עומר": {
    "id": "2009|זועבי·עומר",
@@ -920257,9 +919093,7 @@ window.SWIM_DATA = {
      "seconds": 29.87,
      "place": "91",
      "points": 363
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -920268,13 +919102,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "09:55",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "00:28.15",
-     "seedSeconds": 28.15
+     "timeStr": "00:27.14",
+     "seconds": 27.14,
+     "place": "98",
+     "points": 394
     }
-   ]
+   ],
+   "future": []
   },
   "2009|דוד·שידר": {
    "id": "2009|דוד·שידר",
@@ -922630,22 +921464,6 @@ window.SWIM_DATA = {
      "seconds": 29.56,
      "place": "87",
      "points": 375
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל קרית אתא",
-     "startTime": "10:02",
-     "heat": "10",
-     "lane": "6",
-     "seedStr": "00:26.13",
-     "seedSeconds": 26.13
     },
     {
      "date": "2026-11-28",
@@ -922655,13 +921473,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית אתא",
-     "startTime": "17:18",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:07.13",
-     "seedSeconds": 67.13
+     "timeStr": "01:05.82",
+     "seconds": 65.82,
+     "place": "44",
+     "points": 419
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל קרית אתא",
+     "timeStr": "00:26.17",
+     "seconds": 26.17,
+     "place": "78",
+     "points": 439
     }
-   ]
+   ],
+   "future": []
   },
   "2011|צבי·קוזקרו": {
    "id": "2011|צבי·קוזקרו",
@@ -924651,36 +923482,6 @@ window.SWIM_DATA = {
      "seconds": 32.69,
      "place": "55",
      "points": 309
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל קרית טבעון",
-     "startTime": "09:56",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "00:28.05",
-     "seedSeconds": 28.05
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל קרית טבעון",
-     "startTime": "17:14",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:10.23",
-     "seedSeconds": 70.23
     },
     {
      "date": "2026-11-28",
@@ -924690,13 +923491,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "18:04",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:17.16",
-     "seedSeconds": 77.16
+     "timeStr": "01:15.61",
+     "seconds": 75.61,
+     "place": "36",
+     "points": 390
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל קרית טבעון",
+     "timeStr": "DQ / SW 10.2",
+     "seconds": null,
+     "place": "74",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל קרית טבעון",
+     "timeStr": "00:27.86",
+     "seconds": 27.86,
+     "place": "112",
+     "points": 364
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אבו·יוסף·נסאר": {
    "id": "2011|אבו·יוסף·נסאר",
@@ -927280,22 +926107,6 @@ window.SWIM_DATA = {
      "seconds": 27.9,
      "place": "51",
      "points": 446
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:06",
-     "heat": "14",
-     "lane": "6",
-     "seedStr": "00:24.81",
-     "seedSeconds": 24.81
     },
     {
      "date": "2026-11-28",
@@ -927305,13 +926116,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:22",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:04.05",
-     "seedSeconds": 64.05
+     "timeStr": "01:05.90",
+     "seconds": 65.9,
+     "place": "46",
+     "points": 418
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:24.76",
+     "seconds": 24.76,
+     "place": "26",
+     "points": 519
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אמילי·פטרוביץ": {
    "id": "2013|אמילי·פטרוביץ",
@@ -928048,22 +926872,6 @@ window.SWIM_DATA = {
      "seconds": 37.76,
      "place": "9",
      "points": 424
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:44",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "01:16.30",
-     "seedSeconds": 76.3
     },
     {
      "date": "2026-11-28",
@@ -928073,13 +926881,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:46",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "01:22.24",
-     "seedSeconds": 82.24
+     "timeStr": "01:21.41",
+     "seconds": 81.41,
+     "place": "6",
+     "points": 449
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:16.05",
+     "seconds": 76.05,
+     "place": "22",
+     "points": 380
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גוטהילף·שירה": {
    "id": "2013|גוטהילף·שירה",
@@ -928934,22 +927755,6 @@ window.SWIM_DATA = {
      "seconds": 36.16,
      "place": "37",
      "points": 339
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:13",
-     "heat": "10",
-     "lane": "8",
-     "seedStr": "00:30.86",
-     "seedSeconds": 30.86
     },
     {
      "date": "2026-11-28",
@@ -928959,11 +927764,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:21",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:20.63",
-     "seedSeconds": 80.63
+     "timeStr": "01:18.93",
+     "seconds": 78.93,
+     "place": "47",
+     "points": 320
     },
     {
      "date": "2026-11-28",
@@ -928973,11 +927777,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:42",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "01:18.72",
-     "seedSeconds": 78.72
+     "timeStr": "01:18.76",
+     "seconds": 78.76,
+     "place": "40",
+     "points": 342
     },
     {
      "date": "2026-11-28",
@@ -928987,13 +927790,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "18:23",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "02:31.34",
-     "seedSeconds": 151.34
+     "timeStr": "02:30.85",
+     "seconds": 150.85,
+     "place": "40",
+     "points": 391
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:30.99",
+     "seconds": 30.99,
+     "place": "55",
+     "points": 399
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דנה·ווזנסקי·נח": {
    "id": "2012|דנה·ווזנסקי·נח",
@@ -930262,22 +929078,6 @@ window.SWIM_DATA = {
      "seconds": 37.71,
      "place": "8",
      "points": 425
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:44",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "01:16.27",
-     "seedSeconds": 76.27
     },
     {
      "date": "2026-11-28",
@@ -930287,13 +929087,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:44",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:22.98",
-     "seedSeconds": 82.98
+     "timeStr": "01:22.17",
+     "seconds": 82.17,
+     "place": "11",
+     "points": 437
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:16.62",
+     "seconds": 76.62,
+     "place": "25",
+     "points": 372
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אלפנדרי·רוני": {
    "id": "2013|אלפנדרי·רוני",
@@ -932081,9 +930894,7 @@ window.SWIM_DATA = {
      "seconds": 181.63,
      "place": "21",
      "points": 388
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -932092,11 +930903,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:23",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:16.70",
-     "seedSeconds": 76.7
+     "timeStr": "01:15.84",
+     "seconds": 75.84,
+     "place": "29",
+     "points": 361
     },
     {
      "date": "2026-11-28",
@@ -932106,13 +930916,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:42",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:28.28",
-     "seedSeconds": 88.28
+     "timeStr": "01:26.59",
+     "seconds": 86.59,
+     "place": "29",
+     "points": 373
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גילי·גרינבאום": {
    "id": "2013|גילי·גרינבאום",
@@ -933924,9 +932734,7 @@ window.SWIM_DATA = {
      "seconds": 181.97,
      "place": "23",
      "points": 386
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -933935,11 +932743,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:38",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:31.08",
-     "seedSeconds": 91.08
+     "timeStr": "01:25.03",
+     "seconds": 85.03,
+     "place": "24",
+     "points": 394
     },
     {
      "date": "2026-11-28",
@@ -933949,13 +932756,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:27",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "02:29.56",
-     "seedSeconds": 149.56
+     "timeStr": "02:30.36",
+     "seconds": 150.36,
+     "place": "39",
+     "points": 394
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ליה·קהת": {
    "id": "2013|ליה·קהת",
@@ -940182,22 +938989,6 @@ window.SWIM_DATA = {
      "seconds": 330.93,
      "place": "9",
      "points": 460
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:52.23",
-     "seedSeconds": 172.23
     },
     {
      "date": "2026-11-28",
@@ -940207,13 +938998,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "17:46",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "01:20.98",
-     "seedSeconds": 80.98
+     "timeStr": "01:21.55",
+     "seconds": 81.55,
+     "place": "7",
+     "points": 447
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "02:42.91",
+     "seconds": 162.91,
+     "place": "7",
+     "points": 392
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אודליה·אלכסנדרוב·לרנר": {
    "id": "2012|אודליה·אלכסנדרוב·לרנר",
@@ -941249,9 +940053,7 @@ window.SWIM_DATA = {
      "seconds": 33.56,
      "place": "12",
      "points": 424
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -941260,11 +940062,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "10:28",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "01:11.27",
-     "seedSeconds": 71.27
+     "timeStr": "01:10.07",
+     "seconds": 70.07,
+     "place": "12",
+     "points": 458
     },
     {
      "date": "2026-11-28",
@@ -941274,13 +940075,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "16:44",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "01:16.02",
-     "seedSeconds": 76.02
+     "timeStr": "01:16.12",
+     "seconds": 76.12,
+     "place": "23",
+     "points": 379
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אילה·גליס": {
    "id": "2010|אילה·גליס",
@@ -943922,36 +942723,6 @@ window.SWIM_DATA = {
      "seconds": 60.85,
      "place": "7",
      "points": 563
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "09:19",
-     "heat": "14",
-     "lane": "6",
-     "seedStr": "00:28.67",
-     "seedSeconds": 28.67
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "03:13.62",
-     "seedSeconds": 193.62
     },
     {
      "date": "2026-11-28",
@@ -943961,13 +942732,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "18:37",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "02:13.86",
-     "seedSeconds": 133.86
+     "timeStr": "02:13.66",
+     "seconds": 133.66,
+     "place": "5",
+     "points": 562
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "02:38.15",
+     "seconds": 158.15,
+     "place": "6",
+     "points": 429
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:28.34",
+     "seconds": 28.34,
+     "place": "10",
+     "points": 522
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אמסלם·טוהר": {
    "id": "2013|אמסלם·טוהר",
@@ -947270,9 +946067,7 @@ window.SWIM_DATA = {
      "seconds": 177.87,
      "place": "1",
      "points": 301
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -947281,13 +946076,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "02:57.87",
-     "seedSeconds": 177.87
+     "timeStr": "02:58.20 NMin",
+     "seconds": null,
+     "place": "11",
+     "points": 300
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יעל·רפלסקי": {
    "id": "2013|יעל·רפלסקי",
@@ -965255,22 +964050,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "58",
      "points": 390
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "09:42",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "00:31.88",
-     "seedSeconds": 31.88
     },
     {
      "date": "2026-11-28",
@@ -965280,13 +964059,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "19:02",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "02:26.56",
-     "seedSeconds": 146.56
+     "timeStr": "02:27.67 NMin",
+     "seconds": null,
+     "place": "38",
+     "points": 416
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "00:31.90",
+     "seconds": 31.9,
+     "place": "59",
+     "points": 366
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מקליס·ערבה": {
    "id": "2012|מקליס·ערבה",
@@ -966800,22 +965592,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "73",
      "points": 244
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "09:07",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "00:32.66",
-     "seedSeconds": 32.66
     },
     {
      "date": "2026-11-28",
@@ -966825,13 +965601,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "18:20",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:40.64",
-     "seedSeconds": 160.64
+     "timeStr": "02:34.28 NMin",
+     "seconds": null,
+     "place": "47",
+     "points": 365
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "00:30.89",
+     "seconds": 30.89,
+     "place": "53",
+     "points": 403
     }
-   ]
+   ],
+   "future": []
   },
   "2012|יארובוי·מילנה": {
    "id": "2012|יארובוי·מילנה",
@@ -968834,22 +967623,6 @@ window.SWIM_DATA = {
      "seconds": 148.02,
      "place": "17",
      "points": 534
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "17:18",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:06.45",
-     "seedSeconds": 66.45
     },
     {
      "date": "2026-11-28",
@@ -968859,13 +967632,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:10",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:09.21",
-     "seedSeconds": 69.21
+     "timeStr": "01:08.74",
+     "seconds": 68.74,
+     "place": "18",
+     "points": 520
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "01:04.52",
+     "seconds": 64.52,
+     "place": "37",
+     "points": 445
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דימונד·זאב·רועי": {
    "id": "2010|דימונד·זאב·רועי",
@@ -970652,9 +969438,7 @@ window.SWIM_DATA = {
      "seconds": 30.63,
      "place": "101",
      "points": 337
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -970663,11 +969447,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:03",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:10.86",
-     "seedSeconds": 70.86
+     "timeStr": "01:08.27 NMin",
+     "seconds": null,
+     "place": "51",
+     "points": 354
     },
     {
      "date": "2026-11-28",
@@ -970677,13 +969460,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:16",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:09.01",
-     "seedSeconds": 69.01
+     "timeStr": "01:06.88",
+     "seconds": 66.88,
+     "place": "56",
+     "points": 400
     }
-   ]
+   ],
+   "future": []
   },
   "2011|זיו·קליימנס": {
    "id": "2011|זיו·קליימנס",
@@ -972389,9 +971172,7 @@ window.SWIM_DATA = {
      "seconds": 273.29,
      "place": "3",
      "points": 468
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -972400,13 +971181,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל עירוני מודיעין",
-     "startTime": "19:20",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "02:12.47",
-     "seedSeconds": 132.47
+     "timeStr": "02:07.17 NMin",
+     "seconds": null,
+     "place": "67",
+     "points": 466
     }
-   ]
+   ],
+   "future": []
   },
   "2005|יובל·סגל": {
    "id": "2005|יובל·סגל",
@@ -976793,22 +975574,6 @@ window.SWIM_DATA = {
      "seconds": 28.13,
      "place": "57",
      "points": 435
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:16",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:07.46",
-     "seedSeconds": 67.46
     },
     {
      "date": "2026-11-28",
@@ -976818,13 +975583,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "18:06",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:14.20",
-     "seedSeconds": 74.2
+     "timeStr": "01:13.30",
+     "seconds": 73.3,
+     "place": "32",
+     "points": 428
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "01:06.55",
+     "seconds": 66.55,
+     "place": "52",
+     "points": 406
     }
-   ]
+   ],
+   "future": []
   },
   "2009|טימור·מטריצ’קו": {
    "id": "2009|טימור·מטריצ’קו",
@@ -978829,22 +977607,6 @@ window.SWIM_DATA = {
      "seconds": 37.6,
      "place": "48",
      "points": 302
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:09",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "00:32.39",
-     "seedSeconds": 32.39
     },
     {
      "date": "2026-11-28",
@@ -978854,13 +977616,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:36",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:22.07",
-     "seedSeconds": 82.07
+     "timeStr": "01:18.66",
+     "seconds": 78.66,
+     "place": "39",
+     "points": 343
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:31.88",
+     "seconds": 31.88,
+     "place": "72",
+     "points": 367
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ליכטמן·נעמה": {
    "id": "2014|ליכטמן·נעמה",
@@ -980454,22 +979229,6 @@ window.SWIM_DATA = {
      "seconds": 31.78,
      "place": "16",
      "points": 427
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "03:01.12",
-     "seedSeconds": 181.12
     },
     {
      "date": "2026-11-28",
@@ -980479,13 +979238,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:42",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "01:17.97",
-     "seedSeconds": 77.97
+     "timeStr": "01:17.74",
+     "seconds": 77.74,
+     "place": "34",
+     "points": 356
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "03:03.28 NMin",
+     "seconds": null,
+     "place": "12",
+     "points": 275
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יעקובי·נופר": {
    "id": "2013|יעקובי·נופר",
@@ -983205,22 +981977,6 @@ window.SWIM_DATA = {
      "seconds": 32.93,
      "place": "31",
      "points": 384
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:52.89",
-     "seedSeconds": 172.89
     },
     {
      "date": "2026-11-28",
@@ -983230,13 +981986,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:20",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "02:41.00",
-     "seedSeconds": 161.0
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "52",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:45.04",
+     "seconds": 165.04,
+     "place": "9",
+     "points": 377
     }
-   ]
+   ],
+   "future": []
   },
   "2013|בן·מישה·ציון": {
    "id": "2013|בן·מישה·ציון",
@@ -984052,22 +982821,6 @@ window.SWIM_DATA = {
      "seconds": 31.8,
      "place": "48",
      "points": 301
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:33",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "02:33.27",
-     "seedSeconds": 153.27
     },
     {
      "date": "2026-11-28",
@@ -984077,13 +982830,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "18:41",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:29.24",
-     "seedSeconds": 149.24
+     "timeStr": "02:27.68 NMin",
+     "seconds": null,
+     "place": "42",
+     "points": 297
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "02:38.60",
+     "seconds": 158.6,
+     "place": "21",
+     "points": 305
     }
-   ]
+   ],
+   "future": []
   },
   "2014|מיכאל·ערוסי": {
    "id": "2014|מיכאל·ערוסי",
@@ -986491,9 +985257,7 @@ window.SWIM_DATA = {
      "seconds": 29.64,
      "place": "58",
      "points": 302
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -986502,13 +985266,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:31",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "00:29.64",
-     "seedSeconds": 29.64
+     "timeStr": "00:28.60",
+     "seconds": 28.6,
+     "place": "45",
+     "points": 336
     }
-   ]
+   ],
+   "future": []
   },
   "2013|הלמן·טום": {
    "id": "2013|הלמן·טום",
@@ -989447,22 +988211,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "13",
      "points": 310
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "09:03",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "00:34.80",
-     "seedSeconds": 34.8
     },
     {
      "date": "2026-11-28",
@@ -989472,13 +988220,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:46.40",
-     "seedSeconds": 166.4
+     "timeStr": "02:35.35 NMin",
+     "seconds": null,
+     "place": "48",
+     "points": 358
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "00:32.90",
+     "seconds": 32.9,
+     "place": "92",
+     "points": 334
     }
-   ]
+   ],
+   "future": []
   },
   "2002|גל·שלגל": {
    "id": "2002|גל·שלגל",
@@ -990628,9 +989389,7 @@ window.SWIM_DATA = {
      "seconds": 29.2,
      "place": "79",
      "points": 389
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -990639,13 +989398,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "10:04",
-     "heat": "12",
-     "lane": "1",
-     "seedStr": "00:25.75",
-     "seedSeconds": 25.75
+     "timeStr": "00:26.08",
+     "seconds": 26.08,
+     "place": "74",
+     "points": 444
     }
-   ]
+   ],
+   "future": []
   },
   "2010|מלול·נועם": {
    "id": "2010|מלול·נועם",
@@ -993365,9 +992124,7 @@ window.SWIM_DATA = {
      "seconds": 33.71,
      "place": "14",
      "points": 419
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -993376,13 +992133,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:46",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "01:14.03",
-     "seedSeconds": 74.03
+     "timeStr": "01:12.29",
+     "seconds": 72.29,
+     "place": "8",
+     "points": 443
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גולדברג·ליבי": {
    "id": "2013|גולדברג·ליבי",
@@ -995067,22 +993824,6 @@ window.SWIM_DATA = {
      "seconds": 64.87,
      "place": "29",
      "points": 464
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:13",
-     "heat": "10",
-     "lane": "4",
-     "seedStr": "00:30.55",
-     "seedSeconds": 30.55
     },
     {
      "date": "2026-11-28",
@@ -995092,13 +993833,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:30",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "02:23.81",
-     "seedSeconds": 143.81
+     "timeStr": "02:18.50",
+     "seconds": 138.5,
+     "place": "16",
+     "points": 505
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:30.01",
+     "seconds": 30.01,
+     "place": "38",
+     "points": 440
     }
-   ]
+   ],
+   "future": []
   },
   "2013|דניאל·מונדר": {
    "id": "2013|דניאל·מונדר",
@@ -1004623,9 +1003377,7 @@ window.SWIM_DATA = {
      "seconds": 149.22,
      "place": "9",
      "points": 495
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1004634,11 +1003386,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "10:28",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "01:11.09",
-     "seedSeconds": 71.09
+     "timeStr": "01:09.82",
+     "seconds": 69.82,
+     "place": "10",
+     "points": 463
     },
     {
      "date": "2026-11-28",
@@ -1004648,13 +1003399,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "18:37",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "02:17.49",
-     "seedSeconds": 137.49
+     "timeStr": "02:14.36",
+     "seconds": 134.36,
+     "place": "7",
+     "points": 553
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ברונשטיין·ליבי": {
    "id": "2011|ברונשטיין·ליבי",
@@ -1006352,22 +1005103,6 @@ window.SWIM_DATA = {
      "seconds": 32.57,
      "place": "23",
      "points": 397
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "09:07",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "00:32.57",
-     "seedSeconds": 32.57
     },
     {
      "date": "2026-11-28",
@@ -1006377,13 +1005112,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "03:04.54",
-     "seedSeconds": 184.54
+     "timeStr": "02:44.34",
+     "seconds": 164.34,
+     "place": "8",
+     "points": 382
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:30.28",
+     "seconds": 30.28,
+     "place": "42",
+     "points": 428
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יובל·שרף": {
    "id": "2013|יובל·שרף",
@@ -1007445,22 +1006193,6 @@ window.SWIM_DATA = {
      "seconds": 153.84,
      "place": "13",
      "points": 451
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "09:16",
-     "heat": "12",
-     "lane": "7",
-     "seedStr": "00:29.99",
-     "seedSeconds": 29.99
     },
     {
      "date": "2026-11-28",
@@ -1007470,13 +1006202,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "18:37",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "02:16.27",
-     "seedSeconds": 136.27
+     "timeStr": "02:13.67",
+     "seconds": 133.67,
+     "place": "6",
+     "points": 562
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:29.46",
+     "seconds": 29.46,
+     "place": "26",
+     "points": 465
     }
-   ]
+   ],
+   "future": []
   },
   "2013|כהן·נעמה·רחל": {
    "id": "2013|כהן·נעמה·רחל",
@@ -1016621,22 +1015366,6 @@ window.SWIM_DATA = {
      "seconds": 30.61,
      "place": "32",
      "points": 337
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "09:33",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "00:29.18",
-     "seedSeconds": 29.18
     },
     {
      "date": "2026-11-28",
@@ -1016646,13 +1015375,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "18:48",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "02:17.53",
-     "seedSeconds": 137.53
+     "timeStr": "02:15.13",
+     "seconds": 135.13,
+     "place": "31",
+     "points": 388
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:28.23",
+     "seconds": 28.23,
+     "place": "33",
+     "points": 350
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מאיר·שחר": {
    "id": "2013|מאיר·שחר",
@@ -1026902,36 +1025644,6 @@ window.SWIM_DATA = {
      "seconds": 28.29,
      "place": "11",
      "points": 428
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:40",
-     "heat": "13",
-     "lane": "3",
-     "seedStr": "00:25.71",
-     "seedSeconds": 25.71
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "17:00",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:04.77",
-     "seedSeconds": 64.77
     },
     {
      "date": "2026-11-28",
@@ -1026941,13 +1025653,39 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "17:56",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:13.20",
-     "seedSeconds": 73.2
+     "timeStr": "01:13.49",
+     "seconds": 73.49,
+     "place": "8",
+     "points": 425
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "01:04.41",
+     "seconds": 64.41,
+     "place": "8",
+     "points": 447
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:25.71",
+     "seconds": 25.71,
+     "place": "8",
+     "points": 463
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אילן·מסיקה": {
    "id": "2012|אילן·מסיקה",
@@ -1027814,22 +1026552,6 @@ window.SWIM_DATA = {
      "seconds": 33.97,
      "place": "31",
      "points": 275
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "09:33",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "00:29.27",
-     "seedSeconds": 29.27
     },
     {
      "date": "2026-11-28",
@@ -1027839,11 +1026561,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "10:43",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:14.02",
-     "seedSeconds": 74.02
+     "timeStr": "01:12.15",
+     "seconds": 72.15,
+     "place": "37",
+     "points": 300
     },
     {
      "date": "2026-11-28",
@@ -1027853,13 +1026574,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:16.80",
-     "seedSeconds": 76.8
+     "timeStr": "01:15.12",
+     "seconds": 75.12,
+     "place": "40",
+     "points": 282
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:28.75",
+     "seconds": 28.75,
+     "place": "49",
+     "points": 331
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אריק·רימלנד": {
    "id": "2013|אריק·רימלנד",
@@ -1036041,22 +1034775,6 @@ window.SWIM_DATA = {
      "seconds": 28.41,
      "place": "48",
      "points": 422
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:05",
-     "heat": "13",
-     "lane": "5",
-     "seedStr": "00:25.17",
-     "seedSeconds": 25.17
     },
     {
      "date": "2026-11-28",
@@ -1036066,13 +1034784,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:14",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:09.24",
-     "seedSeconds": 69.24
+     "timeStr": "01:03.41",
+     "seconds": 63.41,
+     "place": "31",
+     "points": 469
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:25.04",
+     "seconds": 25.04,
+     "place": "32",
+     "points": 501
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אלייה·ביטאולין": {
    "id": "2010|אלייה·ביטאולין",
@@ -1043707,22 +1042438,6 @@ window.SWIM_DATA = {
      "seconds": 31.07,
      "place": "41",
      "points": 323
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "11:33",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "02:38.21",
-     "seedSeconds": 158.21
     },
     {
      "date": "2026-11-28",
@@ -1043732,13 +1042447,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "18:55",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "02:13.24",
-     "seedSeconds": 133.24
+     "timeStr": "02:12.45",
+     "seconds": 132.45,
+     "place": "26",
+     "points": 412
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "02:28.57",
+     "seconds": 148.57,
+     "place": "13",
+     "points": 371
     }
-   ]
+   ],
+   "future": []
   },
   "2012|לינדנפלד·תמיר": {
    "id": "2012|לינדנפלד·תמיר",
@@ -1044449,22 +1043177,6 @@ window.SWIM_DATA = {
      "seconds": 33.12,
      "place": "22",
      "points": 297
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "09:33",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "00:29.24",
-     "seedSeconds": 29.24
     },
     {
      "date": "2026-11-28",
@@ -1044474,13 +1043186,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "10:43",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:12.16",
-     "seedSeconds": 72.16
+     "timeStr": "01:11.83",
+     "seconds": 71.83,
+     "place": "33",
+     "points": 304
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:29.12",
+     "seconds": 29.12,
+     "place": "57",
+     "points": 319
     }
-   ]
+   ],
+   "future": []
   },
   "2011|גראב·מאקס": {
    "id": "2011|גראב·מאקס",
@@ -1048014,9 +1046739,7 @@ window.SWIM_DATA = {
      "seconds": 28.36,
      "place": "1",
      "points": 704
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1048025,11 +1046748,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:01",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "00:59.88",
-     "seedSeconds": 59.88
+     "timeStr": "01:00.51",
+     "seconds": 60.51,
+     "place": "1",
+     "points": 711
     },
     {
      "date": "2026-11-28",
@@ -1048039,13 +1046761,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:10",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:01.70",
-     "seedSeconds": 61.7
+     "timeStr": "01:02.90",
+     "seconds": 62.9,
+     "place": "1",
+     "points": 672
     }
-   ]
+   ],
+   "future": []
   },
   "2007|מיטל·פליקשטיין": {
    "id": "2007|מיטל·פליקשטיין",
@@ -1049068,9 +1047790,7 @@ window.SWIM_DATA = {
      "seconds": 30.2,
      "place": "3",
      "points": 583
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1049079,11 +1047799,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:01",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:02.13",
-     "seedSeconds": 62.13
+     "timeStr": "01:04.02",
+     "seconds": 64.02,
+     "place": "3",
+     "points": 600
     },
     {
      "date": "2026-11-28",
@@ -1049093,13 +1047812,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:10",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:08.54",
-     "seedSeconds": 68.54
+     "timeStr": "01:07.53",
+     "seconds": 67.53,
+     "place": "4",
+     "points": 543
     }
-   ]
+   ],
+   "future": []
   },
   "2011|און·בר·רומי": {
    "id": "2011|און·בר·רומי",
@@ -1051778,9 +1050497,7 @@ window.SWIM_DATA = {
      "seconds": 32.74,
      "place": "35",
      "points": 390
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1051789,11 +1050506,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:59",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:07.06",
-     "seedSeconds": 67.06
+     "timeStr": "01:07.69",
+     "seconds": 67.69,
+     "place": "10",
+     "points": 508
     },
     {
      "date": "2026-11-28",
@@ -1051803,13 +1050519,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:13.33",
-     "seedSeconds": 73.33
+     "timeStr": "01:15.25",
+     "seconds": 75.25,
+     "place": "31",
+     "points": 392
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אורטל·לי": {
    "id": "2007|אורטל·לי",
@@ -1053661,22 +1052377,6 @@ window.SWIM_DATA = {
      "seconds": 30.92,
      "place": "18",
      "points": 464
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "02:36.60",
-     "seedSeconds": 156.6
     },
     {
      "date": "2026-11-28",
@@ -1053686,13 +1052386,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "17:58",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:27.59",
-     "seedSeconds": 87.59
+     "timeStr": "01:21.71",
+     "seconds": 81.71,
+     "place": "13",
+     "points": 444
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "02:36.74",
+     "seconds": 156.74,
+     "place": "9",
+     "points": 441
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דביר·רומי": {
    "id": "2010|דביר·רומי",
@@ -1055259,9 +1053972,7 @@ window.SWIM_DATA = {
      "seconds": 140.43,
      "place": "1",
      "points": 593
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1055270,11 +1053981,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:31",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "01:06.30",
-     "seedSeconds": 66.3
+     "timeStr": "01:05.50",
+     "seconds": 65.5,
+     "place": "3",
+     "points": 560
     },
     {
      "date": "2026-11-28",
@@ -1055284,13 +1053994,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "16:48",
-     "heat": "10",
-     "lane": "8",
-     "seedStr": "01:12.08",
-     "seedSeconds": 72.08
+     "timeStr": "01:07.32",
+     "seconds": 67.32,
+     "place": "3",
+     "points": 548
     }
-   ]
+   ],
+   "future": []
   },
   "2011|וינשל·נגה": {
    "id": "2011|וינשל·נגה",
@@ -1056184,9 +1054894,7 @@ window.SWIM_DATA = {
      "seconds": 34.35,
      "place": "17",
      "points": 396
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1056195,11 +1054903,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "10:57",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:11.78",
-     "seedSeconds": 71.78
+     "timeStr": "01:12.16",
+     "seconds": 72.16,
+     "place": "27",
+     "points": 419
     },
     {
      "date": "2026-11-28",
@@ -1056209,13 +1054916,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:58",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:29.28",
-     "seedSeconds": 89.28
+     "timeStr": "01:23.87",
+     "seconds": 83.87,
+     "place": "16",
+     "points": 411
     }
-   ]
+   ],
+   "future": []
   },
   "2010|זנקביץ·מרגריטה": {
    "id": "2010|זנקביץ·מרגריטה",
@@ -1058222,9 +1056929,7 @@ window.SWIM_DATA = {
      "seconds": 32.24,
      "place": "5",
      "points": 479
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1058233,11 +1056938,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:28",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "01:11.96",
-     "seedSeconds": 71.96
+     "timeStr": "01:08.69",
+     "seconds": 68.69,
+     "place": "7",
+     "points": 486
     },
     {
      "date": "2026-11-28",
@@ -1058247,13 +1056951,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:30",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "02:22.91",
-     "seedSeconds": 142.91
+     "timeStr": "DQ / SW 10.2",
+     "seconds": null,
+     "place": "51",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2012|הודיה·מנשורי": {
    "id": "2012|הודיה·מנשורי",
@@ -1059861,9 +1058565,7 @@ window.SWIM_DATA = {
      "seconds": 154.12,
      "place": "14",
      "points": 449
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1059872,11 +1058574,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:21",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:19.44",
-     "seedSeconds": 79.44
+     "timeStr": "01:12.41",
+     "seconds": 72.41,
+     "place": "14",
+     "points": 415
     },
     {
      "date": "2026-11-28",
@@ -1059886,13 +1058587,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:34",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "02:18.25",
-     "seedSeconds": 138.25
+     "timeStr": "02:15.76",
+     "seconds": 135.76,
+     "place": "8",
+     "points": 536
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מיקה·נגלר": {
    "id": "2012|מיקה·נגלר",
@@ -1060500,9 +1059201,7 @@ window.SWIM_DATA = {
      "seconds": 35.13,
      "place": "55",
      "points": 316
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1060511,11 +1059210,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:18",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:21.84",
-     "seedSeconds": 81.84
+     "timeStr": "01:19.02",
+     "seconds": 79.02,
+     "place": "48",
+     "points": 319
     },
     {
      "date": "2026-11-28",
@@ -1060525,13 +1059223,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "16:40",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:21.07",
-     "seedSeconds": 81.07
+     "timeStr": "01:19.83",
+     "seconds": 79.83,
+     "place": "47",
+     "points": 328
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אבו·אלעילה·היא": {
    "id": "2008|אבו·אלעילה·היא",
@@ -1061715,22 +1060413,6 @@ window.SWIM_DATA = {
      "seconds": 37.17,
      "place": "46",
      "points": 312
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "09:12",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "00:31.00",
-     "seedSeconds": 31.0
     },
     {
      "date": "2026-11-28",
@@ -1061740,13 +1060422,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:13",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:24.18",
-     "seedSeconds": 84.18
+     "timeStr": "01:21.57",
+     "seconds": 81.57,
+     "place": "55",
+     "points": 290
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:31.16",
+     "seconds": 31.16,
+     "place": "60",
+     "points": 393
     }
-   ]
+   ],
+   "future": []
   },
   "2007|עופרי·קמר": {
    "id": "2007|עופרי·קמר",
@@ -1062769,9 +1061464,7 @@ window.SWIM_DATA = {
      "seconds": 29.66,
      "place": "2",
      "points": 615
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1062780,13 +1061473,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "11:01",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:02.20",
-     "seedSeconds": 62.2
+     "timeStr": "01:03.26",
+     "seconds": 63.26,
+     "place": "2",
+     "points": 622
     }
-   ]
+   ],
+   "future": []
   },
   "2001|אלון·עפרוני": {
    "id": "2001|אלון·עפרוני",
@@ -1063936,9 +1062629,7 @@ window.SWIM_DATA = {
      "seconds": 26.57,
      "place": "19",
      "points": 516
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1063947,11 +1062638,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "11:15",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "00:57.28",
-     "seedSeconds": 57.28
+     "timeStr": "00:57.64",
+     "seconds": 57.64,
+     "place": "9",
+     "points": 589
     },
     {
      "date": "2026-11-28",
@@ -1063961,13 +1062651,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:32",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "02:01.75",
-     "seedSeconds": 121.75
+     "timeStr": "02:00.47",
+     "seconds": 120.47,
+     "place": "39",
+     "points": 548
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אלישע·זיו": {
    "id": "2008|אלישע·זיו",
@@ -1065003,9 +1063693,7 @@ window.SWIM_DATA = {
      "seconds": 27.39,
      "place": "33",
      "points": 471
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1065014,11 +1063702,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "11:11",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:00.58",
-     "seedSeconds": 60.58
+     "timeStr": "01:00.82",
+     "seconds": 60.82,
+     "place": "28",
+     "points": 501
     },
     {
      "date": "2026-11-28",
@@ -1065028,13 +1063715,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "17:22",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:04.85",
-     "seedSeconds": 64.85
+     "timeStr": "DQ / SW 7.5",
+     "seconds": null,
+     "place": "74",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2007|ורשבסקי·יותם": {
    "id": "2007|ורשבסקי·יותם",
@@ -1066599,22 +1065286,6 @@ window.SWIM_DATA = {
      "seconds": 27.96,
      "place": "52",
      "points": 443
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "10:00",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "00:26.54",
-     "seedSeconds": 26.54
     },
     {
      "date": "2026-11-28",
@@ -1066624,13 +1065295,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "19:26",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:06.32",
-     "seedSeconds": 126.32
+     "timeStr": "02:00.64",
+     "seconds": 120.64,
+     "place": "43",
+     "points": 546
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:25.71",
+     "seconds": 25.71,
+     "place": "59",
+     "points": 463
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אמיר·סספורטס": {
    "id": "2009|אמיר·סספורטס",
@@ -1068003,22 +1066687,6 @@ window.SWIM_DATA = {
      "seconds": 53.7,
      "place": "27",
      "points": 582
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:07",
-     "heat": "15",
-     "lane": "5",
-     "seedStr": "00:24.34",
-     "seedSeconds": 24.34
     },
     {
      "date": "2026-11-28",
@@ -1068028,13 +1066696,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:38",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "01:55.29",
-     "seedSeconds": 115.29
+     "timeStr": "01:54.02",
+     "seconds": 114.02,
+     "place": "15",
+     "points": 646
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:25.14",
+     "seconds": 25.14,
+     "place": "39",
+     "points": 495
     }
-   ]
+   ],
+   "future": []
   },
   "2010|טומי·מואס": {
    "id": "2010|טומי·מואס",
@@ -1069019,9 +1067700,7 @@ window.SWIM_DATA = {
      "seconds": 28.87,
      "place": "29",
      "points": 449
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1069030,11 +1067709,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "11:11",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:01.42",
-     "seedSeconds": 61.42
+     "timeStr": "01:00.60",
+     "seconds": 60.6,
+     "place": "27",
+     "points": 507
     },
     {
      "date": "2026-11-28",
@@ -1069044,13 +1067722,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:26",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:04.54",
-     "seedSeconds": 124.54
+     "timeStr": "02:04.55",
+     "seconds": 124.55,
+     "place": "58",
+     "points": 496
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אביב·שמואלי": {
    "id": "2009|אביב·שמואלי",
@@ -1070019,36 +1068697,6 @@ window.SWIM_DATA = {
      "seconds": 27.46,
      "place": "37",
      "points": 468
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:02",
-     "heat": "10",
-     "lane": "4",
-     "seedStr": "00:26.01",
-     "seedSeconds": 26.01
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "17:24",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "01:03.73",
-     "seedSeconds": 63.73
     },
     {
      "date": "2026-11-28",
@@ -1070058,13 +1068706,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:06",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:14.92",
-     "seedSeconds": 74.92
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "41",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:02.96",
+     "seconds": 62.96,
+     "place": "28",
+     "points": 479
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:25.30",
+     "seconds": 25.3,
+     "place": "43",
+     "points": 486
     }
-   ]
+   ],
+   "future": []
   },
   "2011|דור·וייס": {
    "id": "2011|דור·וייס",
@@ -1070892,9 +1069566,7 @@ window.SWIM_DATA = {
      "seconds": 960.37,
      "place": "3",
      "points": 685
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1070903,13 +1069575,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "19:38",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "01:56.68",
-     "seedSeconds": 116.68
+     "timeStr": "01:56.94",
+     "seconds": 116.94,
+     "place": "22",
+     "points": 599
     }
-   ]
+   ],
+   "future": []
   },
   "2011|איבניר·אסף": {
    "id": "2011|איבניר·אסף",
@@ -1073839,22 +1072511,6 @@ window.SWIM_DATA = {
      "seconds": 28.05,
      "place": "54",
      "points": 439
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:03",
-     "heat": "11",
-     "lane": "4",
-     "seedStr": "00:25.86",
-     "seedSeconds": 25.86
     },
     {
      "date": "2026-11-28",
@@ -1073864,13 +1072520,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:29",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "02:02.57",
-     "seedSeconds": 122.57
+     "timeStr": "02:00.04",
+     "seconds": 120.04,
+     "place": "35",
+     "points": 554
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:25.50",
+     "seconds": 25.5,
+     "place": "53",
+     "points": 475
     }
-   ]
+   ],
+   "future": []
   },
   "2011|גלסברג·עומרי": {
    "id": "2011|גלסברג·עומרי",
@@ -1075331,9 +1074000,7 @@ window.SWIM_DATA = {
      "seconds": 976.24,
      "place": "6",
      "points": 652
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1075342,13 +1074009,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "19:29",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "02:02.82",
-     "seedSeconds": 122.82
+     "timeStr": "02:03.88",
+     "seconds": 123.88,
+     "place": "55",
+     "points": 504
     }
-   ]
+   ],
+   "future": []
   },
   "2005|הייתם·חליל·עזב": {
    "id": "2005|הייתם·חליל·עזב",
@@ -1081104,22 +1079771,6 @@ window.SWIM_DATA = {
      "seconds": 28.55,
      "place": "1",
      "points": 589
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "11:48",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "02:17.67",
-     "seedSeconds": 137.67
     },
     {
      "date": "2026-11-28",
@@ -1081129,13 +1079780,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:14",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "02:04.10",
-     "seedSeconds": 124.1
+     "timeStr": "02:06.08",
+     "seconds": 126.08,
+     "place": "7",
+     "points": 669
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "02:18.92",
+     "seconds": 138.92,
+     "place": "2",
+     "points": 633
     }
-   ]
+   ],
+   "future": []
   },
   "2007|סבו·רומי": {
    "id": "2007|סבו·רומי",
@@ -1082700,22 +1081364,6 @@ window.SWIM_DATA = {
      "seconds": 273.16,
      "place": "9",
      "points": 598
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "09:52",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "00:27.31",
-     "seedSeconds": 27.31
     },
     {
      "date": "2026-11-28",
@@ -1082725,13 +1081373,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "19:11",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:08.87",
-     "seedSeconds": 128.87
+     "timeStr": "02:09.60",
+     "seconds": 129.6,
+     "place": "11",
+     "points": 616
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:27.83",
+     "seconds": 27.83,
+     "place": "8",
+     "points": 552
     }
-   ]
+   ],
+   "future": []
   },
   "2000|גירלואנצה·עדן": {
    "id": "2000|גירלואנצה·עדן",
@@ -1085490,9 +1084151,7 @@ window.SWIM_DATA = {
      "seconds": 995.68,
      "place": "1",
      "points": 759
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1085501,13 +1084160,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "19:14",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "02:04.37",
-     "seedSeconds": 124.37
+     "timeStr": "02:05.84",
+     "seconds": 125.84,
+     "place": "5",
+     "points": 673
     }
-   ]
+   ],
+   "future": []
   },
   "2011|נטע·פרבר": {
    "id": "2011|נטע·פרבר",
@@ -1086621,22 +1085280,6 @@ window.SWIM_DATA = {
      "seconds": 30.89,
      "place": "17",
      "points": 465
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:51",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "00:27.93",
-     "seedSeconds": 27.93
     },
     {
      "date": "2026-11-28",
@@ -1086646,13 +1085289,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "17:08",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:10.07",
-     "seedSeconds": 70.07
+     "timeStr": "01:10.94",
+     "seconds": 70.94,
+     "place": "14",
+     "points": 468
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:28.01",
+     "seconds": 28.01,
+     "place": "11",
+     "points": 541
     }
-   ]
+   ],
+   "future": []
   },
   "2011|בן·חיים·עדי": {
    "id": "2011|בן·חיים·עדי",
@@ -1087559,22 +1086215,6 @@ window.SWIM_DATA = {
      "seconds": 161.66,
      "place": "22",
      "points": 389
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:40",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -1087584,13 +1086224,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "19:05",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "02:18.46",
-     "seedSeconds": 138.46
+     "timeStr": "02:13.54",
+     "seconds": 133.54,
+     "place": "19",
+     "points": 563
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:48.78",
+     "seconds": 168.78,
+     "place": "14",
+     "points": 353
     }
-   ]
+   ],
+   "future": []
   },
   "2009|לוי·ליהי": {
    "id": "2009|לוי·ליהי",
@@ -1088821,36 +1087474,6 @@ window.SWIM_DATA = {
      "seconds": 59.7,
      "place": "10",
      "points": 596
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:52",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "00:27.24",
-     "seedSeconds": 27.24
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "17:10",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:08.60",
-     "seedSeconds": 68.6
     },
     {
      "date": "2026-11-28",
@@ -1088860,13 +1087483,39 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:02",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:15.57",
-     "seedSeconds": 75.57
+     "timeStr": "01:21.52",
+     "seconds": 81.52,
+     "place": "12",
+     "points": 447
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "01:08.60",
+     "seconds": 68.6,
+     "place": "7",
+     "points": 518
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:27.23",
+     "seconds": 27.23,
+     "place": "3",
+     "points": 589
     }
-   ]
+   ],
+   "future": []
   },
   "2011|דור·מאיה": {
    "id": "2011|דור·מאיה",
@@ -1091322,22 +1089971,6 @@ window.SWIM_DATA = {
      "seconds": 39.18,
      "place": "22",
      "points": 379
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:43",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "00:31.16",
-     "seedSeconds": 31.16
     },
     {
      "date": "2026-11-28",
@@ -1091347,13 +1089980,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:58",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "01:28.43",
-     "seedSeconds": 88.43
+     "timeStr": "01:28.77",
+     "seconds": 88.77,
+     "place": "21",
+     "points": 346
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:31.22",
+     "seconds": 31.22,
+     "place": "54",
+     "points": 391
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אהרון·תמר": {
    "id": "2011|אהרון·תמר",
@@ -1092389,9 +1091035,7 @@ window.SWIM_DATA = {
      "seconds": 180.87,
      "place": "19",
      "points": 393
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1092400,11 +1091044,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:00",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:23.39",
-     "seedSeconds": 83.39
+     "timeStr": "01:26.63",
+     "seconds": 86.63,
+     "place": "20",
+     "points": 373
     },
     {
      "date": "2026-11-28",
@@ -1092414,13 +1091057,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "19:05",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:16.56",
-     "seedSeconds": 136.56
+     "timeStr": "02:15.22",
+     "seconds": 135.22,
+     "place": "25",
+     "points": 542
     }
-   ]
+   ],
+   "future": []
   },
   "2010|מרום·נועה": {
    "id": "2010|מרום·נועה",
@@ -1094478,9 +1093121,7 @@ window.SWIM_DATA = {
      "seconds": 288.91,
      "place": "2",
      "points": 506
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1094489,13 +1093130,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "18:34",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "02:19.28",
-     "seedSeconds": 139.28
+     "timeStr": "02:19.48",
+     "seconds": 139.48,
+     "place": "18",
+     "points": 494
     }
-   ]
+   ],
+   "future": []
   },
   "2009|ברייטנר·גילי": {
    "id": "2009|ברייטנר·גילי",
@@ -1095413,9 +1094054,7 @@ window.SWIM_DATA = {
      "seconds": 177.9,
      "place": "16",
      "points": 413
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1095424,11 +1094063,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:55",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:12.49",
-     "seedSeconds": 72.49
+     "timeStr": "01:11.91",
+     "seconds": 71.91,
+     "place": "24",
+     "points": 423
     },
     {
      "date": "2026-11-28",
@@ -1095438,13 +1094076,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "18:00",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:23.67",
-     "seedSeconds": 83.67
+     "timeStr": "01:23.44",
+     "seconds": 83.44,
+     "place": "15",
+     "points": 417
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלה·רוברמן": {
    "id": "2012|אלה·רוברמן",
@@ -1096844,22 +1095482,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "54",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:42",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "00:32.65",
-     "seedSeconds": 32.65
     },
     {
      "date": "2026-11-28",
@@ -1096869,13 +1095491,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "17:58",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:27.80",
-     "seedSeconds": 87.8
+     "timeStr": "01:25.99",
+     "seconds": 85.99,
+     "place": "19",
+     "points": 381
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:32.66",
+     "seconds": 32.66,
+     "place": "62",
+     "points": 341
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אמה·כץ": {
    "id": "2012|אמה·כץ",
@@ -1098624,22 +1097259,6 @@ window.SWIM_DATA = {
      "seconds": 33.0,
      "place": "34",
      "points": 381
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:22",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "02:46.06",
-     "seedSeconds": 166.06
     },
     {
      "date": "2026-11-28",
@@ -1098649,13 +1097268,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:30",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "02:23.11",
-     "seedSeconds": 143.11
+     "timeStr": "02:20.21",
+     "seconds": 140.21,
+     "place": "22",
+     "points": 486
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "DQ / SW 10.2",
+     "seconds": null,
+     "place": "14",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2011|טויזר·קורן": {
    "id": "2011|טויזר·קורן",
@@ -1102362,9 +1100994,7 @@ window.SWIM_DATA = {
      "seconds": 50.48,
      "place": "3",
      "points": 700
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1102373,13 +1101003,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:44",
-     "heat": "10",
-     "lane": "4",
-     "seedStr": "01:48.10",
-     "seedSeconds": 108.1
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "75",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אחמד·פדילה": {
    "id": "2007|אחמד·פדילה",
@@ -1104129,9 +1102759,7 @@ window.SWIM_DATA = {
      "seconds": 283.88,
      "place": "10",
      "points": 565
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1104140,11 +1102768,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:30",
-     "heat": "10",
-     "lane": "5",
-     "seedStr": "00:57.02",
-     "seedSeconds": 57.02
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "78",
+     "points": 0
     },
     {
      "date": "2026-11-28",
@@ -1104154,13 +1102781,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:35",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "01:57.31",
-     "seedSeconds": 117.31
+     "timeStr": "01:55.30",
+     "seconds": 115.3,
+     "place": "19",
+     "points": 625
     }
-   ]
+   ],
+   "future": []
   },
   "2007|גל·יואב": {
    "id": "2007|גל·יואב",
@@ -1105702,9 +1104329,7 @@ window.SWIM_DATA = {
      "seconds": 26.28,
      "place": "14",
      "points": 533
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1105713,13 +1104338,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:09",
-     "heat": "17",
-     "lane": "2",
-     "seedStr": "00:23.70",
-     "seedSeconds": 23.7
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2008|און·בר·מריאל": {
    "id": "2008|און·בר·מריאל",
@@ -1108605,22 +1107230,6 @@ window.SWIM_DATA = {
      "seconds": 27.03,
      "place": "27",
      "points": 490
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:06",
-     "heat": "14",
-     "lane": "3",
-     "seedStr": "00:24.79",
-     "seedSeconds": 24.79
     },
     {
      "date": "2026-11-28",
@@ -1108630,13 +1107239,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:41",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "01:53.94",
-     "seedSeconds": 113.94
+     "timeStr": "01:53.45",
+     "seconds": 113.45,
+     "place": "13",
+     "points": 656
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:25.12",
+     "seconds": 25.12,
+     "place": "37",
+     "points": 497
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נרי·פאר": {
    "id": "2009|נרי·פאר",
@@ -1109478,9 +1108100,7 @@ window.SWIM_DATA = {
      "seconds": 27.45,
      "place": "34",
      "points": 468
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1109489,13 +1108109,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:06",
-     "heat": "14",
-     "lane": "4",
-     "seedStr": "00:24.76",
-     "seedSeconds": 24.76
+     "timeStr": "00:25.00",
+     "seconds": 25.0,
+     "place": "30",
+     "points": 504
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אדם·טורגובצקי": {
    "id": "2010|אדם·טורגובצקי",
@@ -1110570,22 +1109190,6 @@ window.SWIM_DATA = {
      "seconds": 27.45,
      "place": "34",
      "points": 468
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "10:06",
-     "heat": "14",
-     "lane": "1",
-     "seedStr": "00:25.11",
-     "seedSeconds": 25.11
     },
     {
      "date": "2026-11-28",
@@ -1110595,13 +1109199,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:26",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "01:02.39",
-     "seedSeconds": 62.39
+     "timeStr": "01:02.56",
+     "seconds": 62.56,
+     "place": "25",
+     "points": 488
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:25.21",
+     "seconds": 25.21,
+     "place": "42",
+     "points": 491
     }
-   ]
+   ],
+   "future": []
   },
   "2008|בן·קובלסקי": {
    "id": "2008|בן·קובלסקי",
@@ -1112466,22 +1111083,6 @@ window.SWIM_DATA = {
      "seconds": 27.81,
      "place": "47",
      "points": 450
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:05",
-     "heat": "13",
-     "lane": "7",
-     "seedStr": "00:25.52",
-     "seedSeconds": 25.52
     },
     {
      "date": "2026-11-28",
@@ -1112491,13 +1111092,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:23",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "02:07.60",
-     "seedSeconds": 127.6
+     "timeStr": "02:04.78",
+     "seconds": 124.78,
+     "place": "60",
+     "points": 493
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:25.84",
+     "seconds": 25.84,
+     "place": "65",
+     "points": 456
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אופק·וקנין": {
    "id": "2009|אופק·וקנין",
@@ -1114853,22 +1113467,6 @@ window.SWIM_DATA = {
      "seconds": 28.36,
      "place": "64",
      "points": 424
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "10:05",
-     "heat": "13",
-     "lane": "6",
-     "seedStr": "00:25.30",
-     "seedSeconds": 25.3
     },
     {
      "date": "2026-11-28",
@@ -1114878,11 +1113476,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "17:20",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:06.32",
-     "seedSeconds": 66.32
+     "timeStr": "01:06.65",
+     "seconds": 66.65,
+     "place": "53",
+     "points": 404
     },
     {
      "date": "2026-11-28",
@@ -1114892,13 +1113489,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "19:23",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "02:07.85",
-     "seedSeconds": 127.85
+     "timeStr": "02:04.95",
+     "seconds": 124.95,
+     "place": "62",
+     "points": 491
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:26.02",
+     "seconds": 26.02,
+     "place": "70",
+     "points": 447
     }
-   ]
+   ],
+   "future": []
   },
   "2009|אופיר·אלבז": {
    "id": "2009|אופיר·אלבז",
@@ -1117820,22 +1116430,6 @@ window.SWIM_DATA = {
      "seconds": 27.33,
      "place": "31",
      "points": 474
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "10:04",
-     "heat": "12",
-     "lane": "7",
-     "seedStr": "00:25.74",
-     "seedSeconds": 25.74
     },
     {
      "date": "2026-11-28",
@@ -1117845,13 +1116439,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:20",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:06.01",
-     "seedSeconds": 66.01
+     "timeStr": "01:07.34",
+     "seconds": 67.34,
+     "place": "59",
+     "points": 391
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:25.11",
+     "seconds": 25.11,
+     "place": "36",
+     "points": 497
     }
-   ]
+   ],
+   "future": []
   },
   "2011|גליקמן·טומי": {
    "id": "2011|גליקמן·טומי",
@@ -1118758,22 +1117365,6 @@ window.SWIM_DATA = {
      "seconds": 28.12,
      "place": "56",
      "points": 435
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "11:55",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:27.24",
-     "seedSeconds": 147.24
     },
     {
      "date": "2026-11-28",
@@ -1118783,13 +1117374,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:23",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "02:07.62",
-     "seedSeconds": 127.62
+     "timeStr": "02:03.06",
+     "seconds": 123.06,
+     "place": "53",
+     "points": 514
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "02:24.29",
+     "seconds": 144.29,
+     "place": "29",
+     "points": 406
     }
-   ]
+   ],
+   "future": []
   },
   "2010|יהודאי·ירין": {
    "id": "2010|יהודאי·ירין",
@@ -1119708,22 +1118312,6 @@ window.SWIM_DATA = {
      "seconds": 28.4,
      "place": "65",
      "points": 423
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "10:03",
-     "heat": "11",
-     "lane": "6",
-     "seedStr": "00:25.92",
-     "seedSeconds": 25.92
     },
     {
      "date": "2026-11-28",
@@ -1119733,13 +1118321,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "17:18",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:06.68",
-     "seedSeconds": 66.68
+     "timeStr": "01:06.31",
+     "seconds": 66.31,
+     "place": "50",
+     "points": 410
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:25.53",
+     "seconds": 25.53,
+     "place": "56",
+     "points": 473
     }
-   ]
+   ],
+   "future": []
   },
   "2011|חמזה·חמזה": {
    "id": "2011|חמזה·חמזה",
@@ -1121306,9 +1119907,7 @@ window.SWIM_DATA = {
      "seconds": 142.83,
      "place": "31",
      "points": 404
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1121317,11 +1119916,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "11:05",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:08.18",
-     "seedSeconds": 68.18
+     "timeStr": "01:04.55",
+     "seconds": 64.55,
+     "place": "41",
+     "points": 419
     },
     {
      "date": "2026-11-28",
@@ -1121331,13 +1119929,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:23",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "02:07.98",
-     "seedSeconds": 127.98
+     "timeStr": "02:03.15",
+     "seconds": 123.15,
+     "place": "54",
+     "points": 513
     }
-   ]
+   ],
+   "future": []
   },
   "2008|באסל·גאווי": {
    "id": "2008|באסל·גאווי",
@@ -1123076,9 +1121674,7 @@ window.SWIM_DATA = {
      "seconds": 28.23,
      "place": "2",
      "points": 350
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1123087,13 +1121683,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "09:55",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "00:28.23",
-     "seedSeconds": 28.23
+     "timeStr": "00:28.30",
+     "seconds": 28.3,
+     "place": "119",
+     "points": 347
     }
-   ]
+   ],
+   "future": []
   },
   "2011|זאמל·מוחמד": {
    "id": "2011|זאמל·מוחמד",
@@ -1124267,22 +1122863,6 @@ window.SWIM_DATA = {
      "seconds": 29.36,
      "place": "84",
      "points": 382
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "11:51",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -1124292,11 +1122872,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "17:16",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:08.03",
-     "seedSeconds": 68.03
+     "timeStr": "01:08.36",
+     "seconds": 68.36,
+     "place": "66",
+     "points": 374
     },
     {
      "date": "2026-11-28",
@@ -1124306,13 +1122885,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "19:20",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:11.68",
-     "seedSeconds": 131.68
+     "timeStr": "02:10.97 NMin",
+     "seconds": null,
+     "place": "73",
+     "points": 426
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "DQ / SW 8.3",
+     "seconds": null,
+     "place": "34",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2011|איתן·הוכשטטר": {
    "id": "2011|איתן·הוכשטטר",
@@ -1125049,22 +1123641,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "36",
      "points": 383
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "09:56",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "00:28.08",
-     "seedSeconds": 28.08
     },
     {
      "date": "2026-11-28",
@@ -1125074,13 +1123650,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:04",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "01:21.89",
-     "seedSeconds": 81.89
+     "timeStr": "01:16.45",
+     "seconds": 76.45,
+     "place": "39",
+     "points": 378
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:28.33",
+     "seconds": 28.33,
+     "place": "120",
+     "points": 346
     }
-   ]
+   ],
+   "future": []
   },
   "2011|בוחניק·יהב": {
    "id": "2011|בוחניק·יהב",
@@ -1125765,9 +1124354,7 @@ window.SWIM_DATA = {
      "seconds": 32.24,
      "place": "2",
      "points": 289
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1125776,13 +1124363,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "09:58",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "00:27.30",
-     "seedSeconds": 27.3
+     "timeStr": "00:27.66",
+     "seconds": 27.66,
+     "place": "109",
+     "points": 372
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אחמד·ארקיה": {
    "id": "2007|אחמד·ארקיה",
@@ -1129101,22 +1127688,6 @@ window.SWIM_DATA = {
      "seconds": 29.66,
      "place": "7",
      "points": 525
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מ.ס. רמלה",
-     "startTime": "09:51",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "00:27.60",
-     "seedSeconds": 27.6
     },
     {
      "date": "2026-11-28",
@@ -1129126,13 +1127697,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מ.ס. רמלה",
-     "startTime": "18:02",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:09.41",
-     "seedSeconds": 69.41
+     "timeStr": "01:10.60",
+     "seconds": 70.6,
+     "place": "1",
+     "points": 689
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מ.ס. רמלה",
+     "timeStr": "00:27.98",
+     "seconds": 27.98,
+     "place": "10",
+     "points": 543
     }
-   ]
+   ],
+   "future": []
   },
   "2010|זמר·נועה": {
    "id": "2010|זמר·נועה",
@@ -1130389,22 +1128973,6 @@ window.SWIM_DATA = {
      "seconds": 29.68,
      "place": "8",
      "points": 524
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:48",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "00:29.03",
-     "seedSeconds": 29.03
     },
     {
      "date": "2026-11-28",
@@ -1130414,13 +1128982,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:00",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:19.52",
-     "seedSeconds": 79.52
+     "timeStr": "01:17.12",
+     "seconds": 77.12,
+     "place": "9",
+     "points": 528
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:29.11",
+     "seconds": 29.11,
+     "place": "27",
+     "points": 482
     }
-   ]
+   ],
+   "future": []
   },
   "2007|גליקסר·מורן": {
    "id": "2007|גליקסר·מורן",
@@ -1131910,9 +1130491,7 @@ window.SWIM_DATA = {
      "seconds": 31.01,
      "place": "20",
      "points": 460
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1131921,13 +1130500,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:00",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:22.93",
-     "seedSeconds": 82.93
+     "timeStr": "01:16.37",
+     "seconds": 76.37,
+     "place": "6",
+     "points": 544
     }
-   ]
+   ],
+   "future": []
   },
   "2010|ורשבסקי·תמרה": {
    "id": "2010|ורשבסקי·תמרה",
@@ -1135476,9 +1134055,7 @@ window.SWIM_DATA = {
      "seconds": 31.29,
      "place": "12",
      "points": 447
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1135487,13 +1134064,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:37",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "02:15.30",
-     "seedSeconds": 135.3
+     "timeStr": "02:11.62",
+     "seconds": 131.62,
+     "place": "3",
+     "points": 588
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גל·יעקובסון": {
    "id": "2012|גל·יעקובסון",
@@ -1136218,22 +1134795,6 @@ window.SWIM_DATA = {
      "seconds": 35.65,
      "place": "60",
      "points": 302
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "09:12",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "00:31.55",
-     "seedSeconds": 31.55
     },
     {
      "date": "2026-11-28",
@@ -1136243,13 +1134804,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "17:40",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:28.76",
-     "seedSeconds": 88.76
+     "timeStr": "01:22.98",
+     "seconds": 82.98,
+     "place": "12",
+     "points": 424
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:31.79",
+     "seconds": 31.79,
+     "place": "69",
+     "points": 370
     }
-   ]
+   ],
+   "future": []
   },
   "2012|לוי·תמר": {
    "id": "2012|לוי·תמר",
@@ -1137090,36 +1135664,6 @@ window.SWIM_DATA = {
      "seconds": 36.48,
      "place": "68",
      "points": 282
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:10",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "00:31.82",
-     "seedSeconds": 31.82
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "16:40",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:19.79",
-     "seedSeconds": 79.79
     },
     {
      "date": "2026-11-28",
@@ -1137129,13 +1135673,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "17:42",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:28.09",
-     "seedSeconds": 88.09
+     "timeStr": "01:25.53",
+     "seconds": 85.53,
+     "place": "26",
+     "points": 387
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "01:17.85",
+     "seconds": 77.85,
+     "place": "35",
+     "points": 354
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:31.64",
+     "seconds": 31.64,
+     "place": "67",
+     "points": 375
     }
-   ]
+   ],
+   "future": []
   },
   "2009|עידו·שפייזר": {
    "id": "2009|עידו·שפייזר",
@@ -1139922,22 +1138492,6 @@ window.SWIM_DATA = {
      "seconds": 27.45,
      "place": "34",
      "points": 468
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "10:06",
-     "heat": "14",
-     "lane": "7",
-     "seedStr": "00:25.10",
-     "seedSeconds": 25.1
     },
     {
      "date": "2026-11-28",
@@ -1139947,13 +1138501,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:14",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:04.13",
-     "seedSeconds": 64.13
+     "timeStr": "01:04.16",
+     "seconds": 64.16,
+     "place": "6",
+     "points": 639
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:25.85",
+     "seconds": 25.85,
+     "place": "66",
+     "points": 456
     }
-   ]
+   ],
+   "future": []
   },
   "2005|גוטפלד·נתן": {
    "id": "2005|גוטפלד·נתן",
@@ -1141663,9 +1140230,7 @@ window.SWIM_DATA = {
      "seconds": 28.13,
      "place": "57",
      "points": 435
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1141674,13 +1140239,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "19:35",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "01:58.29",
-     "seedSeconds": 118.29
+     "timeStr": "01:59.64",
+     "seconds": 119.64,
+     "place": "33",
+     "points": 559
     }
-   ]
+   ],
+   "future": []
   },
   "2009|בירנבאום·מיכאל": {
    "id": "2009|בירנבאום·מיכאל",
@@ -1142729,36 +1141294,6 @@ window.SWIM_DATA = {
      "seconds": 26.45,
      "place": "17",
      "points": 523
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "10:09",
-     "heat": "18",
-     "lane": "7",
-     "seedStr": "00:23.26",
-     "seedSeconds": 23.26
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "17:28",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "01:00.24",
-     "seedSeconds": 60.24
     },
     {
      "date": "2026-11-28",
@@ -1142768,13 +1141303,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "18:12",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:05.15",
-     "seedSeconds": 65.15
+     "timeStr": "01:04.36",
+     "seconds": 64.36,
+     "place": "8",
+     "points": 633
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "01:00.68",
+     "seconds": 60.68,
+     "place": "15",
+     "points": 535
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:23.44",
+     "seconds": 23.44,
+     "place": "6",
+     "points": 611
     }
-   ]
+   ],
+   "future": []
   },
   "2009|יונתן·קרסיק": {
    "id": "2009|יונתן·קרסיק",
@@ -1144444,22 +1143005,6 @@ window.SWIM_DATA = {
      "seconds": 160.24,
      "place": "32",
      "points": 421
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "09:59",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "00:26.92",
-     "seedSeconds": 26.92
     },
     {
      "date": "2026-11-28",
@@ -1144469,13 +1143014,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:08",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:13.65",
-     "seedSeconds": 73.65
+     "timeStr": "01:13.38",
+     "seconds": 73.38,
+     "place": "33",
+     "points": 427
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:27.04",
+     "seconds": 27.04,
+     "place": "96",
+     "points": 398
     }
-   ]
+   ],
+   "future": []
   },
   "2009|יאגודייב·נתנאל": {
    "id": "2009|יאגודייב·נתנאל",
@@ -1144952,22 +1143510,6 @@ window.SWIM_DATA = {
      "seconds": 30.89,
      "place": "106",
      "points": 328
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:56",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "00:27.91",
-     "seedSeconds": 27.91
     },
     {
      "date": "2026-11-28",
@@ -1144977,13 +1143519,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "18:10",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:10.03",
-     "seedSeconds": 70.03
+     "timeStr": "01:11.65",
+     "seconds": 71.65,
+     "place": "29",
+     "points": 459
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:27.11",
+     "seconds": 27.11,
+     "place": "97",
+     "points": 395
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלון·פוגל": {
    "id": "2011|אלון·פוגל",
@@ -1146123,36 +1144678,6 @@ window.SWIM_DATA = {
      "seconds": 29.75,
      "place": "89",
      "points": 368
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "10:02",
-     "heat": "10",
-     "lane": "5",
-     "seedStr": "00:26.04",
-     "seedSeconds": 26.04
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "17:22",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:04.48",
-     "seedSeconds": 64.48
     },
     {
      "date": "2026-11-28",
@@ -1146162,13 +1144687,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "18:10",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:09.04",
-     "seedSeconds": 69.04
+     "timeStr": "01:07.70",
+     "seconds": 67.7,
+     "place": "15",
+     "points": 544
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "01:05.03",
+     "seconds": 65.03,
+     "place": "41",
+     "points": 435
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:26.38",
+     "seconds": 26.38,
+     "place": "82",
+     "points": 429
     }
-   ]
+   ],
+   "future": []
   },
   "2010|קרבצנקו·רון": {
    "id": "2010|קרבצנקו·רון",
@@ -1146802,22 +1145353,6 @@ window.SWIM_DATA = {
      "seconds": 30.04,
      "place": "94",
      "points": 357
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "09:56",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "00:28.10",
-     "seedSeconds": 28.1
     },
     {
      "date": "2026-11-28",
@@ -1146827,13 +1145362,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:04",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:18.41",
-     "seedSeconds": 78.41
+     "timeStr": "01:16.09",
+     "seconds": 76.09,
+     "place": "38",
+     "points": 383
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:28.07",
+     "seconds": 28.07,
+     "place": "114",
+     "points": 356
     }
-   ]
+   ],
+   "future": []
   },
   "2010|ליאון·קוזנצוב": {
    "id": "2010|ליאון·קוזנצוב",
@@ -1148686,9 +1147234,7 @@ window.SWIM_DATA = {
      "seconds": 31.34,
      "place": "50",
      "points": 351
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1148697,11 +1147243,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:16",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:07.56",
-     "seedSeconds": 67.56
+     "timeStr": "DQ / SW 4.4",
+     "seconds": null,
+     "place": "74",
+     "points": 0
     },
     {
      "date": "2026-11-28",
@@ -1148711,13 +1147256,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "19:26",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:06.31",
-     "seedSeconds": 126.31
+     "timeStr": "02:05.69",
+     "seconds": 125.69,
+     "place": "63",
+     "points": 482
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אוהד·רוטשילד·רז": {
    "id": "2011|אוהד·רוטשילד·רז",
@@ -1152141,9 +1150686,7 @@ window.SWIM_DATA = {
      "seconds": 25.95,
      "place": "11",
      "points": 554
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1152152,11 +1150695,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:17",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "00:56.30",
-     "seedSeconds": 56.3
+     "timeStr": "00:58.13",
+     "seconds": 58.13,
+     "place": "11",
+     "points": 574
     },
     {
      "date": "2026-11-28",
@@ -1152166,13 +1150708,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:30",
-     "heat": "10",
-     "lane": "2",
-     "seedStr": "00:58.35",
-     "seedSeconds": 58.35
+     "timeStr": "00:59.09",
+     "seconds": 59.09,
+     "place": "7",
+     "points": 580
     }
-   ]
+   ],
+   "future": []
   },
   "2010|גיא·ישראל": {
    "id": "2010|גיא·ישראל",
@@ -1153397,9 +1151939,7 @@ window.SWIM_DATA = {
      "seconds": 968.53,
      "place": "4",
      "points": 668
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1153408,13 +1151948,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "19:17",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:14.11",
-     "seedSeconds": 134.11
+     "timeStr": "01:58.55",
+     "seconds": 118.55,
+     "place": "28",
+     "points": 575
     }
-   ]
+   ],
+   "future": []
   },
   "2011|וינוגרדסקי·מארק": {
    "id": "2011|וינוגרדסקי·מארק",
@@ -1154008,22 +1152548,6 @@ window.SWIM_DATA = {
      "seconds": 57.53,
      "place": "87",
      "points": 473
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "10:00",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "00:26.53",
-     "seedSeconds": 26.53
     },
     {
      "date": "2026-11-28",
@@ -1154033,13 +1152557,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "19:26",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "02:07.19",
-     "seedSeconds": 127.19
+     "timeStr": "02:03.96",
+     "seconds": 123.96,
+     "place": "56",
+     "points": 503
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:26.74",
+     "seconds": 26.74,
+     "place": "88",
+     "points": 412
     }
-   ]
+   ],
+   "future": []
   },
   "2011|עידן·שורקי": {
    "id": "2011|עידן·שורקי",
@@ -1157401,22 +1155938,6 @@ window.SWIM_DATA = {
      "seconds": 33.41,
      "place": "43",
      "points": 367
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:42",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "00:31.44",
-     "seedSeconds": 31.44
     },
     {
      "date": "2026-11-28",
@@ -1157426,13 +1155947,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:04",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:14.99",
-     "seedSeconds": 74.99
+     "timeStr": "01:16.42",
+     "seconds": 76.42,
+     "place": "34",
+     "points": 375
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:31.35",
+     "seconds": 31.35,
+     "place": "55",
+     "points": 386
     }
-   ]
+   ],
+   "future": []
   },
   "2012|טליה·פלסנר": {
    "id": "2012|טליה·פלסנר",
@@ -1159039,22 +1157573,6 @@ window.SWIM_DATA = {
      "seconds": 27.2,
      "place": "29",
      "points": 481
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "12:02",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:09.51",
-     "seedSeconds": 129.51
     },
     {
      "date": "2026-11-28",
@@ -1159064,13 +1157582,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:28",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "01:01.15",
-     "seedSeconds": 61.15
+     "timeStr": "01:01.89",
+     "seconds": 61.89,
+     "place": "21",
+     "points": 504
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "02:10.20",
+     "seconds": 130.2,
+     "place": "13",
+     "points": 552
     }
-   ]
+   ],
+   "future": []
   },
   "2007|לוי·עילי": {
    "id": "2007|לוי·עילי",
@@ -1160092,9 +1158623,7 @@ window.SWIM_DATA = {
      "seconds": 26.73,
      "place": "23",
      "points": 507
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1160103,13 +1158632,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "10:06",
-     "heat": "14",
-     "lane": "2",
-     "seedStr": "00:24.86",
-     "seedSeconds": 24.86
+     "timeStr": "00:24.35",
+     "seconds": 24.35,
+     "place": "15",
+     "points": 545
     }
-   ]
+   ],
+   "future": []
   },
   "2005|חסן·מוחמד·שיח": {
    "id": "2005|חסן·מוחמד·שיח",
@@ -1161817,9 +1160346,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "37",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1161828,25 +1160355,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:09",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:04.78",
-     "seedSeconds": 64.78
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:58",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "02:20.12",
-     "seedSeconds": 140.12
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "54",
+     "points": 0
     },
     {
      "date": "2026-11-28",
@@ -1161856,13 +1160368,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "19:23",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "02:07.28",
-     "seedSeconds": 127.28
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "75",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "36",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2008|ארסני·רוסנובסקי": {
    "id": "2008|ארסני·רוסנובסקי",
@@ -1162961,9 +1161486,7 @@ window.SWIM_DATA = {
      "seconds": 28.6,
      "place": "70",
      "points": 414
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1162972,13 +1161495,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "10:01",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "00:26.36",
-     "seedSeconds": 26.36
+     "timeStr": "00:26.07",
+     "seconds": 26.07,
+     "place": "73",
+     "points": 444
     }
-   ]
+   ],
+   "future": []
   },
   "2007|אלמה·גלסמן": {
    "id": "2007|אלמה·גלסמן",
@@ -1163793,22 +1162316,6 @@ window.SWIM_DATA = {
      "seconds": 159.98,
      "place": "4",
      "points": 568
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "11:40",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -1163818,13 +1162325,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "19:14",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "02:04.64",
-     "seedSeconds": 124.64
+     "timeStr": "02:03.89",
+     "seconds": 123.89,
+     "place": "2",
+     "points": 705
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "02:24.22",
+     "seconds": 144.22,
+     "place": "6",
+     "points": 566
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מאיה·מושקו": {
    "id": "2012|מאיה·מושקו",
@@ -1165495,22 +1164015,6 @@ window.SWIM_DATA = {
      "seconds": 24.45,
      "place": "3",
      "points": 663
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "12:05",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:59.39",
-     "seedSeconds": 119.39
     },
     {
      "date": "2026-11-28",
@@ -1165520,11 +1164024,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:30",
-     "heat": "10",
-     "lane": "8",
-     "seedStr": "00:59.90",
-     "seedSeconds": 59.9
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "78",
+     "points": 0
     },
     {
      "date": "2026-11-28",
@@ -1165534,13 +1164037,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "19:17",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "01:54.80",
-     "seedSeconds": 114.8
+     "timeStr": "01:57.23",
+     "seconds": 117.23,
+     "place": "24",
+     "points": 595
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "01:58.49",
+     "seconds": 118.49,
+     "place": "2",
+     "points": 733
     }
-   ]
+   ],
+   "future": []
   },
   "2008|איתן·גאוגזייב": {
    "id": "2008|איתן·גאוגזייב",
@@ -1166720,9 +1165236,7 @@ window.SWIM_DATA = {
      "seconds": 142.34,
      "place": "10",
      "points": 601
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1166731,13 +1165245,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "12:05",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "02:01.79",
-     "seedSeconds": 121.79
+     "timeStr": "02:05.54",
+     "seconds": 125.54,
+     "place": "6",
+     "points": 616
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אייבינדר·לינוי": {
    "id": "2012|אייבינדר·לינוי",
@@ -1168124,22 +1166638,6 @@ window.SWIM_DATA = {
      "seconds": 28.89,
      "place": "1",
      "points": 569
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:21",
-     "heat": "15",
-     "lane": "4",
-     "seedStr": "00:27.13",
-     "seedSeconds": 27.13
     },
     {
      "date": "2026-11-28",
@@ -1168149,13 +1166647,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:48",
-     "heat": "10",
-     "lane": "2",
-     "seedStr": "01:10.10",
-     "seedSeconds": 70.1
+     "timeStr": "01:09.16",
+     "seconds": 69.16,
+     "place": "4",
+     "points": 505
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:27.50",
+     "seconds": 27.5,
+     "place": "4",
+     "points": 572
     }
-   ]
+   ],
+   "future": []
   },
   "2011|יעקובוביץ·ליה": {
    "id": "2011|יעקובוביץ·ליה",
@@ -1169165,36 +1167676,6 @@ window.SWIM_DATA = {
      "seconds": 34.23,
      "place": "48",
      "points": 342
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:43",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "00:31.20",
-     "seedSeconds": 31.2
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:37.54",
-     "seedSeconds": 157.54
     },
     {
      "date": "2026-11-28",
@@ -1169204,13 +1167685,39 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:16.32",
-     "seedSeconds": 76.32
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "39",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "02:52.35 NMin",
+     "seconds": null,
+     "place": "15",
+     "points": 331
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:31.72",
+     "seconds": 31.72,
+     "place": "57",
+     "points": 372
     }
-   ]
+   ],
+   "future": []
   },
   "2009|דאשה·קומרוב": {
    "id": "2009|דאשה·קומרוב",
@@ -1171261,22 +1169768,6 @@ window.SWIM_DATA = {
      "seconds": 146.03,
      "place": "2",
      "points": 528
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:19",
-     "heat": "14",
-     "lane": "2",
-     "seedStr": "00:28.74",
-     "seedSeconds": 28.74
     },
     {
      "date": "2026-11-28",
@@ -1171286,11 +1169777,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:31",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "01:10.18",
-     "seedSeconds": 70.18
+     "timeStr": "01:10.05",
+     "seconds": 70.05,
+     "place": "11",
+     "points": 458
     },
     {
      "date": "2026-11-28",
@@ -1171300,13 +1169790,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:48",
-     "heat": "10",
-     "lane": "7",
-     "seedStr": "01:10.29",
-     "seedSeconds": 70.29
+     "timeStr": "01:09.45",
+     "seconds": 69.45,
+     "place": "5",
+     "points": 499
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:28.46",
+     "seconds": 28.46,
+     "place": "12",
+     "points": 516
     }
-   ]
+   ],
+   "future": []
   },
   "2012|יעקובוביץ·תמר": {
    "id": "2012|יעקובוביץ·תמר",
@@ -1172614,22 +1171117,6 @@ window.SWIM_DATA = {
      "seconds": 35.49,
      "place": "59",
      "points": 306
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל קרית טבעון",
-     "startTime": "09:03",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "00:34.15",
-     "seedSeconds": 34.15
     },
     {
      "date": "2026-11-28",
@@ -1172639,13 +1171126,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "17:40",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:30.19",
-     "seedSeconds": 90.19
+     "timeStr": "01:29.67",
+     "seconds": 89.67,
+     "place": "38",
+     "points": 336
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל קרית טבעון",
+     "timeStr": "00:33.80",
+     "seconds": 33.8,
+     "place": "104",
+     "points": 308
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אושרי·נטע": {
    "id": "2013|אושרי·נטע",
@@ -1173447,9 +1171947,7 @@ window.SWIM_DATA = {
      "seconds": 290.24,
      "place": "3",
      "points": 499
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1173458,13 +1171956,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "18:30",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "02:20.51",
-     "seedSeconds": 140.51
+     "timeStr": "02:19.57",
+     "seconds": 139.57,
+     "place": "20",
+     "points": 493
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יובל·מטילסקי": {
    "id": "2013|יובל·מטילסקי",
@@ -1174383,22 +1172881,6 @@ window.SWIM_DATA = {
      "seconds": 31.92,
      "place": "17",
      "points": 421
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:15",
-     "heat": "11",
-     "lane": "8",
-     "seedStr": "00:30.44",
-     "seedSeconds": 30.44
     },
     {
      "date": "2026-11-28",
@@ -1174408,11 +1172890,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:26",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "01:13.20",
-     "seedSeconds": 73.2
+     "timeStr": "01:13.55",
+     "seconds": 73.55,
+     "place": "21",
+     "points": 396
     },
     {
      "date": "2026-11-28",
@@ -1174422,13 +1172903,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:44",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "01:15.29",
-     "seedSeconds": 75.29
+     "timeStr": "01:17.10",
+     "seconds": 77.1,
+     "place": "29",
+     "points": 365
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:30.42",
+     "seconds": 30.42,
+     "place": "45",
+     "points": 422
     }
-   ]
+   ],
+   "future": []
   },
   "2014|טאובר·טליה": {
    "id": "2014|טאובר·טליה",
@@ -1175139,22 +1173633,6 @@ window.SWIM_DATA = {
      "seconds": 34.15,
      "place": "43",
      "points": 344
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:18",
-     "heat": "13",
-     "lane": "7",
-     "seedStr": "00:29.70",
-     "seedSeconds": 29.7
     },
     {
      "date": "2026-11-28",
@@ -1175164,11 +1173642,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:18",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:20.92",
-     "seedSeconds": 80.92
+     "timeStr": "01:18.25",
+     "seconds": 78.25,
+     "place": "43",
+     "points": 329
     },
     {
      "date": "2026-11-28",
@@ -1175178,13 +1173655,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:42",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "01:18.35",
-     "seedSeconds": 78.35
+     "timeStr": "01:18.10",
+     "seconds": 78.1,
+     "place": "36",
+     "points": 351
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:29.91",
+     "seconds": 29.91,
+     "place": "36",
+     "points": 444
     }
-   ]
+   ],
+   "future": []
   },
   "2014|הנדלר·ליבי": {
    "id": "2014|הנדלר·ליבי",
@@ -1177410,36 +1175900,6 @@ window.SWIM_DATA = {
      "seconds": 34.57,
      "place": "47",
      "points": 332
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:09",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "00:32.17",
-     "seedSeconds": 32.17
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "16:40",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:20.49",
-     "seedSeconds": 80.49
     },
     {
      "date": "2026-11-28",
@@ -1177449,13 +1175909,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:40",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:30.03",
-     "seedSeconds": 90.03
+     "timeStr": "01:24.99",
+     "seconds": 84.99,
+     "place": "22",
+     "points": 395
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "01:20.05",
+     "seconds": 80.05,
+     "place": "48",
+     "points": 326
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:32.28",
+     "seconds": 32.28,
+     "place": "81",
+     "points": 353
     }
-   ]
+   ],
+   "future": []
   },
   "2015|למשטיין·מיקה": {
    "id": "2015|למשטיין·מיקה",
@@ -1183149,22 +1181635,6 @@ window.SWIM_DATA = {
      "seconds": 36.29,
      "place": "38",
      "points": 336
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:15",
-     "heat": "11",
-     "lane": "4",
-     "seedStr": "00:30.13",
-     "seedSeconds": 30.13
     },
     {
      "date": "2026-11-28",
@@ -1183174,11 +1181644,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:13",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:24.56",
-     "seedSeconds": 84.56
+     "timeStr": "01:16.17",
+     "seconds": 76.17,
+     "place": "31",
+     "points": 356
     },
     {
      "date": "2026-11-28",
@@ -1183188,13 +1181657,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:27",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "02:27.31",
-     "seedSeconds": 147.31
+     "timeStr": "02:24.97",
+     "seconds": 144.97,
+     "place": "29",
+     "points": 440
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:30.08",
+     "seconds": 30.08,
+     "place": "40",
+     "points": 437
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גלי·פרקש": {
    "id": "2013|גלי·פרקש",
@@ -1184174,22 +1182656,6 @@ window.SWIM_DATA = {
      "seconds": 29.25,
      "place": "34",
      "points": 431
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "10:07",
-     "heat": "15",
-     "lane": "7",
-     "seedStr": "00:24.63",
-     "seedSeconds": 24.63
     },
     {
      "date": "2026-11-28",
@@ -1184199,11 +1182665,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "11:11",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:01.54",
-     "seedSeconds": 61.54
+     "timeStr": "01:02.76",
+     "seconds": 62.76,
+     "place": "33",
+     "points": 456
     },
     {
      "date": "2026-11-28",
@@ -1184213,13 +1182678,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "19:29",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "02:03.50",
-     "seedSeconds": 123.5
+     "timeStr": "02:00.25",
+     "seconds": 120.25,
+     "place": "37",
+     "points": 551
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:24.50",
+     "seconds": 24.5,
+     "place": "19",
+     "points": 535
     }
-   ]
+   ],
+   "future": []
   },
   "2011|דן·כרמלי": {
    "id": "2011|דן·כרמלי",
@@ -1185268,9 +1183746,7 @@ window.SWIM_DATA = {
      "seconds": 28.89,
      "place": "75",
      "points": 401
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1185279,11 +1183755,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "11:09",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:04.42",
-     "seedSeconds": 64.42
+     "timeStr": "01:03.45",
+     "seconds": 63.45,
+     "place": "37",
+     "points": 441
     },
     {
      "date": "2026-11-28",
@@ -1185293,13 +1183768,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:18",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:07.30",
-     "seedSeconds": 67.3
+     "timeStr": "01:07.57",
+     "seconds": 67.57,
+     "place": "61",
+     "points": 387
     }
-   ]
+   ],
+   "future": []
   },
   "2011|הלביץ·עידו": {
    "id": "2011|הלביץ·עידו",
@@ -1186244,22 +1184719,6 @@ window.SWIM_DATA = {
      "seconds": 30.06,
      "place": "95",
      "points": 356
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:57",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "00:27.50",
-     "seedSeconds": 27.5
     },
     {
      "date": "2026-11-28",
@@ -1186269,11 +1184728,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "11:03",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:10.87",
-     "seedSeconds": 70.87
+     "timeStr": "01:05.32",
+     "seconds": 65.32,
+     "place": "43",
+     "points": 405
     },
     {
      "date": "2026-11-28",
@@ -1186283,13 +1184741,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:16",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:08.89",
-     "seedSeconds": 68.89
+     "timeStr": "01:07.79",
+     "seconds": 67.79,
+     "place": "63",
+     "points": 384
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:27.48",
+     "seconds": 27.48,
+     "place": "104",
+     "points": 379
     }
-   ]
+   ],
+   "future": []
   },
   "2011|סער·רוזנבלט-ניר": {
    "id": "2011|סער·רוזנבלט-ניר",
@@ -1187466,9 +1185937,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "22",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1187477,13 +1185946,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "18:51",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:16.56",
-     "seedSeconds": 136.56
+     "timeStr": "02:11.59",
+     "seconds": 131.59,
+     "place": "23",
+     "points": 420
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גוטקין·יוני": {
    "id": "2013|גוטקין·יוני",
@@ -1188504,9 +1186973,7 @@ window.SWIM_DATA = {
      "seconds": 33.25,
      "place": "25",
      "points": 294
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1188515,11 +1186982,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:43",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:13.69",
-     "seedSeconds": 73.69
+     "timeStr": "01:10.87",
+     "seconds": 70.87,
+     "place": "29",
+     "points": 317
     },
     {
      "date": "2026-11-28",
@@ -1188529,13 +1186995,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:54",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:22.11",
-     "seedSeconds": 82.11
+     "timeStr": "01:17.63",
+     "seconds": 77.63,
+     "place": "16",
+     "points": 361
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתן·רייניסברג": {
    "id": "2012|איתן·רייניסברג",
@@ -1189246,22 +1187712,6 @@ window.SWIM_DATA = {
      "seconds": 32.94,
      "place": "19",
      "points": 302
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:31",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "00:29.71",
-     "seedSeconds": 29.71
     },
     {
      "date": "2026-11-28",
@@ -1189271,11 +1187721,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:46",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:10.93",
-     "seedSeconds": 70.93
+     "timeStr": "01:10.02",
+     "seconds": 70.02,
+     "place": "25",
+     "points": 328
     },
     {
      "date": "2026-11-28",
@@ -1189285,13 +1187734,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:56",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:12.35",
-     "seedSeconds": 72.35
+     "timeStr": "01:11.40",
+     "seconds": 71.4,
+     "place": "26",
+     "points": 328
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:29.77",
+     "seconds": 29.77,
+     "place": "61",
+     "points": 298
     }
-   ]
+   ],
+   "future": []
   },
   "2012|חיים·יונתן·שטרן": {
    "id": "2012|חיים·יונתן·שטרן",
@@ -1190443,9 +1188905,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "187",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1190454,13 +1188914,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "18:48",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "02:18.84",
-     "seedSeconds": 138.84
+     "timeStr": "02:16.26",
+     "seconds": 136.26,
+     "place": "34",
+     "points": 379
     }
-   ]
+   ],
+   "future": []
   },
   "2011|גלמן·לביא": {
    "id": "2011|גלמן·לביא",
@@ -1191561,9 +1190021,7 @@ window.SWIM_DATA = {
      "seconds": 31.84,
      "place": "49",
      "points": 300
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1191572,13 +1190030,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:33",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "00:29.10",
-     "seedSeconds": 29.1
+     "timeStr": "00:28.71",
+     "seconds": 28.71,
+     "place": "48",
+     "points": 333
     }
-   ]
+   ],
+   "future": []
   },
   "2013|סווירי·רוי": {
    "id": "2013|סווירי·רוי",
@@ -1193598,22 +1192056,6 @@ window.SWIM_DATA = {
      "seconds": 32.89,
      "place": "59",
      "points": 272
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:28",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "00:31.09",
-     "seedSeconds": 31.09
     },
     {
      "date": "2026-11-28",
@@ -1193623,13 +1192065,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:52",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:25.80",
-     "seedSeconds": 85.8
+     "timeStr": "01:26.16 NMin",
+     "seconds": null,
+     "place": "31",
+     "points": 264
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:31.05",
+     "seconds": 31.05,
+     "place": "78",
+     "points": 263
     }
-   ]
+   ],
+   "future": []
   },
   "2013|בק·נרי": {
    "id": "2013|בק·נרי",
@@ -1195970,22 +1194425,6 @@ window.SWIM_DATA = {
      "seconds": 36.24,
      "place": "48",
      "points": 227
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:30",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:30.38",
-     "seedSeconds": 30.38
     },
     {
      "date": "2026-11-28",
@@ -1195995,13 +1194434,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:44",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "02:27.35",
-     "seedSeconds": 147.35
+     "timeStr": "02:21.28 NMin",
+     "seconds": null,
+     "place": "40",
+     "points": 340
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:29.97",
+     "seconds": 29.97,
+     "place": "64",
+     "points": 292
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בן·ויידמן": {
    "id": "2014|בן·ויידמן",
@@ -1204161,22 +1202613,6 @@ window.SWIM_DATA = {
      "seconds": 33.8,
      "place": "40",
      "points": 355
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:12",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "00:30.92",
-     "seedSeconds": 30.92
     },
     {
      "date": "2026-11-28",
@@ -1204186,13 +1202622,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:28",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "01:11.77",
-     "seedSeconds": 71.77
+     "timeStr": "01:14.21",
+     "seconds": 74.21,
+     "place": "23",
+     "points": 385
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:31.25",
+     "seconds": 31.25,
+     "place": "63",
+     "points": 389
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גל·שגיא": {
    "id": "2013|גל·שגיא",
@@ -1204903,9 +1203352,7 @@ window.SWIM_DATA = {
      "seconds": 37.01,
      "place": "43",
      "points": 316
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1204914,11 +1203361,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:21",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:20.02",
-     "seedSeconds": 80.02
+     "timeStr": "01:16.65",
+     "seconds": 76.65,
+     "place": "35",
+     "points": 350
     },
     {
      "date": "2026-11-28",
@@ -1204928,13 +1203374,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "18:23",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "02:32.59",
-     "seedSeconds": 152.59
+     "timeStr": "02:29.78",
+     "seconds": 149.78,
+     "place": "38",
+     "points": 399
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יערה·צדיק": {
    "id": "2013|יערה·צדיק",
@@ -1205697,22 +1204143,6 @@ window.SWIM_DATA = {
      "seconds": 34.99,
      "place": "23",
      "points": 374
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:15",
-     "heat": "11",
-     "lane": "2",
-     "seedStr": "00:30.33",
-     "seedSeconds": 30.33
     },
     {
      "date": "2026-11-28",
@@ -1205722,11 +1204152,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:18",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:21.12",
-     "seedSeconds": 81.12
+     "timeStr": "01:16.33",
+     "seconds": 76.33,
+     "place": "33",
+     "points": 354
     },
     {
      "date": "2026-11-28",
@@ -1205736,13 +1204165,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "18:23",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "02:32.18",
-     "seedSeconds": 152.18
+     "timeStr": "02:25.87",
+     "seconds": 145.87,
+     "place": "33",
+     "points": 432
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:30.54",
+     "seconds": 30.54,
+     "place": "47",
+     "points": 417
     }
-   ]
+   ],
+   "future": []
   },
   "2013|סברסקי·שקד": {
    "id": "2013|סברסקי·שקד",
@@ -1212789,9 +1211231,7 @@ window.SWIM_DATA = {
      "seconds": 38.84,
      "place": "58",
      "points": 274
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1212800,13 +1211240,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "09:09",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "00:31.99",
-     "seedSeconds": 31.99
+     "timeStr": "00:32.84",
+     "seconds": 32.84,
+     "place": "90",
+     "points": 335
     }
-   ]
+   ],
+   "future": []
   },
   "2015|דנה·לוי": {
    "id": "2015|דנה·לוי",
@@ -1215471,9 +1213911,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "36",
      "points": 376
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1215482,11 +1213920,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "11:07",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:06.68",
-     "seedSeconds": 66.68
+     "timeStr": "01:07.28",
+     "seconds": 67.28,
+     "place": "47",
+     "points": 370
     },
     {
      "date": "2026-11-28",
@@ -1215496,13 +1213933,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "19:20",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "02:12.76",
-     "seedSeconds": 132.76
+     "timeStr": "02:06.36 NMin",
+     "seconds": null,
+     "place": "65",
+     "points": 475
     }
-   ]
+   ],
+   "future": []
   },
   "2012|סניור·עומר": {
    "id": "2012|סניור·עומר",
@@ -1216408,9 +1214845,7 @@ window.SWIM_DATA = {
      "seconds": 138.28,
      "place": "9",
      "points": 445
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1216419,11 +1214854,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:50",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "01:03.96",
-     "seedSeconds": 63.96
+     "timeStr": "01:04.88",
+     "seconds": 64.88,
+     "place": "9",
+     "points": 413
     },
     {
      "date": "2026-11-28",
@@ -1216433,13 +1214867,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "18:48",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "02:18.46",
-     "seedSeconds": 138.46
+     "timeStr": "02:01.51",
+     "seconds": 121.51,
+     "place": "4",
+     "points": 534
     }
-   ]
+   ],
+   "future": []
   },
   "2013|דאון·ינאי·מויאל": {
    "id": "2013|דאון·ינאי·מויאל",
@@ -1222982,22 +1221416,6 @@ window.SWIM_DATA = {
      "seconds": 318.38,
      "place": "17",
      "points": 296
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:28",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "00:31.34",
-     "seedSeconds": 31.34
     },
     {
      "date": "2026-11-28",
@@ -1223007,13 +1221425,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:41",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:16.10",
-     "seedSeconds": 76.1
+     "timeStr": "01:16.58 NMin",
+     "seconds": null,
+     "place": "51",
+     "points": 251
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:31.14",
+     "seconds": 31.14,
+     "place": "80",
+     "points": 260
     }
-   ]
+   ],
+   "future": []
   },
   "2014|מקלב·נוב": {
    "id": "2014|מקלב·נוב",
@@ -1233281,9 +1231712,7 @@ window.SWIM_DATA = {
      "seconds": 95.06,
      "place": "3",
      "points": 282
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1233292,13 +1231721,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "09:04",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "00:33.65",
-     "seedSeconds": 33.65
+     "timeStr": "00:32.89",
+     "seconds": 32.89,
+     "place": "91",
+     "points": 334
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יערה·שביט": {
    "id": "2013|יערה·שביט",
@@ -1233840,22 +1232269,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "71",
      "points": 268
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:04",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "00:33.38",
-     "seedSeconds": 33.38
     },
     {
      "date": "2026-11-28",
@@ -1233865,11 +1232278,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:21",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:20.84",
-     "seedSeconds": 80.84
+     "timeStr": "01:21.62",
+     "seconds": 81.62,
+     "place": "56",
+     "points": 289
     },
     {
      "date": "2026-11-28",
@@ -1233879,13 +1232291,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "16:34",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:24.52",
-     "seedSeconds": 84.52
+     "timeStr": "01:23.47",
+     "seconds": 83.47,
+     "place": "61",
+     "points": 287
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:33.11",
+     "seconds": 33.11,
+     "place": "96",
+     "points": 327
     }
-   ]
+   ],
+   "future": []
   },
   "2013|בליץ·דריה": {
    "id": "2013|בליץ·דריה",
@@ -1236428,22 +1234853,6 @@ window.SWIM_DATA = {
      "seconds": 325.92,
      "place": "8",
      "points": 352
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:06",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "00:33.22",
-     "seedSeconds": 33.22
     },
     {
      "date": "2026-11-28",
@@ -1236453,13 +1234862,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:21",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:20.11",
-     "seedSeconds": 80.11
+     "timeStr": "01:19.74",
+     "seconds": 79.74,
+     "place": "51",
+     "points": 310
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:32.61",
+     "seconds": 32.61,
+     "place": "88",
+     "points": 343
     }
-   ]
+   ],
+   "future": []
   },
   "2015|מיקה·עתיר": {
    "id": "2015|מיקה·עתיר",
@@ -1250545,22 +1248967,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "48",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "16:46",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "01:14.81",
-     "seedSeconds": 74.81
     },
     {
      "date": "2026-11-28",
@@ -1250570,13 +1248976,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:46",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "01:22.03",
-     "seedSeconds": 82.03
+     "timeStr": "01:21.76",
+     "seconds": 81.76,
+     "place": "8",
+     "points": 443
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "01:14.43",
+     "seconds": 74.43,
+     "place": "16",
+     "points": 405
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אבישי·עלמא": {
    "id": "2012|אבישי·עלמא",
@@ -1251828,9 +1250247,7 @@ window.SWIM_DATA = {
      "seconds": 87.76,
      "place": "1",
      "points": 358
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1251839,13 +1250256,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עירוני מודיעין",
-     "startTime": "17:42",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:27.76",
-     "seedSeconds": 87.76
+     "timeStr": "01:26.98",
+     "seconds": 86.98,
+     "place": "31",
+     "points": 368
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גנדלר·יזהר·נועה": {
    "id": "2013|גנדלר·יזהר·נועה",
@@ -1252929,22 +1251346,6 @@ window.SWIM_DATA = {
      "seconds": 33.83,
      "place": "41",
      "points": 354
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:10",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "00:31.66",
-     "seedSeconds": 31.66
     },
     {
      "date": "2026-11-28",
@@ -1252954,13 +1251355,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:40",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:21.10",
-     "seedSeconds": 81.1
+     "timeStr": "01:20.91",
+     "seconds": 80.91,
+     "place": "54",
+     "points": 315
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:31.16",
+     "seconds": 31.16,
+     "place": "60",
+     "points": 393
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ינון·ישראלביץ": {
    "id": "2011|ינון·ישראלביץ",
@@ -1254216,22 +1252630,6 @@ window.SWIM_DATA = {
      "seconds": 173.08,
      "place": "22",
      "points": 334
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:30",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "02:50.21",
-     "seedSeconds": 170.21
     },
     {
      "date": "2026-11-28",
@@ -1254241,13 +1252639,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:54",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:22.44",
-     "seedSeconds": 82.44
+     "timeStr": "01:17.93",
+     "seconds": 77.93,
+     "place": "18",
+     "points": 356
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "02:34.55",
+     "seconds": 154.55,
+     "place": "16",
+     "points": 330
     }
-   ]
+   ],
+   "future": []
   },
   "2012|יונתן·מנדלביץ": {
    "id": "2012|יונתן·מנדלביץ",
@@ -1255888,22 +1254299,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "34",
      "points": 396
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:54",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:29.55",
-     "seedSeconds": 29.55
     },
     {
      "date": "2026-11-28",
@@ -1255913,13 +1254308,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:06",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:15.20",
-     "seedSeconds": 75.2
+     "timeStr": "01:14.55",
+     "seconds": 74.55,
+     "place": "34",
+     "points": 407
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:29.24",
+     "seconds": 29.24,
+     "place": "126",
+     "points": 315
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אמה·ברש": {
    "id": "2013|אמה·ברש",
@@ -1258028,22 +1256436,6 @@ window.SWIM_DATA = {
      "seconds": 170.03,
      "place": "19",
      "points": 352
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:36",
-     "heat": "10",
-     "lane": "8",
-     "seedStr": "00:28.35",
-     "seedSeconds": 28.35
     },
     {
      "date": "2026-11-28",
@@ -1258053,13 +1256445,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "16:58",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:10.35",
-     "seedSeconds": 70.35
+     "timeStr": "01:10.08",
+     "seconds": 70.08,
+     "place": "18",
+     "points": 347
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:28.46",
+     "seconds": 28.46,
+     "place": "43",
+     "points": 341
     }
-   ]
+   ],
+   "future": []
   },
   "2012|זובקוב·עידן": {
    "id": "2012|זובקוב·עידן",
@@ -1258549,9 +1256954,7 @@ window.SWIM_DATA = {
      "seconds": 37.81,
      "place": "31",
      "points": 287
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1258560,13 +1256963,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "09:31",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "00:30.29",
-     "seedSeconds": 30.29
+     "timeStr": "00:30.45",
+     "seconds": 30.45,
+     "place": "67",
+     "points": 279
     }
-   ]
+   ],
+   "future": []
   },
   "2006|איתי·הנדלר": {
    "id": "2006|איתי·הנדלר",
@@ -1259691,22 +1258094,6 @@ window.SWIM_DATA = {
      "seconds": 64.31,
      "place": "27",
      "points": 477
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:18",
-     "heat": "13",
-     "lane": "1",
-     "seedStr": "00:29.71",
-     "seedSeconds": 29.71
     },
     {
      "date": "2026-11-28",
@@ -1259716,11 +1258103,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:42",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "01:19.25",
-     "seedSeconds": 79.25
+     "timeStr": "01:13.08",
+     "seconds": 73.08,
+     "place": "11",
+     "points": 428
     },
     {
      "date": "2026-11-28",
@@ -1259730,13 +1258116,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "18:37",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "02:17.24",
-     "seedSeconds": 137.24
+     "timeStr": "02:16.03",
+     "seconds": 136.03,
+     "place": "10",
+     "points": 533
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:29.61",
+     "seconds": 29.61,
+     "place": "32",
+     "points": 458
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דניאל·טיסונה": {
    "id": "2012|דניאל·טיסונה",
@@ -1261121,36 +1259520,6 @@ window.SWIM_DATA = {
      "seconds": 30.19,
      "place": "97",
      "points": 352
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:55",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "00:28.94",
-     "seedSeconds": 28.94
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "11:51",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:30.28",
-     "seedSeconds": 150.28
     },
     {
      "date": "2026-11-28",
@@ -1261160,13 +1259529,39 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "19:20",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "02:11.74",
-     "seedSeconds": 131.74
+     "timeStr": "02:10.68 NMin",
+     "seconds": null,
+     "place": "72",
+     "points": 429
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "02:28.29",
+     "seconds": 148.29,
+     "place": "30",
+     "points": 374
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:28.03",
+     "seconds": 28.03,
+     "place": "113",
+     "points": 357
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אסף·לרון": {
    "id": "2011|אסף·לרון",
@@ -1261903,22 +1260298,6 @@ window.SWIM_DATA = {
      "seconds": 30.52,
      "place": "99",
      "points": 340
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:54",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "00:30.25",
-     "seedSeconds": 30.25
     },
     {
      "date": "2026-11-28",
@@ -1261928,11 +1260307,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "11:05",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:08.56",
-     "seedSeconds": 68.56
+     "timeStr": "01:06.58",
+     "seconds": 66.58,
+     "place": "44",
+     "points": 382
     },
     {
      "date": "2026-11-28",
@@ -1261942,13 +1260320,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:14",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:09.78",
-     "seedSeconds": 69.78
+     "timeStr": "01:09.46",
+     "seconds": 69.46,
+     "place": "70",
+     "points": 357
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:29.16",
+     "seconds": 29.16,
+     "place": "125",
+     "points": 317
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אורלי·הויזמן": {
    "id": "2012|אורלי·הויזמן",
@@ -1262618,22 +1261009,6 @@ window.SWIM_DATA = {
      "seconds": 30.71,
      "place": "34",
      "points": 334
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:34",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "00:29.04",
-     "seedSeconds": 29.04
     },
     {
      "date": "2026-11-28",
@@ -1262643,13 +1261018,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "16:58",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:10.41",
-     "seedSeconds": 70.41
+     "timeStr": "01:11.23",
+     "seconds": 71.23,
+     "place": "23",
+     "points": 331
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:29.11",
+     "seconds": 29.11,
+     "place": "56",
+     "points": 319
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ינאי·שירה": {
    "id": "2013|ינאי·שירה",
@@ -1263490,22 +1261878,6 @@ window.SWIM_DATA = {
      "seconds": 35.68,
      "place": "61",
      "points": 302
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי שוהם",
-     "startTime": "09:13",
-     "heat": "10",
-     "lane": "2",
-     "seedStr": "00:30.75",
-     "seedSeconds": 30.75
     },
     {
      "date": "2026-11-28",
@@ -1263515,13 +1261887,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "17:42",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:24.94",
-     "seedSeconds": 84.94
+     "timeStr": "01:27.32",
+     "seconds": 87.32,
+     "place": "32",
+     "points": 364
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי שוהם",
+     "timeStr": "00:31.63",
+     "seconds": 31.63,
+     "place": "66",
+     "points": 376
     }
-   ]
+   ],
+   "future": []
   },
   "2014|לשמנוב·נועם": {
    "id": "2014|לשמנוב·נועם",
@@ -1266951,22 +1265336,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "71",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:07",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:32.40",
-     "seedSeconds": 32.4
     },
     {
      "date": "2026-11-28",
@@ -1266976,11 +1265345,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:11",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:41.44",
-     "seedSeconds": 101.44
+     "timeStr": "01:20.19",
+     "seconds": 80.19,
+     "place": "54",
+     "points": 305
     },
     {
      "date": "2026-11-28",
@@ -1266990,13 +1265358,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:34",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:48.47",
-     "seedSeconds": 108.47
+     "timeStr": "01:25.09",
+     "seconds": 85.09,
+     "place": "25",
+     "points": 393
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:33.61",
+     "seconds": 33.61,
+     "place": "102",
+     "points": 313
     }
-   ]
+   ],
+   "future": []
   },
   "2014|זכריה·לוין·נוגה": {
    "id": "2014|זכריה·לוין·נוגה",
@@ -1271511,22 +1269892,6 @@ window.SWIM_DATA = {
      "seconds": 200.46,
      "place": "45",
      "points": 288
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "16:30",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:01.11",
-     "seedSeconds": 121.11
     },
     {
      "date": "2026-11-28",
@@ -1271536,13 +1269901,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:36",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:34.41",
-     "seedSeconds": 94.41
+     "timeStr": "01:34.27",
+     "seconds": 94.27,
+     "place": "48",
+     "points": 289
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "01:19.68",
+     "seconds": 79.68,
+     "place": "44",
+     "points": 330
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בונצ'וק·מאי": {
    "id": "2014|בונצ'וק·מאי",
@@ -1273005,9 +1271383,7 @@ window.SWIM_DATA = {
      "seconds": 31.03,
      "place": "39",
      "points": 324
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1273016,11 +1271392,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:43",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:12.42",
-     "seedSeconds": 72.42
+     "timeStr": "01:08.40",
+     "seconds": 68.4,
+     "place": "18",
+     "points": 352
     },
     {
      "date": "2026-11-28",
@@ -1273030,13 +1271405,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:37",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "02:30.10",
-     "seedSeconds": 150.1
+     "timeStr": "02:31.25",
+     "seconds": 151.25,
+     "place": "15",
+     "points": 352
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ניר·קוגן": {
    "id": "2012|ניר·קוגן",
@@ -1273383,22 +1271758,6 @@ window.SWIM_DATA = {
      "seconds": 28.97,
      "place": "18",
      "points": 398
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:33",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "02:34.82",
-     "seedSeconds": 154.82
     },
     {
      "date": "2026-11-28",
@@ -1273408,13 +1271767,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:48",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "02:19.44",
-     "seedSeconds": 139.44
+     "timeStr": "02:06.95",
+     "seconds": 126.95,
+     "place": "15",
+     "points": 468
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "02:22.23",
+     "seconds": 142.23,
+     "place": "6",
+     "points": 423
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אריאל·פרל": {
    "id": "2012|אריאל·פרל",
@@ -1274799,22 +1273171,6 @@ window.SWIM_DATA = {
      "seconds": 31.62,
      "place": "47",
      "points": 306
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:33",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "02:38.85",
-     "seedSeconds": 158.85
     },
     {
      "date": "2026-11-28",
@@ -1274824,13 +1273180,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:10.54",
+     "seconds": 70.54,
+     "place": "20",
+     "points": 340
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "02:35.37",
+     "seconds": 155.37,
+     "place": "17",
+     "points": 325
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אורי·גדיאל·חיבטוב": {
    "id": "2012|אורי·גדיאל·חיבטוב",
@@ -1275567,22 +1273936,6 @@ window.SWIM_DATA = {
      "seconds": 30.3,
      "place": "27",
      "points": 348
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:30",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "02:42.22",
-     "seedSeconds": 162.22
     },
     {
      "date": "2026-11-28",
@@ -1275592,13 +1273945,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:44",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "02:22.91",
-     "seedSeconds": 142.91
+     "timeStr": "02:13.22",
+     "seconds": 133.22,
+     "place": "28",
+     "points": 405
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "02:26.41",
+     "seconds": 146.41,
+     "place": "11",
+     "points": 388
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בריאל·קרלשטיין": {
    "id": "2012|בריאל·קרלשטיין",
@@ -1276283,22 +1274649,6 @@ window.SWIM_DATA = {
      "seconds": 28.5,
      "place": "13",
      "points": 418
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל קרית אתא",
-     "startTime": "09:37",
-     "heat": "11",
-     "lane": "1",
-     "seedStr": "00:27.69",
-     "seedSeconds": 27.69
     },
     {
      "date": "2026-11-28",
@@ -1276308,13 +1274658,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל קרית אתא",
-     "startTime": "18:48",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "02:17.59",
-     "seedSeconds": 137.59
+     "timeStr": "02:06.85",
+     "seconds": 126.85,
+     "place": "14",
+     "points": 469
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל קרית אתא",
+     "timeStr": "00:26.39",
+     "seconds": 26.39,
+     "place": "15",
+     "points": 428
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ג'ון·ויזל": {
    "id": "2012|ג'ון·ויזל",
@@ -1276986,22 +1275349,6 @@ window.SWIM_DATA = {
      "seconds": 31.94,
      "place": "50",
      "points": 297
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:30",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:42.41",
-     "seedSeconds": 162.41
     },
     {
      "date": "2026-11-28",
@@ -1277011,13 +1275358,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:44",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:20.03",
-     "seedSeconds": 140.03
+     "timeStr": "02:14.58",
+     "seconds": 134.58,
+     "place": "30",
+     "points": 393
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "02:36.75",
+     "seconds": 156.75,
+     "place": "20",
+     "points": 316
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתן·דיאמנד": {
    "id": "2012|איתן·דיאמנד",
@@ -1277806,36 +1276166,6 @@ window.SWIM_DATA = {
      "seconds": 32.49,
      "place": "57",
      "points": 282
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:27",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "00:33.21",
-     "seedSeconds": 33.21
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:33",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "02:35.96",
-     "seedSeconds": 155.96
     },
     {
      "date": "2026-11-28",
@@ -1277845,13 +1276175,39 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:44",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:21.49",
-     "seedSeconds": 141.49
+     "timeStr": "02:16.61",
+     "seconds": 136.61,
+     "place": "35",
+     "points": 376
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "02:35.93",
+     "seconds": 155.93,
+     "place": "19",
+     "points": 321
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:29.66",
+     "seconds": 29.66,
+     "place": "60",
+     "points": 302
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דמיטרייב·דניאל": {
    "id": "2012|דמיטרייב·דניאל",
@@ -1278640,22 +1276996,6 @@ window.SWIM_DATA = {
      "seconds": 175.25,
      "place": "23",
      "points": 322
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:34",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "00:28.74",
-     "seedSeconds": 28.74
     },
     {
      "date": "2026-11-28",
@@ -1278665,13 +1277005,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:50",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:55.50",
-     "seedSeconds": 115.5
+     "timeStr": "01:22.84",
+     "seconds": 82.84,
+     "place": "24",
+     "points": 297
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:28.61",
+     "seconds": 28.61,
+     "place": "46",
+     "points": 336
     }
-   ]
+   ],
+   "future": []
   },
   "2014|חרקוב·סטפן": {
    "id": "2014|חרקוב·סטפן",
@@ -1280184,9 +1278537,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "67",
      "points": 164
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1280195,13 +1278546,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:22",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "00:36.09",
-     "seedSeconds": 36.09
+     "timeStr": "00:33.98 NMin",
+     "seconds": null,
+     "place": "97",
+     "points": 200
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ז'רובקין·מירוסלב": {
    "id": "2011|ז'רובקין·מירוסלב",
@@ -1280977,22 +1279328,6 @@ window.SWIM_DATA = {
      "seconds": 27.86,
      "place": "50",
      "points": 448
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל קרית אתא",
-     "startTime": "09:59",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "00:26.79",
-     "seedSeconds": 26.79
     },
     {
      "date": "2026-11-28",
@@ -1281002,13 +1279337,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית אתא",
-     "startTime": "19:29",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "02:03.45",
-     "seedSeconds": 123.45
+     "timeStr": "02:01.29",
+     "seconds": 121.29,
+     "place": "47",
+     "points": 537
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל קרית אתא",
+     "timeStr": "00:25.37",
+     "seconds": 25.37,
+     "place": "46",
+     "points": 482
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אוסטרירוב·מייקל": {
    "id": "2013|אוסטרירוב·מייקל",
@@ -1282170,9 +1280518,7 @@ window.SWIM_DATA = {
      "seconds": 37.24,
      "place": "47",
      "points": 310
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1282181,13 +1280527,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "16:38",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:21.63",
-     "seedSeconds": 81.63
+     "timeStr": "01:23.99",
+     "seconds": 83.99,
+     "place": "62",
+     "points": 282
     }
-   ]
+   ],
+   "future": []
   },
   "2013|שטיפט·תמר": {
    "id": "2013|שטיפט·תמר",
@@ -1282938,22 +1281284,6 @@ window.SWIM_DATA = {
      "seconds": 32.9,
      "place": "6",
      "points": 450
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:19",
-     "heat": "14",
-     "lane": "8",
-     "seedStr": "00:29.26",
-     "seedSeconds": 29.26
     },
     {
      "date": "2026-11-28",
@@ -1282963,11 +1281293,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:26",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "01:14.07",
-     "seedSeconds": 74.07
+     "timeStr": "01:12.53",
+     "seconds": 72.53,
+     "place": "17",
+     "points": 413
     },
     {
      "date": "2026-11-28",
@@ -1282977,13 +1281306,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:20",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:37.35",
-     "seedSeconds": 157.35
+     "timeStr": "02:18.58",
+     "seconds": 138.58,
+     "place": "17",
+     "points": 504
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:29.00",
+     "seconds": 29.0,
+     "place": "16",
+     "points": 487
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ברדוגו·טליה": {
    "id": "2014|ברדוגו·טליה",
@@ -1284160,22 +1282502,6 @@ window.SWIM_DATA = {
      "seconds": 34.93,
      "place": "52",
      "points": 321
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:12",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "00:31.30",
-     "seedSeconds": 31.3
     },
     {
      "date": "2026-11-28",
@@ -1284185,11 +1282511,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "16:32",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:31.84",
-     "seedSeconds": 91.84
+     "timeStr": "01:19.76",
+     "seconds": 79.76,
+     "place": "45",
+     "points": 329
     },
     {
      "date": "2026-11-28",
@@ -1284199,13 +1282524,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:27",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "02:30.66",
-     "seedSeconds": 150.66
+     "timeStr": "02:26.49",
+     "seconds": 146.49,
+     "place": "34",
+     "points": 426
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:31.00",
+     "seconds": 31.0,
+     "place": "56",
+     "points": 399
     }
-   ]
+   ],
+   "future": []
   },
   "2014|טלי·קליינר": {
    "id": "2014|טלי·קליינר",
@@ -1284890,9 +1283228,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "69",
      "points": 273
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1284901,11 +1283237,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:13",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:26.28",
-     "seedSeconds": 86.28
+     "timeStr": "01:25.40 NMin",
+     "seconds": null,
+     "place": "63",
+     "points": 253
     },
     {
      "date": "2026-11-28",
@@ -1284915,13 +1283250,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "16:34",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:26.68",
-     "seedSeconds": 86.68
+     "timeStr": "01:26.36 NMin",
+     "seconds": null,
+     "place": "69",
+     "points": 259
     }
-   ]
+   ],
+   "future": []
   },
   "2014|זאור·מאי": {
    "id": "2014|זאור·מאי",
@@ -1285580,22 +1283915,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "81",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "16:32",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:28.74",
-     "seedSeconds": 88.74
     },
     {
      "date": "2026-11-28",
@@ -1285605,13 +1283924,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:38",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:31.74",
-     "seedSeconds": 91.74
+     "timeStr": "01:33.49",
+     "seconds": 93.49,
+     "place": "47",
+     "points": 296
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "01:27.16 NMin",
+     "seconds": null,
+     "place": "70",
+     "points": 252
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ליאן·סיבוני": {
    "id": "2014|ליאן·סיבוני",
@@ -1289025,22 +1287357,6 @@ window.SWIM_DATA = {
      "seconds": 32.62,
      "place": "17",
      "points": 311
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:28",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "00:31.02",
-     "seedSeconds": 31.02
     },
     {
      "date": "2026-11-28",
@@ -1289050,11 +1287366,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:38",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:17.60",
-     "seedSeconds": 77.6
+     "timeStr": "01:09.27",
+     "seconds": 69.27,
+     "place": "21",
+     "points": 339
     },
     {
      "date": "2026-11-28",
@@ -1289064,13 +1287379,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:18.01",
-     "seedSeconds": 78.01
+     "timeStr": "01:11.38",
+     "seconds": 71.38,
+     "place": "25",
+     "points": 329
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:28.94",
+     "seconds": 28.94,
+     "place": "53",
+     "points": 325
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלכסנדר·גורקולצב": {
    "id": "2012|אלכסנדר·גורקולצב",
@@ -1289560,9 +1287888,7 @@ window.SWIM_DATA = {
      "seconds": 63.95,
      "place": "63",
      "points": 344
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1289571,11 +1287897,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "10:41",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:15.05",
-     "seedSeconds": 75.05
+     "timeStr": "01:12.00",
+     "seconds": 72.0,
+     "place": "35",
+     "points": 302
     },
     {
      "date": "2026-11-28",
@@ -1289585,13 +1287910,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "16:54",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:14.35",
-     "seedSeconds": 74.35
+     "timeStr": "01:13.30",
+     "seconds": 73.3,
+     "place": "33",
+     "points": 303
     }
-   ]
+   ],
+   "future": []
   },
   "2014|סימון·רתם": {
    "id": "2014|סימון·רתם",
@@ -1290820,22 +1289145,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "75",
      "points": 210
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:25",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "00:33.78",
-     "seedSeconds": 33.78
     },
     {
      "date": "2026-11-28",
@@ -1290845,13 +1289154,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:38",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:16.98",
-     "seedSeconds": 76.98
+     "timeStr": "01:13.91",
+     "seconds": 73.91,
+     "place": "41",
+     "points": 279
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:30.77",
+     "seconds": 30.77,
+     "place": "72",
+     "points": 270
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ז'וצ'קוב·מקסים": {
    "id": "2012|ז'וצ'קוב·מקסים",
@@ -1292089,9 +1290411,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "58",
      "points": 288
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1292100,13 +1290420,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית אתא",
-     "startTime": "09:54",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:29.39",
-     "seedSeconds": 29.39
+     "timeStr": "00:29.48",
+     "seconds": 29.48,
+     "place": "128",
+     "points": 307
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איתי·לזר": {
    "id": "2013|איתי·לזר",
@@ -1293593,22 +1291913,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "71",
      "points": 224
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:28",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "00:31.04",
-     "seedSeconds": 31.04
     },
     {
      "date": "2026-11-28",
@@ -1293618,13 +1291922,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:18.34",
-     "seedSeconds": 78.34
+     "timeStr": "01:14.58",
+     "seconds": 74.58,
+     "place": "46",
+     "points": 272
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:31.08",
+     "seconds": 31.08,
+     "place": "79",
+     "points": 262
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ליובומסקי·סטיבן": {
    "id": "2014|ליובומסקי·סטיבן",
@@ -1294192,9 +1292509,7 @@ window.SWIM_DATA = {
      "seconds": 38.87,
      "place": "63",
      "points": 184
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1294203,13 +1292518,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:25",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "00:33.70",
-     "seedSeconds": 33.7
+     "timeStr": "00:33.56 NMin",
+     "seconds": null,
+     "place": "94",
+     "points": 208
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אלה·שטיפט": {
    "id": "2013|אלה·שטיפט",
@@ -1295038,22 +1293353,6 @@ window.SWIM_DATA = {
      "seconds": 30.75,
      "place": "3",
      "points": 552
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:19",
-     "heat": "14",
-     "lane": "4",
-     "seedStr": "00:28.43",
-     "seedSeconds": 28.43
     },
     {
      "date": "2026-11-28",
@@ -1295063,11 +1293362,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:31",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "01:09.43",
-     "seedSeconds": 69.43
+     "timeStr": "01:07.60",
+     "seconds": 67.6,
+     "place": "5",
+     "points": 510
     },
     {
      "date": "2026-11-28",
@@ -1295077,13 +1293375,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "16:48",
-     "heat": "10",
-     "lane": "6",
-     "seedStr": "01:09.46",
-     "seedSeconds": 69.46
+     "timeStr": "01:09.54",
+     "seconds": 69.54,
+     "place": "6",
+     "points": 497
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:28.25",
+     "seconds": 28.25,
+     "place": "9",
+     "points": 527
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלית·ורזוב·ריבה": {
    "id": "2011|אלית·ורזוב·ריבה",
@@ -1295766,9 +1294077,7 @@ window.SWIM_DATA = {
      "seconds": 72.39,
      "place": "86",
      "points": 334
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1295777,13 +1294086,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל קרית אתא",
-     "startTime": "09:09",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "00:32.00",
-     "seedSeconds": 32.0
+     "timeStr": "00:31.94",
+     "seconds": 31.94,
+     "place": "74",
+     "points": 365
     }
-   ]
+   ],
+   "future": []
   },
   "2013|הדי·טולדנו": {
    "id": "2013|הדי·טולדנו",
@@ -1296326,22 +1294635,6 @@ window.SWIM_DATA = {
      "seconds": 68.85,
      "place": "60",
      "points": 388
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:10",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "00:31.88",
-     "seedSeconds": 31.88
     },
     {
      "date": "2026-11-28",
@@ -1296351,13 +1294644,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:20",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "02:33.94",
-     "seedSeconds": 153.94
+     "timeStr": "02:31.18 NMin",
+     "seconds": null,
+     "place": "41",
+     "points": 388
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:31.79",
+     "seconds": 31.79,
+     "place": "69",
+     "points": 370
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אליזבת·בנג'ו": {
    "id": "2014|אליזבת·בנג'ו",
@@ -1297831,9 +1296137,7 @@ window.SWIM_DATA = {
      "seconds": 27.71,
      "place": "8",
      "points": 455
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1297842,11 +1296146,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:50",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "01:03.68",
-     "seedSeconds": 63.68
+     "timeStr": "01:00.74",
+     "seconds": 60.74,
+     "place": "2",
+     "points": 503
     },
     {
      "date": "2026-11-28",
@@ -1297856,13 +1296159,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:00",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:03.99",
-     "seedSeconds": 63.99
+     "timeStr": "01:02.47",
+     "seconds": 62.47,
+     "place": "4",
+     "points": 490
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מגן·תומר": {
    "id": "2012|מגן·תומר",
@@ -1299182,22 +1297485,6 @@ window.SWIM_DATA = {
      "seconds": 28.8,
      "place": "17",
      "points": 405
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:37",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:23.73",
-     "seedSeconds": 143.73
     },
     {
      "date": "2026-11-28",
@@ -1299207,13 +1297494,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:58",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "02:06.10",
-     "seedSeconds": 126.1
+     "timeStr": "02:01.18",
+     "seconds": 121.18,
+     "place": "3",
+     "points": 538
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "02:19.92",
+     "seconds": 139.92,
+     "place": "3",
+     "points": 445
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יליסיי·פופרוגין": {
    "id": "2013|יליסיי·פופרוגין",
@@ -1300067,22 +1298367,6 @@ window.SWIM_DATA = {
      "seconds": 158.91,
      "place": "6",
      "points": 432
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:37",
-     "heat": "11",
-     "lane": "4",
-     "seedStr": "00:27.16",
-     "seedSeconds": 27.16
     },
     {
      "date": "2026-11-28",
@@ -1300092,11 +1298376,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:56",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:15.76",
-     "seedSeconds": 75.76
+     "timeStr": "01:14.94",
+     "seconds": 74.94,
+     "place": "11",
+     "points": 401
     },
     {
      "date": "2026-11-28",
@@ -1300106,13 +1298389,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:51",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "02:15.28",
-     "seedSeconds": 135.28
+     "timeStr": "02:10.16",
+     "seconds": 130.16,
+     "place": "20",
+     "points": 434
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:27.33",
+     "seconds": 27.33,
+     "place": "24",
+     "points": 386
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלכסנדר·קובלנצ'וק": {
    "id": "2011|אלכסנדר·קובלנצ'וק",
@@ -1300654,22 +1298950,6 @@ window.SWIM_DATA = {
      "seconds": 155.37,
      "place": "27",
      "points": 462
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל קרית אתא",
-     "startTime": "10:00",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "00:26.54",
-     "seedSeconds": 26.54
     },
     {
      "date": "2026-11-28",
@@ -1300679,13 +1298959,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית אתא",
-     "startTime": "18:06",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:15.55",
-     "seedSeconds": 75.55
+     "timeStr": "01:10.90",
+     "seconds": 70.9,
+     "place": "25",
+     "points": 473
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל קרית אתא",
+     "timeStr": "00:26.13",
+     "seconds": 26.13,
+     "place": "76",
+     "points": 441
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אלכסנדר·קוזוריז": {
    "id": "2014|אלכסנדר·קוזוריז",
@@ -1301706,9 +1299999,7 @@ window.SWIM_DATA = {
      "seconds": 39.81,
      "place": "65",
      "points": 171
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1301717,13 +1300008,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:25",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "00:34.37",
-     "seedSeconds": 34.37
+     "timeStr": "00:33.66 NMin",
+     "seconds": null,
+     "place": "95",
+     "points": 206
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אייכל·עדו": {
    "id": "2014|אייכל·עדו",
@@ -1302278,9 +1300569,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "72",
      "points": 223
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1302289,13 +1300578,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:27",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "00:32.71",
-     "seedSeconds": 32.71
+     "timeStr": "00:31.56",
+     "seconds": 31.56,
+     "place": "83",
+     "points": 250
     }
-   ]
+   ],
+   "future": []
   },
   "2013|חמדאן·עכריה": {
    "id": "2013|חמדאן·עכריה",
@@ -1302980,9 +1301269,7 @@ window.SWIM_DATA = {
      "seconds": 37.51,
      "place": "55",
      "points": 204
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1302991,13 +1301278,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:25",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "00:33.70",
-     "seedSeconds": 33.7
+     "timeStr": "00:30.94",
+     "seconds": 30.94,
+     "place": "76",
+     "points": 266
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איוב·קאסם": {
    "id": "2013|איוב·קאסם",
@@ -1303810,9 +1302097,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "74",
      "points": 213
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1303821,13 +1302106,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:22",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "00:38.48",
-     "seedSeconds": 38.48
+     "timeStr": "00:32.56 NMin",
+     "seconds": null,
+     "place": "90",
+     "points": 228
     }
-   ]
+   ],
+   "future": []
   },
   "2012|כורי·קינן": {
    "id": "2012|כורי·קינן",
@@ -1304992,36 +1303277,6 @@ window.SWIM_DATA = {
      "seconds": 172.72,
      "place": "9",
      "points": 451
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:01",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:35.00",
-     "seedSeconds": 35.0
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "16:42",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "01:18.29",
-     "seedSeconds": 78.29
     },
     {
      "date": "2026-11-28",
@@ -1305031,13 +1303286,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:44",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:22.55",
-     "seedSeconds": 82.55
+     "timeStr": "01:21.80",
+     "seconds": 81.8,
+     "place": "9",
+     "points": 443
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "01:15.11",
+     "seconds": 75.11,
+     "place": "20",
+     "points": 395
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:31.03",
+     "seconds": 31.03,
+     "place": "57",
+     "points": 398
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ארבל·ישראלי": {
    "id": "2014|ארבל·ישראלי",
@@ -1305942,9 +1304223,7 @@ window.SWIM_DATA = {
      "seconds": 68.02,
      "place": "53",
      "points": 403
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1305953,11 +1304232,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "16:40",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:20.26",
-     "seedSeconds": 80.26
+     "timeStr": "01:17.68",
+     "seconds": 77.68,
+     "place": "33",
+     "points": 357
     },
     {
      "date": "2026-11-28",
@@ -1305967,13 +1304245,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:28.16",
+     "seconds": 148.16,
+     "place": "37",
+     "points": 412
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בוגוסלבסקי·דניאל": {
    "id": "2012|בוגוסלבסקי·דניאל",
@@ -1306489,9 +1304767,7 @@ window.SWIM_DATA = {
      "seconds": 164.74,
      "place": "13",
      "points": 388
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1306500,13 +1304776,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי נהריה",
-     "startTime": "09:33",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "00:29.45",
-     "seedSeconds": 29.45
+     "timeStr": "00:28.41",
+     "seconds": 28.41,
+     "place": "41",
+     "points": 343
     }
-   ]
+   ],
+   "future": []
   },
   "2014|חבר·ענר": {
    "id": "2014|חבר·ענר",
@@ -1309349,9 +1307625,7 @@ window.SWIM_DATA = {
      "seconds": 137.55,
      "place": "3",
      "points": 666
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1309360,13 +1307634,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:14",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:02.32",
-     "seedSeconds": 62.32
+     "timeStr": "01:02.55",
+     "seconds": 62.55,
+     "place": "3",
+     "points": 690
     }
-   ]
+   ],
+   "future": []
   },
   "2007|מונה·סוהיב": {
    "id": "2007|מונה·סוהיב",
@@ -1312511,9 +1310785,7 @@ window.SWIM_DATA = {
      "seconds": 27.77,
      "place": "46",
      "points": 452
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1312522,13 +1310794,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "16",
-     "lane": "4",
-     "seedStr": "00:23.90",
-     "seedSeconds": 23.9
+     "timeStr": "00:24.83",
+     "seconds": 24.83,
+     "place": "27",
+     "points": 514
     }
-   ]
+   ],
+   "future": []
   },
   "2006|אדם·שמס": {
    "id": "2006|אדם·שמס",
@@ -1320131,9 +1318403,7 @@ window.SWIM_DATA = {
      "seconds": 27.0,
      "place": "26",
      "points": 492
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1320142,13 +1318412,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:08",
-     "heat": "16",
-     "lane": "8",
-     "seedStr": "00:24.29",
-     "seedSeconds": 24.29
+     "timeStr": "00:25.54",
+     "seconds": 25.54,
+     "place": "57",
+     "points": 473
     }
-   ]
+   ],
+   "future": []
   },
   "2004|חנש·קורן": {
    "id": "2004|חנש·קורן",
@@ -1322753,9 +1321023,7 @@ window.SWIM_DATA = {
      "seconds": 32.99,
      "place": "32",
      "points": 382
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1322764,11 +1321032,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:26",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "01:15.17",
-     "seedSeconds": 75.17
+     "timeStr": "01:14.09",
+     "seconds": 74.09,
+     "place": "22",
+     "points": 387
     },
     {
      "date": "2026-11-28",
@@ -1322778,13 +1321045,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:46",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "01:15.07",
-     "seedSeconds": 75.07
+     "timeStr": "01:14.96",
+     "seconds": 74.96,
+     "place": "17",
+     "points": 397
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אביגדורי·שירה": {
    "id": "2014|אביגדורי·שירה",
@@ -1323638,9 +1321905,7 @@ window.SWIM_DATA = {
      "seconds": 61.51,
      "place": "11",
      "points": 545
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1323649,13 +1321914,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "09:19",
-     "heat": "14",
-     "lane": "7",
-     "seedStr": "00:28.76",
-     "seedSeconds": 28.76
+     "timeStr": "00:28.46",
+     "seconds": 28.46,
+     "place": "12",
+     "points": 516
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בראון·מייק": {
    "id": "2012|בראון·מייק",
@@ -1324678,9 +1322943,7 @@ window.SWIM_DATA = {
      "seconds": 28.34,
      "place": "1",
      "points": 474
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1324689,13 +1322952,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל באר שבע",
-     "startTime": "10:50",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "01:03.88",
-     "seedSeconds": 63.88
+     "timeStr": "00:59.95",
+     "seconds": 59.95,
+     "place": "1",
+     "points": 523
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איזבקוב·תומר": {
    "id": "2013|איזבקוב·תומר",
@@ -1325406,22 +1323669,6 @@ window.SWIM_DATA = {
      "seconds": 26.8,
      "place": "3",
      "points": 503
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:37",
-     "heat": "11",
-     "lane": "7",
-     "seedStr": "00:27.68",
-     "seedSeconds": 27.68
     },
     {
      "date": "2026-11-28",
@@ -1325431,13 +1323678,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "16:58",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:06.66",
-     "seedSeconds": 66.66
+     "timeStr": "DQ / SW 9.4",
+     "seconds": null,
+     "place": "45",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:25.09",
+     "seconds": 25.09,
+     "place": "1",
+     "points": 498
     }
-   ]
+   ],
+   "future": []
   },
   "2012|שטיינברג·תומר": {
    "id": "2012|שטיינברג·תומר",
@@ -1326499,22 +1324759,6 @@ window.SWIM_DATA = {
      "seconds": 27.36,
      "place": "6",
      "points": 473
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל אילת",
-     "startTime": "09:40",
-     "heat": "13",
-     "lane": "1",
-     "seedStr": "00:26.04",
-     "seedSeconds": 26.04
     },
     {
      "date": "2026-11-28",
@@ -1326524,13 +1324768,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל אילת",
-     "startTime": "10:50",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "01:02.21",
-     "seedSeconds": 62.21
+     "timeStr": "01:01.83",
+     "seconds": 61.83,
+     "place": "4",
+     "points": 477
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל אילת",
+     "timeStr": "00:25.47",
+     "seconds": 25.47,
+     "place": "6",
+     "points": 476
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איליאגויב·ליאור": {
    "id": "2013|איליאגויב·ליאור",
@@ -1327203,22 +1325460,6 @@ window.SWIM_DATA = {
      "seconds": 55.7,
      "place": "5",
      "points": 521
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "09:40",
-     "heat": "13",
-     "lane": "2",
-     "seedStr": "00:25.96",
-     "seedSeconds": 25.96
     },
     {
      "date": "2026-11-28",
@@ -1327228,13 +1325469,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "18:55",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "02:13.88",
-     "seedSeconds": 133.88
+     "timeStr": "02:08.16",
+     "seconds": 128.16,
+     "place": "17",
+     "points": 455
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "ע.ל.ה עצמה רעננה",
+     "timeStr": "00:25.44",
+     "seconds": 25.44,
+     "place": "5",
+     "points": 478
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אדם·חלוואני": {
    "id": "2011|אדם·חלוואני",
@@ -1328047,9 +1326301,7 @@ window.SWIM_DATA = {
      "seconds": 32.53,
      "place": "58",
      "points": 281
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1328058,13 +1326310,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "10:43",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:12.51",
-     "seedSeconds": 72.51
+     "timeStr": "01:11.51",
+     "seconds": 71.51,
+     "place": "32",
+     "points": 308
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתי·סורזיקו": {
    "id": "2012|איתי·סורזיקו",
@@ -1329269,9 +1327521,7 @@ window.SWIM_DATA = {
      "seconds": 35.67,
      "place": "1",
      "points": 238
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1329280,13 +1327530,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "18:48",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "02:17.74",
-     "seedSeconds": 137.74
+     "timeStr": "02:19.56 NMin",
+     "seconds": null,
+     "place": "39",
+     "points": 352
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גוטמן·יונתן": {
    "id": "2013|גוטמן·יונתן",
@@ -1329947,22 +1328197,6 @@ window.SWIM_DATA = {
      "seconds": 66.38,
      "place": "81",
      "points": 308
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:24",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:34.70",
-     "seedSeconds": 34.7
     },
     {
      "date": "2026-11-28",
@@ -1329972,13 +1328206,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "18:41",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "02:32.68",
-     "seedSeconds": 152.68
+     "timeStr": "02:27.76 NMin",
+     "seconds": null,
+     "place": "43",
+     "points": 297
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:30.60",
+     "seconds": 30.6,
+     "place": "69",
+     "points": 275
     }
-   ]
+   ],
+   "future": []
   },
   "2015|לומוב·מתווי": {
    "id": "2015|לומוב·מתווי",
@@ -1331784,22 +1330031,6 @@ window.SWIM_DATA = {
      "seconds": 35.36,
      "place": "28",
      "points": 363
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל פליפר חדרה",
-     "startTime": "09:15",
-     "heat": "11",
-     "lane": "1",
-     "seedStr": "00:30.40",
-     "seedSeconds": 30.4
     },
     {
      "date": "2026-11-28",
@@ -1331809,11 +1330040,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "10:21",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:18.87",
-     "seedSeconds": 78.87
+     "timeStr": "01:17.99",
+     "seconds": 77.99,
+     "place": "41",
+     "points": 332
     },
     {
      "date": "2026-11-28",
@@ -1331823,13 +1330053,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "18:27",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:26.34",
-     "seedSeconds": 146.34
+     "timeStr": "02:26.90",
+     "seconds": 146.9,
+     "place": "35",
+     "points": 423
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל פליפר חדרה",
+     "timeStr": "00:31.11",
+     "seconds": 31.11,
+     "place": "59",
+     "points": 395
     }
-   ]
+   ],
+   "future": []
   },
   "2012|יסמין·פרי": {
    "id": "2012|יסמין·פרי",
@@ -1333120,22 +1331363,6 @@ window.SWIM_DATA = {
      "seconds": 35.07,
      "place": "54",
      "points": 318
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:07",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "00:32.71",
-     "seedSeconds": 32.71
     },
     {
      "date": "2026-11-28",
@@ -1333145,13 +1331372,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:38",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:21.33",
-     "seedSeconds": 81.33
+     "timeStr": "01:21.06",
+     "seconds": 81.06,
+     "place": "57",
+     "points": 314
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:32.43",
+     "seconds": 32.43,
+     "place": "85",
+     "points": 348
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יהודה·מאיה": {
    "id": "2013|יהודה·מאיה",
@@ -1335197,22 +1333437,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "31",
      "points": 281
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל פליפר חדרה",
-     "startTime": "09:30",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:30.57",
-     "seedSeconds": 30.57
     },
     {
      "date": "2026-11-28",
@@ -1335222,13 +1333446,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "17:50",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:27.57",
-     "seedSeconds": 87.57
+     "timeStr": "01:25.84 NMin",
+     "seconds": null,
+     "place": "30",
+     "points": 267
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל פליפר חדרה",
+     "timeStr": "00:30.82",
+     "seconds": 30.82,
+     "place": "74",
+     "points": 269
     }
-   ]
+   ],
+   "future": []
   },
   "2012|רון·שאול": {
    "id": "2012|רון·שאול",
@@ -1336042,22 +1334279,6 @@ window.SWIM_DATA = {
      "seconds": 165.75,
      "place": "15",
      "points": 380
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:31",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "00:29.81",
-     "seedSeconds": 29.81
     },
     {
      "date": "2026-11-28",
@@ -1336067,13 +1334288,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:54",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:19.04",
-     "seedSeconds": 79.04
+     "timeStr": "01:17.43",
+     "seconds": 77.43,
+     "place": "15",
+     "points": 363
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:30.32",
+     "seconds": 30.32,
+     "place": "66",
+     "points": 282
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איתי·גרסטנזנג": {
    "id": "2013|איתי·גרסטנזנג",
@@ -1341356,9 +1339590,7 @@ window.SWIM_DATA = {
      "seconds": 311.3,
      "place": "7",
      "points": 404
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1341367,13 +1339599,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "18:27",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:26.12",
-     "seedSeconds": 146.12
+     "timeStr": "02:18.03",
+     "seconds": 138.03,
+     "place": "15",
+     "points": 510
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דנה·צור": {
    "id": "2014|דנה·צור",
@@ -1343122,22 +1341354,6 @@ window.SWIM_DATA = {
      "seconds": 28.21,
      "place": "9",
      "points": 431
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל באר שבע",
-     "startTime": "09:40",
-     "heat": "13",
-     "lane": "6",
-     "seedStr": "00:25.84",
-     "seedSeconds": 25.84
     },
     {
      "date": "2026-11-28",
@@ -1343147,13 +1341363,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל באר שבע",
-     "startTime": "18:55",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "02:08.79",
-     "seedSeconds": 128.79
+     "timeStr": "02:04.78",
+     "seconds": 124.78,
+     "place": "11",
+     "points": 493
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "00:25.16",
+     "seconds": 25.16,
+     "place": "3",
+     "points": 494
     }
-   ]
+   ],
+   "future": []
   },
   "2011|איתן·קוזנצוב": {
    "id": "2011|איתן·קוזנצוב",
@@ -1345590,22 +1343819,6 @@ window.SWIM_DATA = {
      "seconds": 165.67,
      "place": "14",
      "points": 381
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל באר שבע",
-     "startTime": "16:56",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:11.89",
-     "seedSeconds": 71.89
     },
     {
      "date": "2026-11-28",
@@ -1345615,13 +1343828,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל באר שבע",
-     "startTime": "17:56",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:15.14",
-     "seedSeconds": 75.14
+     "timeStr": "01:14.08",
+     "seconds": 74.08,
+     "place": "9",
+     "points": 415
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:10.76",
+     "seconds": 70.76,
+     "place": "21",
+     "points": 337
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ערן·שרבטייב": {
    "id": "2012|ערן·שרבטייב",
@@ -1348950,22 +1347176,6 @@ window.SWIM_DATA = {
      "seconds": 29.32,
      "place": "3",
      "points": 544
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל פליפר חדרה",
-     "startTime": "09:21",
-     "heat": "15",
-     "lane": "3",
-     "seedStr": "00:27.47",
-     "seedSeconds": 27.47
     },
     {
      "date": "2026-11-28",
@@ -1348975,13 +1347185,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "11:22",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:34.01",
-     "seedSeconds": 154.01
+     "timeStr": "02:25.47",
+     "seconds": 145.47,
+     "place": "1",
+     "points": 551
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל פליפר חדרה",
+     "timeStr": "00:28.01",
+     "seconds": 28.01,
+     "place": "7",
+     "points": 541
     }
-   ]
+   ],
+   "future": []
   },
   "2013|חננייב·ליבי": {
    "id": "2013|חננייב·ליבי",
@@ -1353307,22 +1351530,6 @@ window.SWIM_DATA = {
      "seconds": 66.41,
      "place": "44",
      "points": 433
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:16",
-     "heat": "12",
-     "lane": "8",
-     "seedStr": "00:30.09",
-     "seedSeconds": 30.09
     },
     {
      "date": "2026-11-28",
@@ -1353332,13 +1351539,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:48",
-     "heat": "10",
-     "lane": "4",
-     "seedStr": "01:00.00",
-     "seedSeconds": 60.0
+     "timeStr": "01:17.32",
+     "seconds": 77.32,
+     "place": "31",
+     "points": 362
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "00:30.32",
+     "seconds": 30.32,
+     "place": "43",
+     "points": 426
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דנה·מרום": {
    "id": "2012|דנה·מרום",
@@ -1355787,22 +1354007,6 @@ window.SWIM_DATA = {
      "seconds": 34.75,
      "place": "50",
      "points": 326
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:06",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "00:32.83",
-     "seedSeconds": 32.83
     },
     {
      "date": "2026-11-28",
@@ -1355812,13 +1354016,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "17:38",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:32.22",
-     "seedSeconds": 92.22
+     "timeStr": "01:31.95",
+     "seconds": 91.95,
+     "place": "46",
+     "points": 311
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:32.39",
+     "seconds": 32.39,
+     "place": "84",
+     "points": 350
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דניאל·רחמימוב": {
    "id": "2012|דניאל·רחמימוב",
@@ -1363236,22 +1361453,6 @@ window.SWIM_DATA = {
      "seconds": 188.95,
      "place": "32",
      "points": 344
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:01",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "00:35.86",
-     "seedSeconds": 35.86
     },
     {
      "date": "2026-11-28",
@@ -1363261,13 +1361462,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "17:36",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:34.84",
-     "seedSeconds": 94.84
+     "timeStr": "01:30.62",
+     "seconds": 90.62,
+     "place": "44",
+     "points": 325
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:34.93",
+     "seconds": 34.93,
+     "place": "116",
+     "points": 279
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ארד·מיקה": {
    "id": "2013|ארד·מיקה",
@@ -1364447,9 +1362661,7 @@ window.SWIM_DATA = {
      "seconds": 324.39,
      "place": "8",
      "points": 488
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1364458,13 +1362670,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:37",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "02:14.63",
-     "seedSeconds": 134.63
+     "timeStr": "02:10.42",
+     "seconds": 130.42,
+     "place": "1",
+     "points": 605
     }
-   ]
+   ],
+   "future": []
   },
   "2015|בליאק·מיה": {
    "id": "2015|בליאק·מיה",
@@ -1368824,22 +1367036,6 @@ window.SWIM_DATA = {
      "seconds": 30.99,
      "place": "37",
      "points": 325
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "09:36",
-     "heat": "10",
-     "lane": "3",
-     "seedStr": "00:27.84",
-     "seedSeconds": 27.84
     },
     {
      "date": "2026-11-28",
@@ -1368849,13 +1367045,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "16:56",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:10.78",
-     "seedSeconds": 70.78
+     "timeStr": "DQ / SW 9.4",
+     "seconds": null,
+     "place": "45",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:27.49",
+     "seconds": 27.49,
+     "place": "27",
+     "points": 379
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איתן·מירזקנד": {
    "id": "2013|איתן·מירזקנד",
@@ -1372385,9 +1370594,7 @@ window.SWIM_DATA = {
      "seconds": 32.01,
      "place": "4",
      "points": 489
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1372396,11 +1370603,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:31",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "01:08.96",
-     "seedSeconds": 68.96
+     "timeStr": "01:08.81",
+     "seconds": 68.81,
+     "place": "8",
+     "points": 483
     },
     {
      "date": "2026-11-28",
@@ -1372410,13 +1370616,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:48",
-     "heat": "10",
-     "lane": "1",
-     "seedStr": "01:11.72",
-     "seedSeconds": 71.72
+     "timeStr": "01:12.33",
+     "seconds": 72.33,
+     "place": "9",
+     "points": 442
     }
-   ]
+   ],
+   "future": []
   },
   "2014|גוטפריד·חנה·נוי": {
    "id": "2014|גוטפריד·חנה·נוי",
@@ -1372997,9 +1371203,7 @@ window.SWIM_DATA = {
      "seconds": 168.29,
      "place": "33",
      "points": 345
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1373008,11 +1371212,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "10:16",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:22.47",
-     "seedSeconds": 82.47
+     "timeStr": "01:20.15",
+     "seconds": 80.15,
+     "place": "53",
+     "points": 306
     },
     {
      "date": "2026-11-28",
@@ -1373022,13 +1371225,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:49.67",
-     "seedSeconds": 169.67
+     "timeStr": "02:36.14 NMin",
+     "seconds": null,
+     "place": "49",
+     "points": 352
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גרינברג·שקד": {
    "id": "2013|גרינברג·שקד",
@@ -1373557,9 +1371760,7 @@ window.SWIM_DATA = {
      "seconds": 39.0,
      "place": "59",
      "points": 270
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1373568,13 +1371769,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "10:16",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:23.30",
-     "seedSeconds": 83.3
+     "timeStr": "01:19.03",
+     "seconds": 79.03,
+     "place": "49",
+     "points": 319
     }
-   ]
+   ],
+   "future": []
   },
   "2015|סופי·רייטר": {
    "id": "2015|סופי·רייטר",
@@ -1376673,22 +1374874,6 @@ window.SWIM_DATA = {
      "seconds": 31.38,
      "place": "12",
      "points": 349
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "09:37",
-     "heat": "11",
-     "lane": "5",
-     "seedStr": "00:27.39",
-     "seedSeconds": 27.39
     },
     {
      "date": "2026-11-28",
@@ -1376698,13 +1374883,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:41",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:16.39",
-     "seedSeconds": 76.39
+     "timeStr": "01:06.78",
+     "seconds": 66.78,
+     "place": "14",
+     "points": 379
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:27.41",
+     "seconds": 27.41,
+     "place": "25",
+     "points": 382
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דוד·סיריס": {
    "id": "2014|דוד·סיריס",
@@ -1379874,22 +1378072,6 @@ window.SWIM_DATA = {
      "seconds": 36.16,
      "place": "66",
      "points": 290
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -1379899,13 +1378081,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "17:40",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:29.76",
-     "seedSeconds": 89.76
+     "timeStr": "01:28.56",
+     "seconds": 88.56,
+     "place": "35",
+     "points": 349
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "03:07.87 NMin",
+     "seconds": null,
+     "place": "13",
+     "points": 256
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אייב·איריס·מקליס": {
    "id": "2015|אייב·איריס·מקליס",
@@ -1385202,22 +1383397,6 @@ window.SWIM_DATA = {
      "seconds": 28.64,
      "place": "14",
      "points": 412
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "11:33",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "02:33.61",
-     "seedSeconds": 153.61
     },
     {
      "date": "2026-11-28",
@@ -1385227,13 +1383406,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "18:51",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "02:17.03",
-     "seedSeconds": 137.03
+     "timeStr": "02:06.36",
+     "seconds": 126.36,
+     "place": "13",
+     "points": 475
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "02:15.47",
+     "seconds": 135.47,
+     "place": "2",
+     "points": 490
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אבישג·בר": {
    "id": "2013|אבישג·בר",
@@ -1388437,9 +1386629,7 @@ window.SWIM_DATA = {
      "seconds": 35.0,
      "place": "22",
      "points": 374
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1388448,13 +1386638,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי ירושלים",
-     "startTime": "09:43",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:30.64",
-     "seedSeconds": 30.64
+     "timeStr": "00:30.98",
+     "seconds": 30.98,
+     "place": "53",
+     "points": 400
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אבו·אברהים·חאמד": {
    "id": "2012|אבו·אברהים·חאמד",
@@ -1420203,22 +1418393,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "72",
      "points": 258
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "03:24.43",
-     "seedSeconds": 204.43
     },
     {
      "date": "2026-11-28",
@@ -1420228,13 +1418402,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "16:32",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:26.94",
-     "seedSeconds": 86.94
+     "timeStr": "01:26.04 NMin",
+     "seconds": null,
+     "place": "67",
+     "points": 262
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "DQ / SW 8.5",
+     "seconds": null,
+     "place": "14",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אסלר·יהלי": {
    "id": "2015|אסלר·יהלי",
@@ -1426845,9 +1425032,7 @@ window.SWIM_DATA = {
      "seconds": 41.41,
      "place": "69",
      "points": 226
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1426856,13 +1425041,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:00",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "00:46.59",
-     "seedSeconds": 46.59
+     "timeStr": "00:36.61 NMin",
+     "seconds": null,
+     "place": "119",
+     "points": 242
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אמילי·בוגדנובה·מראני": {
    "id": "2012|אמילי·בוגדנובה·מראני",
@@ -1427586,9 +1425771,7 @@ window.SWIM_DATA = {
      "seconds": 31.77,
      "place": "15",
      "points": 427
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1427597,13 +1425780,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:26",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "01:15.35",
-     "seedSeconds": 75.35
+     "timeStr": "01:17.56",
+     "seconds": 77.56,
+     "place": "40",
+     "points": 337
     }
-   ]
+   ],
+   "future": []
   },
   "2015|קובלסקי·רון": {
    "id": "2015|קובלסקי·רון",
@@ -1428158,22 +1426341,6 @@ window.SWIM_DATA = {
      "seconds": 33.26,
      "place": "61",
      "points": 263
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:25",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "00:33.30",
-     "seedSeconds": 33.3
     },
     {
      "date": "2026-11-28",
@@ -1428183,13 +1426350,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:38",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:17.76",
-     "seedSeconds": 77.76
+     "timeStr": "01:15.30",
+     "seconds": 75.3,
+     "place": "47",
+     "points": 264
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:31.68",
+     "seconds": 31.68,
+     "place": "85",
+     "points": 247
     }
-   ]
+   ],
+   "future": []
   },
   "2015|גבריאל·נועם·שמעון": {
    "id": "2015|גבריאל·נועם·שמעון",
@@ -1429119,9 +1427299,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "79",
      "points": 185
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1429130,13 +1427308,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:24",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:34.68",
-     "seedSeconds": 34.68
+     "timeStr": "00:33.80 NMin",
+     "seconds": null,
+     "place": "96",
+     "points": 204
     }
-   ]
+   ],
+   "future": []
   },
   "2015|בן·גפן·לולו": {
    "id": "2015|בן·גפן·לולו",
@@ -1432653,9 +1430831,7 @@ window.SWIM_DATA = {
      "seconds": 154.43,
      "place": "2",
      "points": 471
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1432664,11 +1430840,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:43",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:14.46",
-     "seedSeconds": 74.46
+     "timeStr": "DQ / SW 4.4",
+     "seconds": null,
+     "place": "57",
+     "points": 0
     },
     {
      "date": "2026-11-28",
@@ -1432678,13 +1430853,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:54",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:21.25",
-     "seedSeconds": 81.25
+     "timeStr": "01:12.34",
+     "seconds": 72.34,
+     "place": "5",
+     "points": 446
     }
-   ]
+   ],
+   "future": []
   },
   "2013|טאובין·מישל": {
    "id": "2013|טאובין·מישל",
@@ -1452589,9 +1450764,7 @@ window.SWIM_DATA = {
      "seconds": 158.65,
      "place": "31",
      "points": 434
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1452600,13 +1450773,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:10",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:09.25",
-     "seedSeconds": 69.25
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "43",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2004|ברגוצה·סרגיי": {
    "id": "2004|ברגוצה·סרגיי",
@@ -1457727,9 +1455900,7 @@ window.SWIM_DATA = {
      "seconds": 30.24,
      "place": "34",
      "points": 350
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1457738,13 +1455909,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:14",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:09.56",
-     "seedSeconds": 69.56
+     "timeStr": "01:10.27 NMin",
+     "seconds": null,
+     "place": "71",
+     "points": 344
     }
-   ]
+   ],
+   "future": []
   },
   "1982|גבע·ערן": {
    "id": "1982|גבע·ערן",
@@ -1460165,36 +1458336,6 @@ window.SWIM_DATA = {
      "seconds": 36.27,
      "place": "67",
      "points": 287
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:00",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "00:38.76",
-     "seedSeconds": 38.76
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "16:38",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:21.52",
-     "seedSeconds": 81.52
     },
     {
      "date": "2026-11-28",
@@ -1460204,13 +1458345,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:36",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:35.05",
-     "seedSeconds": 95.05
+     "timeStr": "01:34.95",
+     "seconds": 94.95,
+     "place": "49",
+     "points": 283
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "01:20.97",
+     "seconds": 80.97,
+     "place": "55",
+     "points": 315
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:33.29",
+     "seconds": 33.29,
+     "place": "98",
+     "points": 322
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אפק·כהן": {
    "id": "2012|אפק·כהן",
@@ -1464689,22 +1462856,6 @@ window.SWIM_DATA = {
      "seconds": 72.33,
      "place": "85",
      "points": 335
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:09",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "00:32.27",
-     "seedSeconds": 32.27
     },
     {
      "date": "2026-11-28",
@@ -1464714,13 +1462865,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:20",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:33.47",
-     "seedSeconds": 153.47
+     "timeStr": "02:33.24 NMin",
+     "seconds": null,
+     "place": "44",
+     "points": 373
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:32.36",
+     "seconds": 32.36,
+     "place": "83",
+     "points": 351
     }
-   ]
+   ],
+   "future": []
   },
   "2014|מישלובסקי·שרון": {
    "id": "2014|מישלובסקי·שרון",
@@ -1465347,9 +1463511,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "68",
      "points": 160
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1465358,13 +1463520,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:22",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "00:44.28",
-     "seedSeconds": 44.28
+     "timeStr": "00:34.69 NMin",
+     "seconds": null,
+     "place": "98",
+     "points": 188
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בן·משה·עידן": {
    "id": "2014|בן·משה·עידן",
@@ -1480115,22 +1478277,6 @@ window.SWIM_DATA = {
      "seconds": 29.27,
      "place": "2",
      "points": 547
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:21",
-     "heat": "15",
-     "lane": "2",
-     "seedStr": "00:27.84",
-     "seedSeconds": 27.84
     },
     {
      "date": "2026-11-28",
@@ -1480140,13 +1478286,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:31",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "01:07.70",
-     "seedSeconds": 67.7
+     "timeStr": "01:07.22",
+     "seconds": 67.22,
+     "place": "4",
+     "points": 519
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:27.60",
+     "seconds": 27.6,
+     "place": "5",
+     "points": 565
     }
-   ]
+   ],
+   "future": []
   },
   "2013|לבד·קורל": {
    "id": "2013|לבד·קורל",
@@ -1481421,22 +1479580,6 @@ window.SWIM_DATA = {
      "seconds": 174.22,
      "place": "9",
      "points": 340
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:04",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "00:33.56",
-     "seedSeconds": 33.56
     },
     {
      "date": "2026-11-28",
@@ -1481446,13 +1479589,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "10:11",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:21.79",
+     "seconds": 81.79,
+     "place": "57",
+     "points": 288
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:32.30",
+     "seconds": 32.3,
+     "place": "82",
+     "points": 353
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אהרון·דניאל": {
    "id": "2013|אהרון·דניאל",
@@ -1495863,22 +1494019,6 @@ window.SWIM_DATA = {
      "seconds": 35.82,
      "place": "32",
      "points": 349
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:10",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "00:31.90",
-     "seedSeconds": 31.9
     },
     {
      "date": "2026-11-28",
@@ -1495888,11 +1494028,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "10:21",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:19.82",
-     "seedSeconds": 79.82
+     "timeStr": "01:15.70",
+     "seconds": 75.7,
+     "place": "28",
+     "points": 363
     },
     {
      "date": "2026-11-28",
@@ -1495902,13 +1494041,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "16:36",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:23.83",
-     "seedSeconds": 83.83
+     "timeStr": "01:22.51",
+     "seconds": 82.51,
+     "place": "60",
+     "points": 297
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:31.94",
+     "seconds": 31.94,
+     "place": "74",
+     "points": 365
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יובל·מזרחי": {
    "id": "2013|יובל·מזרחי",
@@ -1501030,9 +1499182,7 @@ window.SWIM_DATA = {
      "seconds": 32.36,
      "place": "56",
      "points": 285
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1501041,11 +1499191,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:21.26",
-     "seedSeconds": 81.26
+     "timeStr": "01:13.93",
+     "seconds": 73.93,
+     "place": "42",
+     "points": 279
     },
     {
      "date": "2026-11-28",
@@ -1501055,13 +1499204,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "17:52",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:23.45",
-     "seedSeconds": 83.45
+     "timeStr": "01:18.80",
+     "seconds": 78.8,
+     "place": "20",
+     "points": 345
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דאווד·עלי·ריאד": {
    "id": "2012|דאווד·עלי·ריאד",
@@ -1501509,22 +1499658,6 @@ window.SWIM_DATA = {
      "seconds": 60.95,
      "place": "39",
      "points": 398
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל קרית טבעון",
-     "startTime": "09:39",
-     "heat": "12",
-     "lane": "3",
-     "seedStr": "00:26.34",
-     "seedSeconds": 26.34
     },
     {
      "date": "2026-11-28",
@@ -1501534,13 +1499667,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "17:54",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:20.27",
-     "seedSeconds": 80.27
+     "timeStr": "01:17.91",
+     "seconds": 77.91,
+     "place": "17",
+     "points": 357
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל קרית טבעון",
+     "timeStr": "00:26.46",
+     "seconds": 26.46,
+     "place": "17",
+     "points": 425
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אחמד·סאלח·סייד": {
    "id": "2011|אחמד·סאלח·סייד",
@@ -1502407,22 +1500553,6 @@ window.SWIM_DATA = {
      "seconds": 28.01,
      "place": "53",
      "points": 440
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל לב הגליל סחנין",
-     "startTime": "10:05",
-     "heat": "13",
-     "lane": "3",
-     "seedStr": "00:25.18",
-     "seedSeconds": 25.18
     },
     {
      "date": "2026-11-28",
@@ -1502432,13 +1500562,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "18:10",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:07.60",
-     "seedSeconds": 67.6
+     "timeStr": "01:06.54",
+     "seconds": 66.54,
+     "place": "12",
+     "points": 573
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל לב הגליל סחנין",
+     "timeStr": "00:25.52",
+     "seconds": 25.52,
+     "place": "54",
+     "points": 474
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ניסן·עידו": {
    "id": "2011|ניסן·עידו",
@@ -1503162,22 +1501305,6 @@ window.SWIM_DATA = {
      "seconds": 150.8,
      "place": "21",
      "points": 505
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל קרית אתא",
-     "startTime": "09:59",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "00:27.00",
-     "seedSeconds": 27.0
     },
     {
      "date": "2026-11-28",
@@ -1503187,13 +1501314,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית אתא",
-     "startTime": "18:08",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:10.58",
-     "seedSeconds": 70.58
+     "timeStr": "01:09.67",
+     "seconds": 69.67,
+     "place": "20",
+     "points": 499
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל קרית אתא",
+     "timeStr": "00:27.01",
+     "seconds": 27.01,
+     "place": "94",
+     "points": 399
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלמאלכ·דהאמשה·עבד": {
    "id": "2011|אלמאלכ·דהאמשה·עבד",
@@ -1504431,9 +1502571,7 @@ window.SWIM_DATA = {
      "seconds": 157.46,
      "place": "17",
      "points": 421
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1504442,11 +1502580,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "10:23",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:18.80",
-     "seedSeconds": 78.8
+     "timeStr": "01:14.44",
+     "seconds": 74.44,
+     "place": "25",
+     "points": 382
     },
     {
      "date": "2026-11-28",
@@ -1504456,13 +1502593,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "16:36",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:22.64",
-     "seedSeconds": 82.64
+     "timeStr": "01:15.50",
+     "seconds": 75.5,
+     "place": "21",
+     "points": 388
     }
-   ]
+   ],
+   "future": []
   },
   "2013|שוחט·שני": {
    "id": "2013|שוחט·שני",
@@ -1506374,9 +1504511,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "53",
      "points": 236
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1506385,13 +1504520,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "09:04",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "00:33.69",
-     "seedSeconds": 33.69
+     "timeStr": "00:34.17",
+     "seconds": 34.17,
+     "place": "107",
+     "points": 298
     }
-   ]
+   ],
+   "future": []
   },
   "2013|דמבינסקי·עומר": {
    "id": "2013|דמבינסקי·עומר",
@@ -1507971,9 +1506106,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "41",
      "points": 268
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1507982,13 +1506115,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי כוכב יאיר - צור יגאל",
-     "startTime": "10:33",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:17.89 NMin",
+     "seconds": null,
+     "place": "53",
+     "points": 238
     }
-   ]
+   ],
+   "future": []
   },
   "2013|געש·יור": {
    "id": "2013|געש·יור",
@@ -1509101,9 +1507234,7 @@ window.SWIM_DATA = {
      "seconds": 30.67,
      "place": "33",
      "points": 335
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1509112,13 +1507243,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל קרית טבעון",
-     "startTime": "09:27",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "00:32.21",
-     "seedSeconds": 32.21
+     "timeStr": "00:28.24",
+     "seconds": 28.24,
+     "place": "34",
+     "points": 349
     }
-   ]
+   ],
+   "future": []
   },
   "2012|טלי·מיכאל": {
    "id": "2012|טלי·מיכאל",
@@ -1509895,22 +1508026,6 @@ window.SWIM_DATA = {
      "seconds": 148.76,
      "place": "7",
      "points": 499
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:21",
-     "heat": "15",
-     "lane": "8",
-     "seedStr": "00:28.22",
-     "seedSeconds": 28.22
     },
     {
      "date": "2026-11-28",
@@ -1509920,11 +1508035,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "10:31",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "01:09.65",
-     "seedSeconds": 69.65
+     "timeStr": "01:08.52",
+     "seconds": 68.52,
+     "place": "6",
+     "points": 490
     },
     {
      "date": "2026-11-28",
@@ -1509934,13 +1508048,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "18:30",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "02:22.89",
-     "seedSeconds": 142.89
+     "timeStr": "02:17.48",
+     "seconds": 137.48,
+     "place": "12",
+     "points": 516
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:28.04",
+     "seconds": 28.04,
+     "place": "8",
+     "points": 539
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ניסאן·רבאח": {
    "id": "2012|ניסאן·רבאח",
@@ -1510585,22 +1508712,6 @@ window.SWIM_DATA = {
      "seconds": 149.4,
      "place": "22",
      "points": 353
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "אלומה עירוני הוד השרון",
-     "startTime": "09:33",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "00:29.42",
-     "seedSeconds": 29.42
     },
     {
      "date": "2026-11-28",
@@ -1510610,13 +1508721,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "10:46",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:10.02",
-     "seedSeconds": 70.02
+     "timeStr": "01:10.60",
+     "seconds": 70.6,
+     "place": "27",
+     "points": 320
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "אלומה עירוני הוד השרון",
+     "timeStr": "00:29.09",
+     "seconds": 29.09,
+     "place": "54",
+     "points": 320
     }
-   ]
+   ],
+   "future": []
   },
   "2012|טל·מילר": {
    "id": "2012|טל·מילר",
@@ -1511094,9 +1509218,7 @@ window.SWIM_DATA = {
      "seconds": 31.01,
      "place": "38",
      "points": 324
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1511105,11 +1509227,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "16:58",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:10.19",
-     "seedSeconds": 70.19
+     "timeStr": "01:09.83",
+     "seconds": 69.83,
+     "place": "17",
+     "points": 351
     },
     {
      "date": "2026-11-28",
@@ -1511119,13 +1509240,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "18:41",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "02:31.23",
-     "seedSeconds": 151.23
+     "timeStr": "02:12.33",
+     "seconds": 132.33,
+     "place": "25",
+     "points": 413
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מרג'יה·קרלוס": {
    "id": "2012|מרג'יה·קרלוס",
@@ -1511991,22 +1510112,6 @@ window.SWIM_DATA = {
      "seconds": 133.11,
      "place": "22",
      "points": 499
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "10:03",
-     "heat": "11",
-     "lane": "3",
-     "seedStr": "00:25.91",
-     "seedSeconds": 25.91
     },
     {
      "date": "2026-11-28",
@@ -1512016,11 +1510121,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:09",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:03.21",
-     "seedSeconds": 63.21
+     "timeStr": "01:01.51",
+     "seconds": 61.51,
+     "place": "31",
+     "points": 485
     },
     {
      "date": "2026-11-28",
@@ -1512030,11 +1510134,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:16",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:08.98",
-     "seedSeconds": 68.98
+     "timeStr": "01:03.66",
+     "seconds": 63.66,
+     "place": "33",
+     "points": 463
     },
     {
      "date": "2026-11-28",
@@ -1512044,13 +1510147,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "19:32",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "02:02.10",
-     "seedSeconds": 122.1
+     "timeStr": "02:02.70",
+     "seconds": 122.7,
+     "place": "52",
+     "points": 519
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "00:25.76",
+     "seconds": 25.76,
+     "place": "62",
+     "points": 461
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יהונתן·נהרי": {
    "id": "2013|יהונתן·נהרי",
@@ -1515472,9 +1513588,7 @@ window.SWIM_DATA = {
      "seconds": 33.07,
      "place": "60",
      "points": 267
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1515483,11 +1513597,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:46",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:11.35",
-     "seedSeconds": 71.35
+     "timeStr": "01:10.32",
+     "seconds": 70.32,
+     "place": "26",
+     "points": 324
     },
     {
      "date": "2026-11-28",
@@ -1515497,13 +1513610,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "18:51",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "02:17.06",
-     "seedSeconds": 137.06
+     "timeStr": "02:15.57",
+     "seconds": 135.57,
+     "place": "33",
+     "points": 384
     }
-   ]
+   ],
+   "future": []
   },
   "2013|בארי·צ'מני": {
    "id": "2013|בארי·צ'מני",
@@ -1517183,9 +1515296,7 @@ window.SWIM_DATA = {
      "seconds": 38.56,
      "place": "61",
      "points": 188
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1517194,13 +1515305,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:24",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:34.43",
-     "seedSeconds": 34.43
+     "timeStr": "00:34.87 NMin",
+     "seconds": null,
+     "place": "100",
+     "points": 185
     }
-   ]
+   ],
+   "future": []
   },
   "2013|חאמד·שמס": {
    "id": "2013|חאמד·שמס",
@@ -1518213,22 +1516324,6 @@ window.SWIM_DATA = {
      "seconds": 29.02,
      "place": "19",
      "points": 396
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "11:37",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "02:25.10",
-     "seedSeconds": 145.1
     },
     {
      "date": "2026-11-28",
@@ -1518238,11 +1516333,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "16:56",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:10.82",
-     "seedSeconds": 70.82
+     "timeStr": "01:07.36",
+     "seconds": 67.36,
+     "place": "12",
+     "points": 391
     },
     {
      "date": "2026-11-28",
@@ -1518252,13 +1516346,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "18:51",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "02:17.19",
-     "seedSeconds": 137.19
+     "timeStr": "02:09.74",
+     "seconds": 129.74,
+     "place": "19",
+     "points": 439
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "02:20.68",
+     "seconds": 140.68,
+     "place": "4",
+     "points": 438
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אברזון·איתמר": {
    "id": "2012|אברזון·איתמר",
@@ -1519623,9 +1517730,7 @@ window.SWIM_DATA = {
      "seconds": 32.7,
      "place": "27",
      "points": 392
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1519634,13 +1517739,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "09:15",
-     "heat": "11",
-     "lane": "6",
-     "seedStr": "00:30.27",
-     "seedSeconds": 30.27
+     "timeStr": "00:29.90",
+     "seconds": 29.9,
+     "place": "34",
+     "points": 445
     }
-   ]
+   ],
+   "future": []
   },
   "2013|בן·רוני·שלוש": {
    "id": "2013|בן·רוני·שלוש",
@@ -1519936,22 +1518041,6 @@ window.SWIM_DATA = {
      "seconds": 36.09,
      "place": "6",
      "points": 291
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:01",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "00:35.80",
-     "seedSeconds": 35.8
     },
     {
      "date": "2026-11-28",
@@ -1519961,13 +1518050,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:36",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:23.00",
-     "seedSeconds": 83.0
+     "timeStr": "01:26.34 NMin",
+     "seconds": null,
+     "place": "68",
+     "points": 260
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:35.11 NMin",
+     "seconds": null,
+     "place": "117",
+     "points": 274
     }
-   ]
+   ],
+   "future": []
   },
   "2013|דביז'ה·זיו·ירון": {
    "id": "2013|דביז'ה·זיו·ירון",
@@ -1521015,22 +1519117,6 @@ window.SWIM_DATA = {
      "seconds": 31.44,
      "place": "9",
      "points": 311
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:31",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "00:29.48",
-     "seedSeconds": 29.48
     },
     {
      "date": "2026-11-28",
@@ -1521040,13 +1519126,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:56",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:12.07",
-     "seedSeconds": 72.07
+     "timeStr": "01:13.49",
+     "seconds": 73.49,
+     "place": "35",
+     "points": 301
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:29.23",
+     "seconds": 29.23,
+     "place": "58",
+     "points": 315
     }
-   ]
+   ],
+   "future": []
   },
   "2011|טוב·נמרוד·סימן": {
    "id": "2011|טוב·נמרוד·סימן",
@@ -1523649,9 +1521748,7 @@ window.SWIM_DATA = {
      "seconds": 35.97,
      "place": "47",
      "points": 232
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1523660,11 +1521757,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל באר שבע",
-     "startTime": "10:38",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:17.49",
-     "seedSeconds": 77.49
+     "timeStr": "01:16.46",
+     "seconds": 76.46,
+     "place": "50",
+     "points": 252
     },
     {
      "date": "2026-11-28",
@@ -1523674,13 +1521770,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל באר שבע",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:16.66",
-     "seedSeconds": 76.66
+     "timeStr": "01:18.38 NMin",
+     "seconds": null,
+     "place": "42",
+     "points": 248
     }
-   ]
+   ],
+   "future": []
   },
   "2013|עמית·שרשוב": {
    "id": "2013|עמית·שרשוב",
@@ -1526464,9 +1524560,7 @@ window.SWIM_DATA = {
      "seconds": 133.76,
      "place": "4",
      "points": 492
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1526475,11 +1524569,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "10:50",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "01:04.00",
-     "seedSeconds": 64.0
+     "timeStr": "01:02.38",
+     "seconds": 62.38,
+     "place": "7",
+     "points": 465
     },
     {
      "date": "2026-11-28",
@@ -1526489,13 +1524582,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "18:58",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "02:05.52",
-     "seedSeconds": 125.52
+     "timeStr": "02:00.85",
+     "seconds": 120.85,
+     "place": "2",
+     "points": 543
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתן·צ'רדמן": {
    "id": "2012|איתן·צ'רדמן",
@@ -1528785,22 +1526878,6 @@ window.SWIM_DATA = {
      "seconds": 28.13,
      "place": "57",
      "points": 435
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "10:00",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "00:26.50",
-     "seedSeconds": 26.5
     },
     {
      "date": "2026-11-28",
@@ -1528810,13 +1526887,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "19:17",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "02:17.16",
-     "seedSeconds": 137.16
+     "timeStr": "02:09.33 NMin",
+     "seconds": null,
+     "place": "71",
+     "points": 443
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:26.84",
+     "seconds": 26.84,
+     "place": "91",
+     "points": 407
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אבאהרי·נאזר": {
    "id": "2011|אבאהרי·נאזר",
@@ -1529165,9 +1527255,7 @@ window.SWIM_DATA = {
      "seconds": 59.41,
      "place": "107",
      "points": 429
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1529176,13 +1527264,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "19:17",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "02:27.79",
-     "seedSeconds": 147.79
+     "timeStr": "02:11.02 NMin",
+     "seconds": null,
+     "place": "74",
+     "points": 426
     }
-   ]
+   ],
+   "future": []
   },
   "2012|הילה·סידיס": {
    "id": "2012|הילה·סידיס",
@@ -1539840,9 +1537928,7 @@ window.SWIM_DATA = {
      "seconds": 29.44,
      "place": "85",
      "points": 379
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1539851,13 +1537937,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל קרית אתא",
-     "startTime": "09:57",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "00:27.62",
-     "seedSeconds": 27.62
+     "timeStr": "00:27.74",
+     "seconds": 27.74,
+     "place": "110",
+     "points": 369
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ברוכיאל·רעות·שפנייר": {
    "id": "2013|ברוכיאל·רעות·שפנייר",
@@ -1549726,9 +1547812,7 @@ window.SWIM_DATA = {
      "seconds": 182.53,
      "place": "24",
      "points": 382
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1549737,13 +1547821,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:38",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:30.81",
-     "seedSeconds": 90.81
+     "timeStr": "01:28.13",
+     "seconds": 88.13,
+     "place": "34",
+     "points": 354
     }
-   ]
+   ],
+   "future": []
   },
   "2015|רומי·רזניק": {
    "id": "2015|רומי·רזניק",
@@ -1551435,9 +1549519,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "78",
      "points": 193
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1551446,13 +1549528,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:24",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "00:35.08",
-     "seedSeconds": 35.08
+     "timeStr": "00:33.42 NMin",
+     "seconds": null,
+     "place": "93",
+     "points": 211
     }
-   ]
+   ],
+   "future": []
   },
   "2015|גוד·מוחמד·נגידאת": {
    "id": "2015|גוד·מוחמד·נגידאת",
@@ -1560385,9 +1558467,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "83",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1560396,13 +1558476,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "09:22",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:36.12",
-     "seedSeconds": 36.12
+     "timeStr": "00:35.00 NMin",
+     "seconds": null,
+     "place": "101",
+     "points": 183
     }
-   ]
+   ],
+   "future": []
   },
   "2014|עלי·עמארנה": {
    "id": "2014|עלי·עמארנה",
@@ -1566966,22 +1565046,6 @@ window.SWIM_DATA = {
      "seconds": 31.09,
      "place": "42",
      "points": 322
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "09:30",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "00:30.93",
-     "seedSeconds": 30.93
     },
     {
      "date": "2026-11-28",
@@ -1566991,13 +1565055,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "01:19.37",
-     "seedSeconds": 79.37
+     "timeStr": "01:11.37",
+     "seconds": 71.37,
+     "place": "24",
+     "points": 329
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "00:28.39",
+     "seconds": 28.39,
+     "place": "40",
+     "points": 344
     }
-   ]
+   ],
+   "future": []
   },
   "2015|איוונובה·אלכסנדרה": {
    "id": "2015|איוונובה·אלכסנדרה",
@@ -1571206,22 +1569283,6 @@ window.SWIM_DATA = {
      "seconds": 160.06,
      "place": "20",
      "points": 401
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי תל אביב",
-     "startTime": "09:12",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "00:31.14",
-     "seedSeconds": 31.14
     },
     {
      "date": "2026-11-28",
@@ -1571231,11 +1569292,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "10:23",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:18.17",
-     "seedSeconds": 78.17
+     "timeStr": "01:14.34",
+     "seconds": 74.34,
+     "place": "24",
+     "points": 383
     },
     {
      "date": "2026-11-28",
@@ -1571245,13 +1569305,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:38",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:31.71",
-     "seedSeconds": 91.71
+     "timeStr": "01:30.29",
+     "seconds": 90.29,
+     "place": "41",
+     "points": 329
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "timeStr": "00:30.67",
+     "seconds": 30.67,
+     "place": "50",
+     "points": 412
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ליאל·פוחוביצקי": {
    "id": "2014|ליאל·פוחוביצקי",
@@ -1591614,9 +1589687,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "112",
      "points": 264
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1591625,13 +1589696,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "09:55",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "00:28.77",
-     "seedSeconds": 28.77
+     "timeStr": "00:28.24",
+     "seconds": 28.24,
+     "place": "117",
+     "points": 349
     }
-   ]
+   ],
+   "future": []
   },
   "2012|סשה·קודינוב": {
    "id": "2012|סשה·קודינוב",
@@ -1602374,22 +1600445,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "60",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "TLV SWIM",
-     "startTime": "09:54",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -1602399,13 +1600454,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "18:12",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:06.88",
-     "seedSeconds": 66.88
+     "timeStr": "01:04.74",
+     "seconds": 64.74,
+     "place": "9",
+     "points": 622
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "00:24.42",
+     "seconds": 24.42,
+     "place": "17",
+     "points": 541
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נועה·קליש": {
    "id": "2009|נועה·קליש",
@@ -1604267,22 +1602335,6 @@ window.SWIM_DATA = {
      "seconds": 32.75,
      "place": "36",
      "points": 390
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "11:40",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -1604292,13 +1602344,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "19:02",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:27.59 NMin",
+     "seconds": null,
+     "place": "37",
+     "points": 417
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "02:57.35 NMin",
+     "seconds": null,
+     "place": "16",
+     "points": 304
     }
-   ]
+   ],
+   "future": []
   },
   "2011|גוטמן·זהר": {
    "id": "2011|גוטמן·זהר",
@@ -1604930,22 +1602995,6 @@ window.SWIM_DATA = {
      "seconds": 27.51,
      "place": "39",
      "points": 465
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "11:51",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -1604955,13 +1603004,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "19:20",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:09.60",
-     "seedSeconds": 129.6
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "75",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "02:45.28 NMin",
+     "seconds": null,
+     "place": "33",
+     "points": 270
     }
-   ]
+   ],
+   "future": []
   },
   "2009|סטמבולסקי·קרן": {
    "id": "2009|סטמבולסקי·קרן",
@@ -1618539,22 +1616601,6 @@ window.SWIM_DATA = {
      "seconds": 70.82,
      "place": "7",
      "points": 305
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "09:58",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:27.00",
-     "seedSeconds": 27.0
     },
     {
      "date": "2026-11-28",
@@ -1618564,13 +1616610,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:04",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:17.95",
-     "seedSeconds": 77.95
+     "timeStr": "01:17.28",
+     "seconds": 77.28,
+     "place": "40",
+     "points": 366
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:27.02",
+     "seconds": 27.02,
+     "place": "95",
+     "points": 399
     }
-   ]
+   ],
+   "future": []
   },
   "2014|מעיין·צ'רדמן": {
    "id": "2014|מעיין·צ'רדמן",
@@ -1619448,9 +1617507,7 @@ window.SWIM_DATA = {
      "seconds": 35.88,
      "place": "45",
      "points": 233
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1619459,13 +1617516,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "09:25",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "00:34.21",
-     "seedSeconds": 34.21
+     "timeStr": "00:31.69",
+     "seconds": 31.69,
+     "place": "86",
+     "points": 247
     }
-   ]
+   ],
+   "future": []
   },
   "2014|יונתן·ינאי": {
    "id": "2014|יונתן·ינאי",
@@ -1619889,22 +1617946,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "70",
      "points": 270
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל באר טוביה",
-     "startTime": "09:06",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "00:33.33",
-     "seedSeconds": 33.33
     },
     {
      "date": "2026-11-28",
@@ -1619914,13 +1617955,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל באר טוביה",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "03:28.32",
-     "seedSeconds": 208.32
+     "timeStr": "02:39.36 NMin",
+     "seconds": null,
+     "place": "50",
+     "points": 331
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל באר טוביה",
+     "timeStr": "00:32.75",
+     "seconds": 32.75,
+     "place": "89",
+     "points": 338
     }
-   ]
+   ],
+   "future": []
   },
   "2016|בן·הרוש·עדן": {
    "id": "2016|בן·הרוש·עדן",
@@ -1631730,9 +1629784,7 @@ window.SWIM_DATA = {
      "seconds": 68.45,
      "place": "57",
      "points": 395
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1631741,13 +1629793,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "09:00",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:36.00",
-     "seedSeconds": 36.0
+     "timeStr": "00:31.24",
+     "seconds": 31.24,
+     "place": "62",
+     "points": 390
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אייזיק·אריאל": {
    "id": "2012|אייזיק·אריאל",
@@ -1638160,9 +1636212,7 @@ window.SWIM_DATA = {
      "seconds": 32.21,
      "place": "31",
      "points": 410
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1638171,13 +1636221,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "09:46",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "00:29.65",
-     "seedSeconds": 29.65
+     "timeStr": "00:28.89",
+     "seconds": 28.89,
+     "place": "24",
+     "points": 493
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בארי·רייכל": {
    "id": "2014|בארי·רייכל",
@@ -1642911,22 +1640961,6 @@ window.SWIM_DATA = {
      "seconds": 65.38,
      "place": "73",
      "points": 322
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל לב הגליל סחנין",
-     "startTime": "09:36",
-     "heat": "10",
-     "lane": "7",
-     "seedStr": "00:28.26",
-     "seedSeconds": 28.26
     },
     {
      "date": "2026-11-28",
@@ -1642936,13 +1640970,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "17:50",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:27.74",
-     "seedSeconds": 87.74
+     "timeStr": "01:26.67 NMin",
+     "seconds": null,
+     "place": "32",
+     "points": 259
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל לב הגליל סחנין",
+     "timeStr": "00:28.28",
+     "seconds": 28.28,
+     "place": "36",
+     "points": 348
     }
-   ]
+   ],
+   "future": []
   },
   "2012|עילי·קלובץ'": {
    "id": "2012|עילי·קלובץ'",
@@ -1644669,9 +1642716,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "77",
      "points": 226
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1644680,13 +1642725,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "אלומה עירוני הוד השרון",
-     "startTime": "09:06",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "00:32.91",
-     "seedSeconds": 32.91
+     "timeStr": "00:32.25",
+     "seconds": 32.25,
+     "place": "80",
+     "points": 354
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אמיתי·גרינבאום·רום": {
    "id": "2013|אמיתי·גרינבאום·רום",
@@ -1645098,9 +1643143,7 @@ window.SWIM_DATA = {
      "seconds": 179.26,
      "place": "27",
      "points": 301
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1645109,13 +1643152,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל בית איל",
-     "startTime": "17:52",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:25.60",
-     "seedSeconds": 85.6
+     "timeStr": "01:23.67",
+     "seconds": 83.67,
+     "place": "27",
+     "points": 288
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איתן·אשוח": {
    "id": "2013|איתן·אשוח",
@@ -1649192,9 +1647235,7 @@ window.SWIM_DATA = {
      "seconds": 23.88,
      "place": "1",
      "points": 711
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1649203,13 +1647244,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "ירושלים רבתי",
-     "startTime": "11:17",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "00:52.40",
-     "seedSeconds": 52.4
+     "timeStr": "00:52.98",
+     "seconds": 52.98,
+     "place": "1",
+     "points": 759
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אביגדור·איתי": {
    "id": "2011|אביגדור·איתי",
@@ -1661185,9 +1659226,7 @@ window.SWIM_DATA = {
      "seconds": 187.52,
      "place": "14",
      "points": 272
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1661196,13 +1659235,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:11",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:26.01",
-     "seedSeconds": 86.01
+     "timeStr": "01:27.74 NMin",
+     "seconds": null,
+     "place": "64",
+     "points": 233
     }
-   ]
+   ],
+   "future": []
   },
   "2016|יאסמין·לואי·נעאמנה": {
    "id": "2016|יאסמין·לואי·נעאמנה",
@@ -1664484,22 +1662523,6 @@ window.SWIM_DATA = {
      "seconds": 35.24,
      "place": "26",
      "points": 366
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "הפועל פליפר חדרה",
-     "startTime": "09:12",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "00:31.23",
-     "seedSeconds": 31.23
     },
     {
      "date": "2026-11-28",
@@ -1664509,11 +1662532,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "10:16",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:22.27",
-     "seedSeconds": 82.27
+     "timeStr": "01:17.51",
+     "seconds": 77.51,
+     "place": "39",
+     "points": 338
     },
     {
      "date": "2026-11-28",
@@ -1664523,11 +1662545,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "16:30",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:35.03",
-     "seedSeconds": 95.03
+     "timeStr": "01:18.58",
+     "seconds": 78.58,
+     "place": "38",
+     "points": 344
     },
     {
      "date": "2026-11-28",
@@ -1664537,13 +1662558,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "18:23",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "02:32.61",
-     "seedSeconds": 152.61
+     "timeStr": "02:25.68",
+     "seconds": 145.68,
+     "place": "31",
+     "points": 434
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "הפועל פליפר חדרה",
+     "timeStr": "00:29.90",
+     "seconds": 29.9,
+     "place": "34",
+     "points": 445
     }
-   ]
+   ],
+   "future": []
   },
   "2016|ויקטוריה·זכרוב": {
    "id": "2016|ויקטוריה·זכרוב",
@@ -1688508,9 +1686542,7 @@ window.SWIM_DATA = {
      "seconds": 26.32,
      "place": "15",
      "points": 531
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1688519,13 +1686551,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:09",
-     "heat": "17",
-     "lane": "3",
-     "seedStr": "00:23.60",
-     "seedSeconds": 23.6
+     "timeStr": "00:23.42",
+     "seconds": 23.42,
+     "place": "5",
+     "points": 613
     }
-   ]
+   ],
+   "future": []
   },
   "2005|לונגו-קליבלנד·לוריין": {
    "id": "2005|לונגו-קליבלנד·לוריין",
@@ -1689558,22 +1687590,6 @@ window.SWIM_DATA = {
      "seconds": 30.73,
      "place": "10",
      "points": 271
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:30",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "00:30.63",
-     "seedSeconds": 30.63
     },
     {
      "date": "2026-11-28",
@@ -1689583,13 +1687599,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "18:41",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "02:37.88",
-     "seedSeconds": 157.88
+     "timeStr": "02:28.21 NMin",
+     "seconds": null,
+     "place": "44",
+     "points": 294
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:31.14",
+     "seconds": 31.14,
+     "place": "80",
+     "points": 260
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בשן·עידו": {
    "id": "2012|בשן·עידו",
@@ -1689962,22 +1687991,6 @@ window.SWIM_DATA = {
      "seconds": 36.1,
      "place": "9",
      "points": 330
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:34",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "00:28.81",
-     "seedSeconds": 28.81
     },
     {
      "date": "2026-11-28",
@@ -1689987,13 +1688000,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "17:50",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:31.20",
-     "seedSeconds": 91.2
+     "timeStr": "01:25.55 NMin",
+     "seconds": null,
+     "place": "29",
+     "points": 269
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:28.82",
+     "seconds": 28.82,
+     "place": "50",
+     "points": 329
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בן·זיורבין": {
    "id": "2012|בן·זיורבין",
@@ -1690676,22 +1688702,6 @@ window.SWIM_DATA = {
      "seconds": 169.69,
      "place": "18",
      "points": 355
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "100 מעורב אישי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:56",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:12.53",
-     "seedSeconds": 72.53
     },
     {
      "date": "2026-11-28",
@@ -1690701,13 +1688711,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:56",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:17.00",
-     "seedSeconds": 77.0
+     "timeStr": "01:16.44",
+     "seconds": 76.44,
+     "place": "13",
+     "points": 378
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "100 מעורב אישי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "01:11.81",
+     "seconds": 71.81,
+     "place": "27",
+     "points": 323
     }
-   ]
+   ],
+   "future": []
   },
   "2016|מילה·פלג": {
    "id": "2016|מילה·פלג",
@@ -1696075,9 +1694098,7 @@ window.SWIM_DATA = {
      "seconds": 33.33,
      "place": "26",
      "points": 291
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1696086,13 +1694107,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "10:41",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:15.07",
-     "seedSeconds": 75.07
+     "timeStr": "01:11.83",
+     "seconds": 71.83,
+     "place": "33",
+     "points": 304
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אליאור·צ'בוטר": {
    "id": "2016|אליאור·צ'בוטר",
@@ -1728015,22 +1726036,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "119",
      "points": 385
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "09:58",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "00:27.20",
-     "seedSeconds": 27.2
     },
     {
      "date": "2026-11-28",
@@ -1728040,11 +1726045,10 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:05",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:07.94",
-     "seedSeconds": 67.94
+     "timeStr": "01:09.26 NMin",
+     "seconds": null,
+     "place": "53",
+     "points": 339
     },
     {
      "date": "2026-11-28",
@@ -1728054,13 +1726058,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "17:12",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "01:18.16",
-     "seedSeconds": 78.16
+     "timeStr": "01:08.95",
+     "seconds": 68.95,
+     "place": "68",
+     "points": 365
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:27.32",
+     "seconds": 27.32,
+     "place": "101",
+     "points": 386
     }
-   ]
+   ],
+   "future": []
   },
   "2015|נוגה·קן": {
    "id": "2015|נוגה·קן",
@@ -1728524,9 +1726541,7 @@ window.SWIM_DATA = {
      "seconds": 38.42,
      "place": "56",
      "points": 283
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1728535,13 +1726550,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "09:00",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "00:36.63",
-     "seedSeconds": 36.63
+     "timeStr": "00:33.29",
+     "seconds": 33.29,
+     "place": "98",
+     "points": 322
     }
-   ]
+   ],
+   "future": []
   },
   "2016|זגדון·לילי": {
    "id": "2016|זגדון·לילי",
@@ -1766893,9 +1764908,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "99",
      "points": 223
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1766904,13 +1764917,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "09:01",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:35.41",
-     "seedSeconds": 35.41
+     "timeStr": "00:36.09 NMin",
+     "seconds": null,
+     "place": "118",
+     "points": 253
     }
-   ]
+   ],
+   "future": []
   },
   "2015|חוסיין·מוחמד": {
    "id": "2015|חוסיין·מוחמד",
@@ -1767280,22 +1765293,6 @@ window.SWIM_DATA = {
      "seconds": 39.4,
      "place": "9",
      "points": 224
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית אונו",
-     "startTime": "09:01",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:35.67",
-     "seedSeconds": 35.67
     },
     {
      "date": "2026-11-28",
@@ -1767305,13 +1765302,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:36",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:22.12",
-     "seedSeconds": 82.12
+     "timeStr": "01:28.79 NMin",
+     "seconds": null,
+     "place": "71",
+     "points": 239
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית אונו",
+     "timeStr": "00:34.89",
+     "seconds": 34.89,
+     "place": "115",
+     "points": 280
     }
-   ]
+   ],
+   "future": []
   },
   "2015|קירה·קלמנוביץ": {
    "id": "2015|קירה·קלמנוביץ",
@@ -1773713,9 +1771723,7 @@ window.SWIM_DATA = {
      "seconds": 31.13,
      "place": "49",
      "points": 358
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1773724,13 +1771732,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:02",
-     "heat": "10",
-     "lane": "2",
-     "seedStr": "00:26.20",
-     "seedSeconds": 26.2
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2011|בן·פישר": {
    "id": "2011|בן·פישר",
@@ -1774543,22 +1772551,6 @@ window.SWIM_DATA = {
      "seconds": 61.46,
      "place": "20",
      "points": 546
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מכבי וייסגל רחובות",
-     "startTime": "09:51",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "00:28.08",
-     "seedSeconds": 28.08
     },
     {
      "date": "2026-11-28",
@@ -1774568,13 +1772560,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:53",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:17.69",
-     "seedSeconds": 77.69
+     "timeStr": "01:12.09",
+     "seconds": 72.09,
+     "place": "25",
+     "points": 420
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מכבי וייסגל רחובות",
+     "timeStr": "00:28.52",
+     "seconds": 28.52,
+     "place": "18",
+     "points": 512
     }
-   ]
+   ],
+   "future": []
   },
   "2011|דייזי·מוש": {
    "id": "2011|דייזי·מוש",
@@ -1785708,9 +1783713,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "21",
      "points": 195
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1785719,13 +1783722,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "09:03",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "00:34.80",
-     "seedSeconds": 34.8
+     "timeStr": "00:34.33",
+     "seconds": 34.33,
+     "place": "109",
+     "points": 294
     }
-   ]
+   ],
+   "future": []
   },
   "2010|מירן·נבינצ'ני": {
    "id": "2010|מירן·נבינצ'ני",
@@ -1793977,9 +1791980,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "74",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1793988,13 +1791989,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל פליפר חדרה",
-     "startTime": "09:22",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "00:37.20",
-     "seedSeconds": 37.2
+     "timeStr": "00:36.81 NMin",
+     "seconds": null,
+     "place": "102",
+     "points": 158
     }
-   ]
+   ],
+   "future": []
   },
   "2016|מעיין·שגן": {
    "id": "2016|מעיין·שגן",
@@ -1798866,22 +1796867,6 @@ window.SWIM_DATA = {
      "seconds": 32.76,
      "place": "37",
      "points": 390
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל לב הגליל סחנין",
-     "startTime": "09:43",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:30.60",
-     "seedSeconds": 30.6
     },
     {
      "date": "2026-11-28",
@@ -1798891,13 +1796876,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל לב הגליל סחנין",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "01:19.91",
-     "seedSeconds": 79.91
+     "timeStr": "01:18.61",
+     "seconds": 78.61,
+     "place": "36",
+     "points": 344
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל לב הגליל סחנין",
+     "timeStr": "00:30.70",
+     "seconds": 30.7,
+     "place": "48",
+     "points": 411
     }
-   ]
+   ],
+   "future": []
   },
   "2006|קריטי·רום": {
    "id": "2006|קריטי·רום",
@@ -1799398,22 +1797396,6 @@ window.SWIM_DATA = {
      "seconds": 32.8,
      "place": "39",
      "points": 388
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "הפועל עמק חפר",
-     "startTime": "09:48",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "00:28.86",
-     "seedSeconds": 28.86
     },
     {
      "date": "2026-11-28",
@@ -1799423,11 +1797405,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "10:57",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:12.38",
-     "seedSeconds": 72.38
+     "timeStr": "01:11.73",
+     "seconds": 71.73,
+     "place": "23",
+     "points": 427
     },
     {
      "date": "2026-11-28",
@@ -1799437,13 +1797418,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "17:04",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:14.54",
-     "seedSeconds": 74.54
+     "timeStr": "01:13.54",
+     "seconds": 73.54,
+     "place": "21",
+     "points": 420
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "הפועל עמק חפר",
+     "timeStr": "00:29.39",
+     "seconds": 29.39,
+     "place": "32",
+     "points": 468
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מעיין·תורג'מן": {
    "id": "2013|מעיין·תורג'מן",
@@ -1799517,9 +1797511,7 @@ window.SWIM_DATA = {
      "seconds": 42.07,
      "place": "43",
      "points": 306
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1799528,13 +1797520,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מועדון שחייה כפר תבור",
-     "startTime": "09:00",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "00:37.18",
-     "seedSeconds": 37.18
+     "timeStr": "00:32.98",
+     "seconds": 32.98,
+     "place": "94",
+     "points": 331
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מריה·סלאמה": {
    "id": "2012|מריה·סלאמה",
@@ -1820613,22 +1818605,6 @@ window.SWIM_DATA = {
      "seconds": 54.09,
      "place": "33",
      "points": 569
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "10:07",
-     "heat": "15",
-     "lane": "3",
-     "seedStr": "00:24.35",
-     "seedSeconds": 24.35
     },
     {
      "date": "2026-11-28",
@@ -1820638,13 +1818614,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:26",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "01:01.81",
-     "seedSeconds": 61.81
+     "timeStr": "01:01.59",
+     "seconds": 61.59,
+     "place": "19",
+     "points": 512
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:24.61",
+     "seconds": 24.61,
+     "place": "21",
+     "points": 528
     }
-   ]
+   ],
+   "future": []
   },
   "2011|עדי·קרופקו": {
    "id": "2011|עדי·קרופקו",
@@ -1821154,22 +1819143,6 @@ window.SWIM_DATA = {
      "seconds": 32.09,
      "place": "28",
      "points": 415
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "נשים 16-99",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:42",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:31.67",
-     "seedSeconds": 31.67
     },
     {
      "date": "2026-11-28",
@@ -1821179,13 +1819152,26 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:17.49",
-     "seedSeconds": 77.49
+     "timeStr": "DQ / SW 7.5",
+     "seconds": null,
+     "place": "38",
+     "points": 0
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "נשים 16-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:30.55",
+     "seconds": 30.55,
+     "place": "45",
+     "points": 417
     }
-   ]
+   ],
+   "future": []
   },
   "2006|אבוטבול·אלמוג": {
    "id": "2006|אבוטבול·אלמוג",
@@ -1822305,9 +1820291,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "78",
      "points": 223
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1822316,13 +1820300,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל בית איל",
-     "startTime": "09:04",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "00:34.03",
-     "seedSeconds": 34.03
+     "timeStr": "00:34.44",
+     "seconds": 34.44,
+     "place": "111",
+     "points": 291
     }
-   ]
+   ],
+   "future": []
   },
   "2015|נטע·צרור": {
    "id": "2015|נטע·צרור",
@@ -1822706,9 +1820690,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "73",
      "points": 244
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1822717,13 +1820699,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל בית איל",
-     "startTime": "09:06",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "00:33.06",
-     "seedSeconds": 33.06
+     "timeStr": "00:33.37",
+     "seconds": 33.37,
+     "place": "100",
+     "points": 320
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אפשטיין·גאיה": {
    "id": "2015|אפשטיין·גאיה",
@@ -1826199,22 +1824181,6 @@ window.SWIM_DATA = {
      "seconds": 191.23,
      "place": "36",
      "points": 332
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:03",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "00:34.26",
-     "seedSeconds": 34.26
     },
     {
      "date": "2026-11-28",
@@ -1826224,13 +1824190,26 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "17:34",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:40.07",
-     "seedSeconds": 100.07
+     "timeStr": "01:30.55",
+     "seconds": 90.55,
+     "place": "43",
+     "points": 326
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:33.88",
+     "seconds": 33.88,
+     "place": "105",
+     "points": 305
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בלאיכר·שי": {
    "id": "2014|בלאיכר·שי",
@@ -1850652,9 +1848631,7 @@ window.SWIM_DATA = {
      "seconds": 30.88,
      "place": "105",
      "points": 329
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1850663,13 +1848640,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "09:59",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "00:26.65",
-     "seedSeconds": 26.65
+     "timeStr": "00:26.05",
+     "seconds": 26.05,
+     "place": "72",
+     "points": 445
     }
-   ]
+   ],
+   "future": []
   },
   "1999|ירין·סולניק": {
    "id": "1999|ירין·סולניק",
@@ -1872692,22 +1870669,6 @@ window.SWIM_DATA = {
      "seconds": 31.19,
      "place": "43",
      "points": 319
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "09:22",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-11-28",
@@ -1872717,13 +1870678,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "17:48",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:19.19",
+     "seconds": 79.19,
+     "place": "21",
+     "points": 340
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:28.44",
+     "seconds": 28.44,
+     "place": "42",
+     "points": 342
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דניאל·מיסליצקי": {
    "id": "2010|דניאל·מיסליצקי",
@@ -1877365,22 +1875339,6 @@ window.SWIM_DATA = {
      "seconds": 30.31,
      "place": "28",
      "points": 348
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "הפועל מ.א משגב",
-     "startTime": "09:34",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "00:28.79",
-     "seedSeconds": 28.79
     },
     {
      "date": "2026-11-28",
@@ -1877390,13 +1875348,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:16.58",
-     "seedSeconds": 76.58
+     "timeStr": "01:13.86",
+     "seconds": 73.86,
+     "place": "38",
+     "points": 297
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "הפועל מ.א משגב",
+     "timeStr": "00:27.78",
+     "seconds": 27.78,
+     "place": "30",
+     "points": 367
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בדינטר·שי": {
    "id": "2014|בדינטר·שי",
@@ -1877561,9 +1875532,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "76",
      "points": 202
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1877572,13 +1875541,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "09:27",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "00:32.17",
-     "seedSeconds": 32.17
+     "timeStr": "00:31.04",
+     "seconds": 31.04,
+     "place": "77",
+     "points": 263
     }
-   ]
+   ],
+   "future": []
   },
   "2014|טליה·מיכל": {
    "id": "2014|טליה·מיכל",
@@ -1878110,36 +1876079,6 @@ window.SWIM_DATA = {
      "seconds": 31.0,
      "place": "8",
      "points": 460
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "09:19",
-     "heat": "14",
-     "lane": "3",
-     "seedStr": "00:28.53",
-     "seedSeconds": 28.53
-    },
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "200 פרפר",
-     "category": "בנות 12-15",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "11:22",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "02:32.78",
-     "seedSeconds": 152.78
     },
     {
      "date": "2026-11-28",
@@ -1878149,13 +1876088,39 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:37",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "02:14.26",
-     "seedSeconds": 134.26
+     "timeStr": "02:11.72",
+     "seconds": 131.72,
+     "place": "4",
+     "points": 587
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "200 פרפר",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:30.16",
+     "seconds": 150.16,
+     "place": "4",
+     "points": 501
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנות 12-15",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:28.48",
+     "seconds": 28.48,
+     "place": "14",
+     "points": 515
     }
-   ]
+   ],
+   "future": []
   },
   "2003|אורבך·שחר": {
    "id": "2003|אורבך·שחר",
@@ -1898002,9 +1895967,7 @@ window.SWIM_DATA = {
      "seconds": 35.19,
      "place": "24",
      "points": 368
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1898013,11 +1895976,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "10:18",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:22.20",
-     "seedSeconds": 82.2
+     "timeStr": "01:15.50",
+     "seconds": 75.5,
+     "place": "27",
+     "points": 366
     },
     {
      "date": "2026-11-28",
@@ -1898027,11 +1895989,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:36",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:34.60",
-     "seedSeconds": 94.6
+     "timeStr": "01:24.69",
+     "seconds": 84.69,
+     "place": "21",
+     "points": 399
     },
     {
      "date": "2026-11-28",
@@ -1898041,13 +1896002,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:23",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "02:30.90",
-     "seedSeconds": 150.9
+     "timeStr": "02:27.73",
+     "seconds": 147.73,
+     "place": "36",
+     "points": 416
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אנסטסיה·לוסקי": {
    "id": "2010|אנסטסיה·לוסקי",
@@ -1898314,9 +1896275,7 @@ window.SWIM_DATA = {
      "seconds": 33.45,
      "place": "44",
      "points": 366
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1898325,11 +1896284,10 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "10:55",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:17.02",
-     "seedSeconds": 77.02
+     "timeStr": "01:15.56",
+     "seconds": 75.56,
+     "place": "32",
+     "points": 365
     },
     {
      "date": "2026-11-28",
@@ -1898339,13 +1896297,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:12.95",
-     "seedSeconds": 72.95
+     "timeStr": "01:15.59",
+     "seconds": 75.59,
+     "place": "33",
+     "points": 387
     }
-   ]
+   ],
+   "future": []
   },
   "2010|הראל·למפרט": {
    "id": "2010|הראל·למפרט",
@@ -1898497,9 +1896455,7 @@ window.SWIM_DATA = {
      "seconds": 29.25,
      "place": "80",
      "points": 387
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1898508,13 +1896464,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי וייסגל רחובות",
-     "startTime": "10:04",
-     "heat": "12",
-     "lane": "4",
-     "seedStr": "00:25.66",
-     "seedSeconds": 25.66
+     "timeStr": "00:25.52",
+     "seconds": 25.52,
+     "place": "54",
+     "points": 474
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נעם·שגיא": {
    "id": "2009|נעם·שגיא",
@@ -1899276,9 +1897232,7 @@ window.SWIM_DATA = {
      "seconds": 32.39,
      "place": "21",
      "points": 403
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1899287,13 +1897241,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל עמק חפר",
-     "startTime": "09:09",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "00:31.97",
-     "seedSeconds": 31.97
+     "timeStr": "00:31.34",
+     "seconds": 31.34,
+     "place": "64",
+     "points": 386
     }
-   ]
+   ],
+   "future": []
   },
   "2014|איליי·קוצקי": {
    "id": "2014|איליי·קוצקי",
@@ -1899508,22 +1897462,6 @@ window.SWIM_DATA = {
      "seconds": 28.33,
      "place": "63",
      "points": 426
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי פ.מ. רעות",
-     "startTime": "10:01",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "00:26.44",
-     "seedSeconds": 26.44
     },
     {
      "date": "2026-11-28",
@@ -1899533,13 +1897471,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי פ.מ. רעות",
-     "startTime": "19:23",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "02:08.16",
-     "seedSeconds": 128.16
+     "timeStr": "02:00.50",
+     "seconds": 120.5,
+     "place": "40",
+     "points": 548
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי פ.מ. רעות",
+     "timeStr": "00:25.30",
+     "seconds": 25.3,
+     "place": "43",
+     "points": 486
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אוברוצקי·ליאם": {
    "id": "2014|אוברוצקי·ליאם",
@@ -1902218,9 +1900169,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "4",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1902229,11 +1900178,10 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:19.10 NMin",
+     "seconds": null,
+     "place": "43",
+     "points": 241
     },
     {
      "date": "2026-11-28",
@@ -1902243,13 +1900191,13 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מכבי קרית אונו",
-     "startTime": "18:41",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:27.63",
-     "seedSeconds": 147.63
+     "timeStr": "02:28.31 NMin",
+     "seconds": null,
+     "place": "45",
+     "points": 293
     }
-   ]
+   ],
+   "future": []
   },
   "2019|-·אביגדול·יוגב·סהר": {
    "id": "2019|-·אביגדול·יוגב·סהר",
@@ -1905328,9 +1903276,7 @@ window.SWIM_DATA = {
      "seconds": 64.8,
      "place": "40",
      "points": 466
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1905339,13 +1903285,13 @@ window.SWIM_DATA = {
      "category": "נשים 16-99",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "19:08",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "02:15.48",
-     "seedSeconds": 135.48
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "39",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אדם·בדש": {
    "id": "2010|אדם·בדש",
@@ -1905484,22 +1903430,6 @@ window.SWIM_DATA = {
      "seconds": 57.41,
      "place": "86",
      "points": 476
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "גברים 16-99",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "09:59",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "00:26.76",
-     "seedSeconds": 26.76
     },
     {
      "date": "2026-11-28",
@@ -1905509,13 +1903439,26 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "19:23",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "02:08.74",
-     "seedSeconds": 128.74
+     "timeStr": "02:04.91",
+     "seconds": 124.91,
+     "place": "61",
+     "points": 492
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "גברים 16-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "129",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2015|בכר·עידן": {
    "id": "2015|בכר·עידן",
@@ -1913066,9 +1911009,7 @@ window.SWIM_DATA = {
      "seconds": 32.27,
      "place": "19",
      "points": 408
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1913077,11 +1911018,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "10:28",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "01:11.53",
-     "seedSeconds": 71.53
+     "timeStr": "01:12.81",
+     "seconds": 72.81,
+     "place": "20",
+     "points": 408
     },
     {
      "date": "2026-11-28",
@@ -1913091,11 +1911031,10 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "16:44",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "01:16.50",
-     "seedSeconds": 76.5
+     "timeStr": "01:15.01",
+     "seconds": 75.01,
+     "place": "18",
+     "points": 396
     },
     {
      "date": "2026-11-28",
@@ -1913105,13 +1911044,13 @@ window.SWIM_DATA = {
      "category": "בנות 12-15",
      "poolLength": 25,
      "club": "הפועל מ.א משגב",
-     "startTime": "18:20",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:37.07",
-     "seedSeconds": 157.07
+     "timeStr": "02:23.68",
+     "seconds": 143.68,
+     "place": "28",
+     "points": 452
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אסתר·אפטובסקי": {
    "id": "2014|אסתר·אפטובסקי",
@@ -1921494,22 +1919433,6 @@ window.SWIM_DATA = {
      "seconds": 30.28,
      "place": "26",
      "points": 349
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:36",
-     "heat": "10",
-     "lane": "2",
-     "seedStr": "00:28.17",
-     "seedSeconds": 28.17
     },
     {
      "date": "2026-11-28",
@@ -1921519,13 +1919442,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:15.98",
-     "seedSeconds": 75.98
+     "timeStr": "01:13.52",
+     "seconds": 73.52,
+     "place": "36",
+     "points": 301
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:28.38",
+     "seconds": 28.38,
+     "place": "39",
+     "points": 344
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גולדין·יונתן": {
    "id": "2012|גולדין·יונתן",
@@ -1921638,22 +1919574,6 @@ window.SWIM_DATA = {
      "seconds": 38.36,
      "place": "32",
      "points": 275
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-11-28",
-     "competition": "משחה המילניום ה25",
-     "compId": 15972,
-     "event": "50 חופשי",
-     "category": "בנים 12-15",
-     "poolLength": 25,
-     "club": "מתנ\"ס רמת הנגב",
-     "startTime": "09:28",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "00:31.41",
-     "seedSeconds": 31.41
     },
     {
      "date": "2026-11-28",
@@ -1921663,13 +1919583,26 @@ window.SWIM_DATA = {
      "category": "בנים 12-15",
      "poolLength": 25,
      "club": "מתנ\"ס רמת הנגב",
-     "startTime": "17:48",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:24.78 NMin",
+     "seconds": null,
+     "place": "28",
+     "points": 277
+    },
+    {
+     "date": "2026-11-28",
+     "competition": "משחה המילניום ה25",
+     "compId": 15972,
+     "event": "50 חופשי",
+     "category": "בנים 12-15",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:31.30",
+     "seconds": 31.3,
+     "place": "82",
+     "points": 256
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אביב·בנדרסקי": {
    "id": "2013|אביב·בנדרסקי",
@@ -1921854,9 +1919787,7 @@ window.SWIM_DATA = {
      "seconds": 26.21,
      "place": "71",
      "points": 437
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-11-28",
      "competition": "משחה המילניום ה25",
@@ -1921865,13 +1919796,13 @@ window.SWIM_DATA = {
      "category": "גברים 16-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "10:02",
-     "heat": "10",
-     "lane": "1",
-     "seedStr": "00:26.21",
-     "seedSeconds": 26.21
+     "timeStr": "00:26.45",
+     "seconds": 26.45,
+     "place": "83",
+     "points": 425
     }
-   ]
+   ],
+   "future": []
   },
   "2010|גורליק·לביא": {
    "id": "2010|גורליק·לביא",
@@ -1926003,13 +1923934,7 @@ window.SWIM_DATA = {
    "future": []
   }
  },
- "lastChecked": "2026-11-28 23:37",
- "newThisRun": 2052,
- "newComps": [
-  {
-   "name": "משחה המילניום ה25",
-   "date": "2026-11-26",
-   "count": 2052
-  }
- ]
+ "lastChecked": "2026-11-30 00:00",
+ "newThisRun": 1350,
+ "newComps": []
 };
