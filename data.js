@@ -3,7 +3,7 @@ window.SWIM_DATA = {
  "generated": "2026-11-30",
  "source": "isr.org.il  →  loglig.com  (SQLite backend)",
  "isSeedSample": false,
- "swimmerCount": 6875,
+ "swimmerCount": 6880,
  "swimmers": {
   "2006|יבגניה·קליימן": {
    "id": "2006|יבגניה·קליימן",
@@ -118600,7 +118600,36 @@ window.SWIM_DATA = {
      "points": 428
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:34",
+     "heat": "4",
+     "lane": "2",
+     "seedStr": "02:36.15",
+     "seedSeconds": 156.15
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:09",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "02:18.12",
+     "seedSeconds": 138.12
+    }
+   ]
   },
   "2010|הולינגר·מאיה": {
    "id": "2010|הולינגר·מאיה",
@@ -160062,7 +160091,22 @@ window.SWIM_DATA = {
      "points": 585
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:12",
+     "heat": "4",
+     "lane": "3",
+     "seedStr": "02:04.09",
+     "seedSeconds": 124.09
+    }
+   ]
   },
   "2010|עדן·פרוצנקו": {
    "id": "2010|עדן·פרוצנקו",
@@ -186907,7 +186951,22 @@ window.SWIM_DATA = {
      "points": 568
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:12",
+     "heat": "4",
+     "lane": "4",
+     "seedStr": "02:08.24",
+     "seedSeconds": 128.24
+    }
+   ]
   },
   "2005|חי·ניר": {
    "id": "2005|חי·ניר",
@@ -304880,7 +304939,36 @@ window.SWIM_DATA = {
      "points": 426
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:06",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "02:23.34",
+     "seedSeconds": 143.34
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:28",
+     "heat": "5",
+     "lane": "5",
+     "seedStr": "02:10.97",
+     "seedSeconds": 130.97
+    }
+   ]
   },
   "2012|גלוזברג·ירדן": {
    "id": "2012|גלוזברג·ירדן",
@@ -331574,7 +331662,36 @@ window.SWIM_DATA = {
      "points": 410
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:39",
+     "heat": "5",
+     "lane": "4",
+     "seedStr": "01:23.88",
+     "seedSeconds": 83.88
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:09",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "02:24.67",
+     "seedSeconds": 144.67
+    }
+   ]
   },
   "2012|רוני·שילה": {
    "id": "2012|רוני·שילה",
@@ -394588,7 +394705,36 @@ window.SWIM_DATA = {
      "points": 477
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:18",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "01:04.53",
+     "seedSeconds": 64.53
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:59",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "0:37.11",
+     "seedSeconds": 37.11
+    }
+   ]
   },
   "2011|הסל·מאיה": {
    "id": "2011|הסל·מאיה",
@@ -509413,7 +509559,50 @@ window.SWIM_DATA = {
      "points": 129
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:44.93",
+     "seedSeconds": 104.93
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:23",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:20.16",
+     "seedSeconds": 80.16
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:41",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:35.93",
+     "seedSeconds": 95.93
+    }
+   ]
   },
   "2014|אגרונוב·איתי": {
    "id": "2014|אגרונוב·איתי",
@@ -510785,7 +510974,50 @@ window.SWIM_DATA = {
      "points": 136
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "00:37.83",
+     "seedSeconds": 37.83
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:21",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:51.40",
+     "seedSeconds": 111.4
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:41",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:41.27",
+     "seedSeconds": 101.27
+    }
+   ]
   },
   "2015|יריב·עזאני": {
    "id": "2015|יריב·עזאני",
@@ -511692,7 +511924,36 @@ window.SWIM_DATA = {
      "points": 178
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:23",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:24.84",
+     "seedSeconds": 84.84
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:07",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:29.07",
+     "seedSeconds": 89.07
+    }
+   ]
   },
   "2015|יובל·מדר": {
    "id": "2015|יובל·מדר",
@@ -513529,7 +513790,50 @@ window.SWIM_DATA = {
      "points": 121
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:21",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:36.10",
+     "seedSeconds": 96.1
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:41",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:38.38",
+     "seedSeconds": 98.38
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "12:07",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "01:32.46",
+     "seedSeconds": 92.46
+    }
+   ]
   },
   "2014|אסף·זהר": {
    "id": "2014|אסף·זהר",
@@ -773656,7 +773960,36 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:48",
+     "heat": "4",
+     "lane": "4",
+     "seedStr": "01:10.84",
+     "seedSeconds": 70.84
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:51",
+     "heat": "5",
+     "lane": "2",
+     "seedStr": "01:08.49",
+     "seedSeconds": 68.49
+    }
+   ]
   },
   "2012|יואב·צמח": {
    "id": "2012|יואב·צמח",
@@ -837506,7 +837839,36 @@ window.SWIM_DATA = {
      "points": 514
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 פרפר",
+     "category": "בנות 9-19",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:57",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "02:27.86",
+     "seedSeconds": 147.86
+    }
+   ]
   },
   "2011|מאיה·קליינר": {
    "id": "2011|מאיה·קליינר",
@@ -879990,7 +880352,36 @@ window.SWIM_DATA = {
      "points": 221
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:33",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "01:10.30",
+     "seedSeconds": 70.3
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:15",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:19.56",
+     "seedSeconds": 79.56
+    }
+   ]
   },
   "2013|אייל·דוד": {
    "id": "2013|אייל·דוד",
@@ -880975,7 +881366,36 @@ window.SWIM_DATA = {
      "points": 318
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:45",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "01:26.77",
+     "seedSeconds": 86.77
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:18",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2012|זבדה·מוחמד": {
    "id": "2012|זבדה·מוחמד",
@@ -893126,7 +893546,36 @@ window.SWIM_DATA = {
      "points": 167
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:38.32",
+     "seedSeconds": 98.32
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:25",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "01:19.37",
+     "seedSeconds": 79.37
+    }
+   ]
   },
   "2015|ווצלר·רפאל": {
    "id": "2015|ווצלר·רפאל",
@@ -893658,7 +894107,36 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "00:35.86",
+     "seedSeconds": 35.86
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:44",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "01:31.82",
+     "seedSeconds": 91.82
+    }
+   ]
   },
   "2014|יונתן·רוזן": {
    "id": "2014|יונתן·רוזן",
@@ -927809,7 +928287,36 @@ window.SWIM_DATA = {
      "points": 399
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:50",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "02:50.49",
+     "seedSeconds": 170.49
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:05",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "02:30.85",
+     "seedSeconds": 150.85
+    }
+   ]
   },
   "2012|דנה·ווזנסקי·נח": {
    "id": "2012|דנה·ווזנסקי·נח",
@@ -948220,7 +948727,36 @@ window.SWIM_DATA = {
      "points": 290
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:37.49",
+     "seedSeconds": 97.49
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:11",
+     "heat": "2",
+     "lane": "6",
+     "seedStr": "01:32.23",
+     "seedSeconds": 92.23
+    }
+   ]
   },
   "2013|מושקוביץ·רננה": {
    "id": "2013|מושקוביץ·רננה",
@@ -950654,7 +951190,50 @@ window.SWIM_DATA = {
      "points": 235
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:28.21",
+     "seedSeconds": 88.21
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "00:32.08",
+     "seedSeconds": 32.08
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "11:29",
+     "heat": "2",
+     "lane": "6",
+     "seedStr": "01:14.48",
+     "seedSeconds": 74.48
+    }
+   ]
   },
   "2008|ביבי·ישי": {
    "id": "2008|ביבי·ישי",
@@ -958707,7 +959286,36 @@ window.SWIM_DATA = {
      "points": 314
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:50",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:20.69",
+     "seedSeconds": 80.69
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:13",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:21.24",
+     "seedSeconds": 81.24
+    }
+   ]
   },
   "2015|ירין·פרסי": {
    "id": "2015|ירין·פרסי",
@@ -959199,7 +959807,36 @@ window.SWIM_DATA = {
      "points": 153
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:53.17",
+     "seedSeconds": 113.17
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:05",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:44.10",
+     "seedSeconds": 104.1
+    }
+   ]
   },
   "2015|בנימין·פיליפ·רוייטמן": {
    "id": "2015|בנימין·פיליפ·רוייטמן",
@@ -964804,7 +965441,36 @@ window.SWIM_DATA = {
      "points": 411
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:36",
+     "heat": "4",
+     "lane": "3",
+     "seedStr": "01:27.67",
+     "seedSeconds": 87.67
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:09",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "02:27.33",
+     "seedSeconds": 147.33
+    }
+   ]
   },
   "2010|אסדי·יארא": {
    "id": "2010|אסדי·יארא",
@@ -979257,7 +979923,36 @@ window.SWIM_DATA = {
      "points": 275
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 פרפר",
+     "category": "בנות 9-19",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "03:01.12",
+     "seedSeconds": 181.12
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:16",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:15.14",
+     "seedSeconds": 75.14
+    }
+   ]
   },
   "2013|יעקובי·נופר": {
    "id": "2013|יעקובי·נופר",
@@ -1012969,7 +1013664,50 @@ window.SWIM_DATA = {
      "points": 353
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:35.54",
+     "seedSeconds": 95.54
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "00:29.46",
+     "seedSeconds": 29.46
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:33",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:04.28",
+     "seedSeconds": 64.28
+    }
+   ]
   },
   "2011|יובל·רווה": {
    "id": "2011|יובל·רווה",
@@ -1038318,7 +1039056,36 @@ window.SWIM_DATA = {
      "points": 151
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:19",
+     "heat": "1",
+     "lane": "6",
+     "seedStr": "01:43.00",
+     "seedSeconds": 103.0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:39",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|חודורוב·נויה": {
    "id": "2015|חודורוב·נויה",
@@ -1087515,7 +1088282,36 @@ window.SWIM_DATA = {
      "points": 589
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:39",
+     "heat": "5",
+     "lane": "3",
+     "seedStr": "01:15.57",
+     "seedSeconds": 75.57
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:34",
+     "heat": "4",
+     "lane": "4",
+     "seedStr": "02:34.56",
+     "seedSeconds": 154.56
+    }
+   ]
   },
   "2011|דור·מאיה": {
    "id": "2011|דור·מאיה",
@@ -1091063,7 +1091859,36 @@ window.SWIM_DATA = {
      "points": 542
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:16",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:17.16",
+     "seedSeconds": 77.16
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:12",
+     "heat": "4",
+     "lane": "2",
+     "seedStr": "02:15.22",
+     "seedSeconds": 135.22
+    }
+   ]
   },
   "2010|מרום·נועה": {
    "id": "2010|מרום·נועה",
@@ -1109218,7 +1110043,22 @@ window.SWIM_DATA = {
      "points": 491
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:01",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "00:27.45",
+     "seedSeconds": 27.45
+    }
+   ]
   },
   "2008|בן·קובלסקי": {
    "id": "2008|בן·קובלסקי",
@@ -1129001,7 +1129841,36 @@ window.SWIM_DATA = {
      "points": 482
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:18",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "01:05.81",
+     "seedSeconds": 65.81
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:59",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "0:37.56",
+     "seedSeconds": 37.56
+    }
+   ]
   },
   "2007|גליקסר·מורן": {
    "id": "2007|גליקסר·מורן",
@@ -1138520,7 +1139389,36 @@ window.SWIM_DATA = {
      "points": 456
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:48",
+     "heat": "4",
+     "lane": "3",
+     "seedStr": "01:04.13",
+     "seedSeconds": 64.13
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:51",
+     "heat": "5",
+     "lane": "3",
+     "seedStr": "01:01.64",
+     "seedSeconds": 61.64
+    }
+   ]
   },
   "2005|גוטפלד·נתן": {
    "id": "2005|גוטפלד·נתן",
@@ -1155966,7 +1156864,36 @@ window.SWIM_DATA = {
      "points": 386
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:18",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "01:11.15",
+     "seedSeconds": 71.15
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:58",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "00:33.07",
+     "seedSeconds": 33.07
+    }
+   ]
   },
   "2012|טליה·פלסנר": {
    "id": "2012|טליה·פלסנר",
@@ -1167717,7 +1168644,36 @@ window.SWIM_DATA = {
      "points": 372
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:18",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "01:10.77",
+     "seedSeconds": 70.77
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:58",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "00:33.78",
+     "seedSeconds": 33.78
+    }
+   ]
   },
   "2009|דאשה·קומרוב": {
    "id": "2009|דאשה·קומרוב",
@@ -1169809,7 +1170765,36 @@ window.SWIM_DATA = {
      "points": 516
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:57",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "02:26.03",
+     "seedSeconds": 146.03
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:34",
+     "heat": "4",
+     "lane": "3",
+     "seedStr": "02:29.35",
+     "seedSeconds": 149.35
+    }
+   ]
   },
   "2012|יעקובוביץ·תמר": {
    "id": "2012|יעקובוביץ·תמר",
@@ -1172922,7 +1173907,36 @@ window.SWIM_DATA = {
      "points": 422
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:53",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "02:40.37",
+     "seedSeconds": 160.37
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:59",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "00:31.58",
+     "seedSeconds": 31.58
+    }
+   ]
   },
   "2014|טאובר·טליה": {
    "id": "2014|טאובר·טליה",
@@ -1173674,7 +1174688,36 @@ window.SWIM_DATA = {
      "points": 444
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:57",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:34.15",
+     "seedSeconds": 34.15
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:05",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "02:33.47",
+     "seedSeconds": 153.47
+    }
+   ]
   },
   "2014|הנדלר·ליבי": {
    "id": "2014|הנדלר·ליבי",
@@ -1174606,7 +1175649,50 @@ window.SWIM_DATA = {
      "points": 447
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "00:32.65",
+     "seedSeconds": 32.65
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:29",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "01:11.72",
+     "seedSeconds": 71.72
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:46",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:20.12",
+     "seedSeconds": 80.12
+    }
+   ]
   },
   "2013|סמל·תמר": {
    "id": "2013|סמל·תמר",
@@ -1175941,7 +1177027,36 @@ window.SWIM_DATA = {
      "points": 353
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:39",
+     "heat": "5",
+     "lane": "2",
+     "seedStr": "01:24.99",
+     "seedSeconds": 84.99
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:13",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:33.59",
+     "seedSeconds": 93.59
+    }
+   ]
   },
   "2015|למשטיין·מיקה": {
    "id": "2015|למשטיין·מיקה",
@@ -1176368,7 +1177483,36 @@ window.SWIM_DATA = {
      "points": 216
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:13",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:58.04",
+     "seedSeconds": 118.04
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:02",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "02:50.75",
+     "seedSeconds": 170.75
+    }
+   ]
   },
   "2014|אמליה·אשלגי": {
    "id": "2014|אמליה·אשלגי",
@@ -1176977,7 +1178121,36 @@ window.SWIM_DATA = {
      "points": 317
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:36",
+     "heat": "4",
+     "lane": "4",
+     "seedStr": "01:34.79",
+     "seedSeconds": 94.79
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:31",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "03:15.08",
+     "seedSeconds": 195.08
+    }
+   ]
   },
   "2014|גלבוע·נור": {
    "id": "2014|גלבוע·נור",
@@ -1178633,7 +1179806,50 @@ window.SWIM_DATA = {
      "points": 313
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "00:32.75",
+     "seedSeconds": 32.75
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:29",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "01:13.11",
+     "seedSeconds": 73.11
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "12:11",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "01:23.83",
+     "seedSeconds": 83.83
+    }
+   ]
   },
   "2014|לביא·תמר": {
    "id": "2014|לביא·תמר",
@@ -1179086,7 +1180302,50 @@ window.SWIM_DATA = {
      "points": 147
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "01:47.94",
+     "seedSeconds": 107.94
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:27",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:22.18",
+     "seedSeconds": 82.18
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "12:09",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "02:08.66",
+     "seedSeconds": 128.66
+    }
+   ]
   },
   "2014|דהן·ריף": {
    "id": "2014|דהן·ריף",
@@ -1179773,7 +1181032,50 @@ window.SWIM_DATA = {
      "points": 348
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "00:32.43",
+     "seedSeconds": 32.43
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:29",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:10.64",
+     "seedSeconds": 70.64
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "12:09",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:36.02",
+     "seedSeconds": 96.02
+    }
+   ]
   },
   "2015|מיטל·ניניו·שירה": {
    "id": "2015|מיטל·ניניו·שירה",
@@ -1180265,7 +1181567,36 @@ window.SWIM_DATA = {
      "points": 121
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:38.76",
+     "seedSeconds": 38.76
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:19",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "01:25.52",
+     "seedSeconds": 85.52
+    }
+   ]
   },
   "2013|מילה·נפש": {
    "id": "2013|מילה·נפש",
@@ -1181676,7 +1183007,36 @@ window.SWIM_DATA = {
      "points": 437
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:53",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "02:43.06",
+     "seedSeconds": 163.06
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:09",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "02:24.97",
+     "seedSeconds": 144.97
+    }
+   ]
   },
   "2013|גלי·פרקש": {
    "id": "2013|גלי·פרקש",
@@ -1182697,7 +1184057,36 @@ window.SWIM_DATA = {
      "points": 535
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:06",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "02:11.99",
+     "seedSeconds": 131.99
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:28",
+     "heat": "5",
+     "lane": "3",
+     "seedStr": "02:00.25",
+     "seedSeconds": 120.25
+    }
+   ]
   },
   "2011|דן·כרמלי": {
    "id": "2011|דן·כרמלי",
@@ -1183774,7 +1185163,36 @@ window.SWIM_DATA = {
      "points": 387
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:06",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "02:18.86",
+     "seedSeconds": 138.86
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:01",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "00:28.87",
+     "seedSeconds": 28.87
+    }
+   ]
   },
   "2011|הלביץ·עידו": {
    "id": "2011|הלביץ·עידו",
@@ -1184760,7 +1186178,36 @@ window.SWIM_DATA = {
      "points": 379
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:06",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "02:23.93",
+     "seedSeconds": 143.93
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:51",
+     "heat": "5",
+     "lane": "4",
+     "seedStr": "01:07.79",
+     "seedSeconds": 67.79
+    }
+   ]
   },
   "2011|סער·רוזנבלט-ניר": {
    "id": "2011|סער·רוזנבלט-ניר",
@@ -1187001,7 +1188448,36 @@ window.SWIM_DATA = {
      "points": 361
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:48",
+     "heat": "4",
+     "lane": "1",
+     "seedStr": "01:17.63",
+     "seedSeconds": 77.63
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:48",
+     "heat": "4",
+     "lane": "3",
+     "seedStr": "01:13.27",
+     "seedSeconds": 73.27
+    }
+   ]
   },
   "2012|איתן·רייניסברג": {
    "id": "2012|איתן·רייניסברג",
@@ -1187753,7 +1189229,50 @@ window.SWIM_DATA = {
      "points": 298
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 חופשי",
+     "category": "בנים 10-18",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:29.71",
+     "seedSeconds": 29.71
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:06",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "02:29.40",
+     "seedSeconds": 149.4
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:51",
+     "heat": "5",
+     "lane": "5",
+     "seedStr": "01:11.40",
+     "seedSeconds": 71.4
+    }
+   ]
   },
   "2012|חיים·יונתן·שטרן": {
    "id": "2012|חיים·יונתן·שטרן",
@@ -1189452,7 +1190971,36 @@ window.SWIM_DATA = {
      "points": 166
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "00:38.72",
+     "seedSeconds": 38.72
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:25",
+     "heat": "4",
+     "lane": "3",
+     "seedStr": "02:32.00",
+     "seedSeconds": 152.0
+    }
+   ]
   },
   "2012|יאיר·רון": {
    "id": "2012|יאיר·רון",
@@ -1190036,7 +1191584,36 @@ window.SWIM_DATA = {
      "points": 333
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "גברים 11-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:22",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "01:13.73",
+     "seedSeconds": 73.73
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:01",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "00:31.49",
+     "seedSeconds": 31.49
+    }
+   ]
   },
   "2013|סווירי·רוי": {
    "id": "2013|סווירי·רוי",
@@ -1190684,7 +1192261,36 @@ window.SWIM_DATA = {
      "points": 296
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:03",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "02:43.03",
+     "seedSeconds": 163.03
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:25",
+     "heat": "4",
+     "lane": "4",
+     "seedStr": "02:32.59",
+     "seedSeconds": 152.59
+    }
+   ]
   },
   "2014|ורסנו·יונתן": {
    "id": "2014|ורסנו·יונתן",
@@ -1192084,7 +1193690,36 @@ window.SWIM_DATA = {
      "points": 263
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:45",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "01:25.80",
+     "seedSeconds": 85.8
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:48",
+     "heat": "4",
+     "lane": "2",
+     "seedStr": "01:16.11",
+     "seedSeconds": 76.11
+    }
+   ]
   },
   "2013|בק·נרי": {
    "id": "2013|בק·נרי",
@@ -1192667,7 +1194302,36 @@ window.SWIM_DATA = {
      "points": 256
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:03",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "02:42.00",
+     "seedSeconds": 162.0
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "גברים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:20",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:28.08",
+     "seedSeconds": 88.08
+    }
+   ]
   },
   "2013|בכר·בן·דניאל": {
    "id": "2013|בכר·בן·דניאל",
@@ -1193547,7 +1195211,36 @@ window.SWIM_DATA = {
      "points": 219
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "03:00.97",
+     "seedSeconds": 180.97
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:22",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "02:47.72",
+     "seedSeconds": 167.72
+    }
+   ]
   },
   "2014|ברר·וורוביצ'יק·סהר": {
    "id": "2014|ברר·וורוביצ'יק·סהר",
@@ -1194453,7 +1196146,36 @@ window.SWIM_DATA = {
      "points": 292
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "גברים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:22",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "01:25.73",
+     "seedSeconds": 85.73
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:28",
+     "heat": "5",
+     "lane": "1",
+     "seedStr": "02:21.28",
+     "seedSeconds": 141.28
+    }
+   ]
   },
   "2014|בן·ויידמן": {
    "id": "2014|בן·ויידמן",
@@ -1195036,7 +1196758,36 @@ window.SWIM_DATA = {
      "points": 177
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:03",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "02:57.01",
+     "seedSeconds": 177.01
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "גברים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:20",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2014|אביתר·קשטן": {
    "id": "2014|אביתר·קשטן",
@@ -1195632,7 +1197383,36 @@ window.SWIM_DATA = {
      "points": 226
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:03",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "02:48.80",
+     "seedSeconds": 168.8
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "גברים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:20",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:37.78",
+     "seedSeconds": 97.78
+    }
+   ]
   },
   "2014|ברוסלבסקי·נועם": {
    "id": "2014|ברוסלבסקי·נועם",
@@ -1196836,7 +1198616,36 @@ window.SWIM_DATA = {
      "points": 137
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:43",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:45.48",
+     "seedSeconds": 105.48
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:00",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|יואב·רוזנפלד": {
    "id": "2015|יואב·רוזנפלד",
@@ -1197289,7 +1199098,36 @@ window.SWIM_DATA = {
      "points": 212
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "גברים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:20",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:32.34",
+     "seedSeconds": 92.34
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:22",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "02:59.66",
+     "seedSeconds": 179.66
+    }
+   ]
   },
   "2015|בן·דור·סירא": {
    "id": "2015|בן·דור·סירא",
@@ -1197716,7 +1199554,36 @@ window.SWIM_DATA = {
      "points": 154
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "03:22.77",
+     "seedSeconds": 202.77
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:44",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "01:40.73",
+     "seedSeconds": 100.73
+    }
+   ]
   },
   "2014|בן·מלאך": {
    "id": "2014|בן·מלאך",
@@ -1198234,7 +1200101,50 @@ window.SWIM_DATA = {
      "points": 188
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "00:33.60",
+     "seedSeconds": 33.6
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:31",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:18.23",
+     "seedSeconds": 78.23
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "12:13",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:27.70",
+     "seedSeconds": 87.7
+    }
+   ]
   },
   "2014|דור·סווירי": {
    "id": "2014|דור·סווירי",
@@ -1198752,7 +1200662,36 @@ window.SWIM_DATA = {
      "points": 209
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:45",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "01:36.41",
+     "seedSeconds": 96.41
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:44",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "01:31.97",
+     "seedSeconds": 91.97
+    }
+   ]
   },
   "2013|מתן·צמח": {
    "id": "2013|מתן·צמח",
@@ -1199411,7 +1201350,36 @@ window.SWIM_DATA = {
      "points": 298
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:03",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "02:56.38",
+     "seedSeconds": 176.38
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:25",
+     "heat": "4",
+     "lane": "5",
+     "seedStr": "02:46.32",
+     "seedSeconds": 166.32
+    }
+   ]
   },
   "2013|איתי·וולטש": {
    "id": "2013|איתי·וולטש",
@@ -1200313,7 +1202281,50 @@ window.SWIM_DATA = {
      "points": 84
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "6",
+     "seedStr": "00:36.40",
+     "seedSeconds": 36.4
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:23",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "01:28.65",
+     "seedSeconds": 88.65
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "12:05",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:38.47",
+     "seedSeconds": 98.47
+    }
+   ]
   },
   "2015|אלון·ארז": {
    "id": "2015|אלון·ארז",
@@ -1201111,7 +1203122,36 @@ window.SWIM_DATA = {
      "points": 193
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:43",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:43.78",
+     "seedSeconds": 103.78
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:48",
+     "heat": "4",
+     "lane": "5",
+     "seedStr": "01:24.54",
+     "seedSeconds": 84.54
+    }
+   ]
   },
   "2013|נועם·קפון": {
    "id": "2013|נועם·קפון",
@@ -1201759,7 +1203799,50 @@ window.SWIM_DATA = {
      "points": 374
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "00:32.61",
+     "seedSeconds": 32.61
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:33",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "01:07.16",
+     "seedSeconds": 67.16
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:53",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "01:25.56",
+     "seedSeconds": 85.56
+    }
+   ]
   },
   "2013|אמילי·צ'רניאבסקי": {
    "id": "2013|אמילי·צ'רניאבסקי",
@@ -1210274,7 +1212357,36 @@ window.SWIM_DATA = {
      "points": 282
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "00:35.46",
+     "seedSeconds": 35.46
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:03",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:18.91",
+     "seedSeconds": 78.91
+    }
+   ]
   },
   "2014|בכר·הדס": {
    "id": "2014|בכר·הדס",
@@ -1248995,7 +1251107,36 @@ window.SWIM_DATA = {
      "points": 405
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:34",
+     "heat": "4",
+     "lane": "1",
+     "seedStr": "02:46.70",
+     "seedSeconds": 166.7
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:09",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "02:20.61",
+     "seedSeconds": 140.61
+    }
+   ]
   },
   "2012|אבישי·עלמא": {
    "id": "2012|אבישי·עלמא",
@@ -1251374,7 +1253515,36 @@ window.SWIM_DATA = {
      "points": 393
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:13",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:19.43",
+     "seedSeconds": 79.43
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:58",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "00:33.72",
+     "seedSeconds": 33.72
+    }
+   ]
   },
   "2011|ינון·ישראלביץ": {
    "id": "2011|ינון·ישראלביץ",
@@ -1252658,7 +1254828,36 @@ window.SWIM_DATA = {
      "points": 330
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:45",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "01:17.93",
+     "seedSeconds": 77.93
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "גברים 11-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:22",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:08.49",
+     "seedSeconds": 68.49
+    }
+   ]
   },
   "2012|יונתן·מנדלביץ": {
    "id": "2012|יונתן·מנדלביץ",
@@ -1254327,7 +1256526,36 @@ window.SWIM_DATA = {
      "points": 315
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:48",
+     "heat": "4",
+     "lane": "2",
+     "seedStr": "01:14.55",
+     "seedSeconds": 74.55
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:01",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "00:31.88",
+     "seedSeconds": 31.88
+    }
+   ]
   },
   "2013|אמה·ברש": {
    "id": "2013|אמה·ברש",
@@ -1258135,7 +1260363,36 @@ window.SWIM_DATA = {
      "points": 458
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:39",
+     "heat": "5",
+     "lane": "1",
+     "seedStr": "01:26.38",
+     "seedSeconds": 86.38
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:12",
+     "heat": "4",
+     "lane": "5",
+     "seedStr": "02:16.03",
+     "seedSeconds": 136.03
+    }
+   ]
   },
   "2012|דניאל·טיסונה": {
    "id": "2012|דניאל·טיסונה",
@@ -1259561,7 +1261818,36 @@ window.SWIM_DATA = {
      "points": 357
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "גברים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:22",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:06.98",
+     "seedSeconds": 66.98
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:28",
+     "heat": "5",
+     "lane": "2",
+     "seedStr": "02:10.68",
+     "seedSeconds": 130.68
+    }
+   ]
   },
   "2011|אסף·לרון": {
    "id": "2011|אסף·לרון",
@@ -1260339,7 +1262625,50 @@ window.SWIM_DATA = {
      "points": 317
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "בנים 10-17",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "02:30.92",
+     "seedSeconds": 150.92
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנים 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:56",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "00:31.12",
+     "seedSeconds": 31.12
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:01",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "00:30.40",
+     "seedSeconds": 30.4
+    }
+   ]
   },
   "2012|אורלי·הויזמן": {
    "id": "2012|אורלי·הויזמן",
@@ -1264989,7 +1267318,36 @@ window.SWIM_DATA = {
      "points": 192
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:32",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "02:22.97",
+     "seedSeconds": 142.97
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:28",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|אורי·בכר": {
    "id": "2015|אורי·בכר",
@@ -1265377,7 +1267735,36 @@ window.SWIM_DATA = {
      "points": 313
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:39",
+     "heat": "5",
+     "lane": "5",
+     "seedStr": "01:25.09",
+     "seedSeconds": 85.09
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:50",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2014|זכריה·לוין·נוגה": {
    "id": "2014|זכריה·לוין·נוגה",
@@ -1265930,7 +1268317,36 @@ window.SWIM_DATA = {
      "points": 156
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "03:13.49",
+     "seedSeconds": 193.49
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:44",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "01:45.10",
+     "seedSeconds": 105.1
+    }
+   ]
   },
   "2015|אהרונסון·נדב": {
    "id": "2015|אהרונסון·נדב",
@@ -1266667,7 +1269083,36 @@ window.SWIM_DATA = {
      "points": 170
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:45",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "01:42.42",
+     "seedSeconds": 102.42
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:41",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "02:03.04",
+     "seedSeconds": 123.04
+    }
+   ]
   },
   "2015|אושרי·איתמר": {
    "id": "2015|אושרי·איתמר",
@@ -1267003,7 +1269448,36 @@ window.SWIM_DATA = {
      "points": 119
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:41",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:49.81",
+     "seedSeconds": 109.81
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:15",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2013|בלומברג·עדי": {
    "id": "2013|בלומברג·עדי",
@@ -1320167,7 +1322641,50 @@ window.SWIM_DATA = {
      "points": 433
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "11:29",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:01.98",
+     "seedSeconds": 61.98
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "11:46",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:13.74",
+     "seedSeconds": 73.74
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "12:11",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:11.76",
+     "seedSeconds": 71.76
+    }
+   ]
   },
   "2013|גוטמן·יובל": {
    "id": "2013|גוטמן·יובל",
@@ -1321051,7 +1323568,36 @@ window.SWIM_DATA = {
      "points": 397
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:18",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "01:13.64",
+     "seedSeconds": 73.64
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:59",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "00:32.51",
+     "seedSeconds": 32.51
+    }
+   ]
   },
   "2014|אביגדורי·שירה": {
    "id": "2014|אביגדורי·שירה",
@@ -1321920,7 +1324466,50 @@ window.SWIM_DATA = {
      "points": 516
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "00:28.46",
+     "seedSeconds": 28.46
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:29",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:01.51",
+     "seedSeconds": 61.51
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "12:11",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:15.98",
+     "seedSeconds": 75.98
+    }
+   ]
   },
   "2012|בראון·מייק": {
    "id": "2012|בראון·מייק",
@@ -1329092,7 +1331681,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "11:25",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "01:14.78",
+     "seedSeconds": 74.78
+    }
+   ]
   },
   "2012|אלעטאונה·עואד": {
    "id": "2012|אלעטאונה·עואד",
@@ -1331391,7 +1333995,50 @@ window.SWIM_DATA = {
      "points": 348
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 חופשי",
+     "category": "בנות 10-18",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:32.43",
+     "seedSeconds": 32.43
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 פרפר",
+     "category": "נשים 11-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:16",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:18.95",
+     "seedSeconds": 78.95
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:02",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "02:45.70",
+     "seedSeconds": 165.7
+    }
+   ]
   },
   "2013|יהודה·מאיה": {
    "id": "2013|יהודה·מאיה",
@@ -1334307,7 +1336954,36 @@ window.SWIM_DATA = {
      "points": 282
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:48",
+     "heat": "4",
+     "lane": "5",
+     "seedStr": "01:17.43",
+     "seedSeconds": 77.43
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:48",
+     "heat": "4",
+     "lane": "4",
+     "seedStr": "01:13.42",
+     "seedSeconds": 73.42
+    }
+   ]
   },
   "2013|איתי·גרסטנזנג": {
    "id": "2013|איתי·גרסטנזנג",
@@ -1345156,7 +1347832,50 @@ window.SWIM_DATA = {
      "points": 157
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:50.67",
+     "seedSeconds": 110.67
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "11:48",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:42.65",
+     "seedSeconds": 102.65
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "12:13",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:24.78",
+     "seedSeconds": 84.78
+    }
+   ]
   },
   "2014|יאן·קרסלידזה": {
    "id": "2014|יאן·קרסלידזה",
@@ -1345778,7 +1348497,50 @@ window.SWIM_DATA = {
      "points": 190
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "00:33.07",
+     "seedSeconds": 33.07
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "11:31",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "01:37.38",
+     "seedSeconds": 97.38
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "11:48",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|איתי·נסים": {
    "id": "2015|איתי·נסים",
@@ -1359692,7 +1362454,36 @@ window.SWIM_DATA = {
      "points": 233
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:24.28",
+     "seedSeconds": 84.28
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:53",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|יקימוב·ניקולס": {
    "id": "2015|יקימוב·ניקולס",
@@ -1366376,7 +1369167,36 @@ window.SWIM_DATA = {
      "points": 229
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "00:30.33",
+     "seedSeconds": 30.33
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:53",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:17.97",
+     "seedSeconds": 77.97
+    }
+   ]
   },
   "2012|בר·זיו·עידו": {
    "id": "2012|בר·זיו·עידו",
@@ -1370622,7 +1373442,36 @@ window.SWIM_DATA = {
      "points": 442
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:57",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "02:26.95",
+     "seedSeconds": 146.95
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:34",
+     "heat": "4",
+     "lane": "5",
+     "seedStr": "02:36.76",
+     "seedSeconds": 156.76
+    }
+   ]
   },
   "2014|גוטפריד·חנה·נוי": {
    "id": "2014|גוטפריד·חנה·נוי",
@@ -1371231,7 +1374080,36 @@ window.SWIM_DATA = {
      "points": 352
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:53",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "02:48.29",
+     "seedSeconds": 168.29
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:05",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "02:36.14",
+     "seedSeconds": 156.14
+    }
+   ]
   },
   "2013|גרינברג·שקד": {
    "id": "2013|גרינברג·שקד",
@@ -1381595,7 +1384473,36 @@ window.SWIM_DATA = {
      "points": 235
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:34.83",
+     "seedSeconds": 34.83
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:25",
+     "heat": "4",
+     "lane": "2",
+     "seedStr": "02:39.70",
+     "seedSeconds": 159.7
+    }
+   ]
   },
   "2012|גורל·יונתן·קאירי": {
    "id": "2012|גורל·יונתן·קאירי",
@@ -1388711,7 +1391618,36 @@ window.SWIM_DATA = {
      "points": 319
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "6",
+     "seedStr": "00:33.38",
+     "seedSeconds": 33.38
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:46",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:24.46",
+     "seedSeconds": 84.46
+    }
+   ]
   },
   "2014|מישל·נעמי·סטפורה": {
    "id": "2014|מישל·נעמי·סטפורה",
@@ -1390341,7 +1393277,36 @@ window.SWIM_DATA = {
      "points": 249
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:19",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "01:37.74",
+     "seedSeconds": 97.74
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:01",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:46.37",
+     "seedSeconds": 106.37
+    }
+   ]
   },
   "2015|לאה·לוינשטיין": {
    "id": "2015|לאה·לוינשטיין",
@@ -1390781,7 +1393746,36 @@ window.SWIM_DATA = {
      "points": 247
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:19",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:21.96",
+     "seedSeconds": 81.96
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:03",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:29.83",
+     "seedSeconds": 89.83
+    }
+   ]
   },
   "2015|אליסבטה·קרושינסקי": {
    "id": "2015|אליסבטה·קרושינסקי",
@@ -1391156,7 +1394150,36 @@ window.SWIM_DATA = {
      "points": 193
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "00:38.21",
+     "seedSeconds": 38.21
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:03",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "01:36.48",
+     "seedSeconds": 96.48
+    }
+   ]
   },
   "2015|לוינזון·ליבי": {
    "id": "2015|לוינזון·ליבי",
@@ -1392115,7 +1395138,36 @@ window.SWIM_DATA = {
      "points": 239
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:50",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:16.87",
+     "seedSeconds": 76.87
+    }
+   ]
   },
   "2014|בן·נון·שחר": {
    "id": "2014|בן·נון·שחר",
@@ -1393017,7 +1396069,22 @@ window.SWIM_DATA = {
      "points": 158
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:50",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "01:32.21",
+     "seedSeconds": 92.21
+    }
+   ]
   },
   "2014|איתמר·חדד": {
    "id": "2014|איתמר·חדד",
@@ -1394463,7 +1397530,36 @@ window.SWIM_DATA = {
      "points": 228
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:25",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "01:12.89",
+     "seedSeconds": 72.89
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:07",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:23.38",
+     "seedSeconds": 83.38
+    }
+   ]
   },
   "2014|איתן·גוטיירז": {
    "id": "2014|איתן·גוטיירז",
@@ -1395018,7 +1398114,36 @@ window.SWIM_DATA = {
      "points": 207
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "00:35.23",
+     "seedSeconds": 35.23
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:46",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "01:25.85",
+     "seedSeconds": 85.85
+    }
+   ]
   },
   "2014|נטע·רג'יניאנו": {
    "id": "2014|נטע·רג'יניאנו",
@@ -1396091,7 +1399216,36 @@ window.SWIM_DATA = {
      "points": 274
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:36.12",
+     "seedSeconds": 96.12
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:03",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:25.40",
+     "seedSeconds": 85.4
+    }
+   ]
   },
   "2015|הרן·ויינברגר·שיראל": {
    "id": "2015|הרן·ויינברגר·שיראל",
@@ -1396867,7 +1400021,36 @@ window.SWIM_DATA = {
      "points": 232
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:43.50",
+     "seedSeconds": 103.5
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "00:36.70",
+     "seedSeconds": 36.7
+    }
+   ]
   },
   "2014|ניל·קשב·רפאל": {
    "id": "2014|ניל·קשב·רפאל",
@@ -1397591,7 +1400774,36 @@ window.SWIM_DATA = {
      "points": 254
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "00:31.14",
+     "seedSeconds": 31.14
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:50",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:16.45",
+     "seedSeconds": 76.45
+    }
+   ]
   },
   "2014|דניאל·פטקביץ'": {
    "id": "2014|דניאל·פטקביץ'",
@@ -1398315,7 +1401527,36 @@ window.SWIM_DATA = {
      "points": 220
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:29.81",
+     "seedSeconds": 89.81
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:50",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "01:21.62",
+     "seedSeconds": 81.62
+    }
+   ]
   },
   "2014|חשצנסקי·לירן": {
    "id": "2014|חשצנסקי·לירן",
@@ -1401054,7 +1404295,22 @@ window.SWIM_DATA = {
      "points": 177
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:07",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:26.66",
+     "seedSeconds": 86.66
+    }
+   ]
   },
   "2014|דילן·נעים": {
    "id": "2014|דילן·נעים",
@@ -1402010,7 +1405266,36 @@ window.SWIM_DATA = {
      "points": 134
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:25",
+     "heat": "3",
+     "lane": "6",
+     "seedStr": "01:19.89",
+     "seedSeconds": 79.89
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:07",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "01:34.51",
+     "seedSeconds": 94.51
+    }
+   ]
   },
   "2015|טימופיי·מורוזוב": {
    "id": "2015|טימופיי·מורוזוב",
@@ -1402891,7 +1406176,36 @@ window.SWIM_DATA = {
      "points": 253
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:31",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:20.82",
+     "seedSeconds": 80.82
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:13",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "01:40.37",
+     "seedSeconds": 100.37
+    }
+   ]
   },
   "2014|היבל·עדי": {
    "id": "2014|היבל·עדי",
@@ -1404365,7 +1407679,36 @@ window.SWIM_DATA = {
      "points": 203
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "00:33.24",
+     "seedSeconds": 33.24
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:44",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:21.15",
+     "seedSeconds": 81.15
+    }
+   ]
   },
   "2014|דין·מירונוב": {
    "id": "2014|דין·מירונוב",
@@ -1404740,7 +1408083,36 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:48",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:33.53",
+     "seedSeconds": 93.53
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:13",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "01:51.41",
+     "seedSeconds": 111.41
+    }
+   ]
   },
   "2014|אדריאן·גומס·פומנטה": {
    "id": "2014|אדריאן·גומס·פומנטה",
@@ -1478305,7 +1481677,36 @@ window.SWIM_DATA = {
      "points": 565
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:57",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "02:27.39",
+     "seedSeconds": 147.39
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:59",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "00:29.27",
+     "seedSeconds": 29.27
+    }
+   ]
   },
   "2013|לבד·קורל": {
    "id": "2013|לבד·קורל",
@@ -1481082,7 +1484483,50 @@ window.SWIM_DATA = {
      "points": 171
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:58.90",
+     "seedSeconds": 118.9
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "00:34.88",
+     "seedSeconds": 34.88
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "12:01",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:44.59",
+     "seedSeconds": 104.59
+    }
+   ]
   },
   "2008|חלואני·רים": {
    "id": "2008|חלואני·רים",
@@ -1521024,7 +1524468,50 @@ window.SWIM_DATA = {
      "points": 289
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "00:29.57",
+     "seedSeconds": 29.57
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "11:33",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:04.82",
+     "seedSeconds": 64.82
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "startTime": "11:53",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:15.36",
+     "seedSeconds": 75.36
+    }
+   ]
   },
   "2013|שהם·שוורצמן": {
    "id": "2013|שהם·שוורצמן",
@@ -1528818,7 +1532305,36 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:53",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:19.42",
+     "seedSeconds": 79.42
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:15",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:17.35",
+     "seedSeconds": 77.35
+    }
+   ]
   },
   "2013|גבריאל·גריג": {
    "id": "2013|גבריאל·גריג",
@@ -1539172,7 +1542688,50 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:34.63",
+     "seedSeconds": 34.63
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:27",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:16.24",
+     "seedSeconds": 76.24
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:11",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "01:22.05",
+     "seedSeconds": 82.05
+    }
+   ]
   },
   "2016|אמיליה·רום": {
    "id": "2016|אמיליה·רום",
@@ -1541141,7 +1544700,36 @@ window.SWIM_DATA = {
      "points": 338
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "00:29.37",
+     "seedSeconds": 29.37
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:33",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:05.03",
+     "seedSeconds": 65.03
+    }
+   ]
   },
   "2015|גבאי·עמוס": {
    "id": "2015|גבאי·עמוס",
@@ -1541996,7 +1545584,36 @@ window.SWIM_DATA = {
      "points": 155
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "00:37.01",
+     "seedSeconds": 37.01
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:23",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:20.47",
+     "seedSeconds": 80.47
+    }
+   ]
   },
   "2015|דעבוס·עמר": {
    "id": "2015|דעבוס·עמר",
@@ -1551467,7 +1555084,36 @@ window.SWIM_DATA = {
      "points": 159
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "00:32.01",
+     "seedSeconds": 32.01
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:44",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:28.01",
+     "seedSeconds": 88.01
+    }
+   ]
   },
   "2015|אדם·לאלזר": {
    "id": "2015|אדם·לאלזר",
@@ -1554894,7 +1558540,36 @@ window.SWIM_DATA = {
      "points": 245
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "00:31.28",
+     "seedSeconds": 31.28
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:31",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:07.48",
+     "seedSeconds": 67.48
+    }
+   ]
   },
   "2014|איתמר·קומיסר": {
    "id": "2014|איתמר·קומיסר",
@@ -1564352,7 +1568027,36 @@ window.SWIM_DATA = {
      "points": 334
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:46",
+     "heat": "1",
+     "lane": "6",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "12:11",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:19.16",
+     "seedSeconds": 79.16
+    }
+   ]
   },
   "2014|ברודזל·שלומה": {
    "id": "2014|ברודזל·שלומה",
@@ -1569324,7 +1573028,36 @@ window.SWIM_DATA = {
      "points": 412
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:57",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "02:40.06",
+     "seedSeconds": 160.06
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:05",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "02:28.97",
+     "seedSeconds": 148.97
+    }
+   ]
   },
   "2014|ליאל·פוחוביצקי": {
    "id": "2014|ליאל·פוחוביצקי",
@@ -1645193,7 +1648926,36 @@ window.SWIM_DATA = {
      "points": 265
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:36",
+     "heat": "4",
+     "lane": "2",
+     "seedStr": "01:41.01",
+     "seedSeconds": 101.01
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:31",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "03:20.65",
+     "seedSeconds": 200.65
+    }
+   ]
   },
   "2015|גולדהירש·נועם": {
    "id": "2015|גולדהירש·נועם",
@@ -1648342,7 +1652104,36 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:39.49",
+     "seedSeconds": 39.49
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:57",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "01:39.19",
+     "seedSeconds": 99.19
+    }
+   ]
   },
   "2016|סופיה·סטפנקוב": {
    "id": "2016|סופיה·סטפנקוב",
@@ -1660557,7 +1664348,36 @@ window.SWIM_DATA = {
      "points": 88
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:17",
+     "heat": "1",
+     "lane": "6",
+     "seedStr": "01:35.94",
+     "seedSeconds": 95.94
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:59",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:35.86",
+     "seedSeconds": 95.86
+    }
+   ]
   },
   "2016|זחרוצקין·נועם": {
    "id": "2016|זחרוצקין·נועם",
@@ -1663480,7 +1667300,36 @@ window.SWIM_DATA = {
      "points": 174
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:32.93",
+     "seedSeconds": 32.93
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:37",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:25.34",
+     "seedSeconds": 85.34
+    }
+   ]
   },
   "2016|מקסים·קומיסרוב": {
    "id": "2016|מקסים·קומיסרוב",
@@ -1664552,7 +1668401,50 @@ window.SWIM_DATA = {
      "points": 100
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "00:36.73",
+     "seedSeconds": 36.73
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:17",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:26.26",
+     "seedSeconds": 86.26
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:37",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2016|כהן·לביא": {
    "id": "2016|כהן·לביא",
@@ -1666515,7 +1670407,36 @@ window.SWIM_DATA = {
      "points": 219
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "00:37.21",
+     "seedSeconds": 37.21
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:57",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "01:33.25",
+     "seedSeconds": 93.25
+    }
+   ]
   },
   "2016|ליהי·שרעבי": {
    "id": "2016|ליהי·שרעבי",
@@ -1667199,7 +1671120,36 @@ window.SWIM_DATA = {
      "points": 108
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "00:37.09",
+     "seedSeconds": 37.09
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:35",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:50.59",
+     "seedSeconds": 110.59
+    }
+   ]
   },
   "2016|אמה·קרפיבין": {
    "id": "2016|אמה·קרפיבין",
@@ -1670275,7 +1674225,50 @@ window.SWIM_DATA = {
      "points": 175
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "00:38.02",
+     "seedSeconds": 38.02
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:15",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:18.91",
+     "seedSeconds": 78.91
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:35",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:39.00",
+     "seedSeconds": 99.0
+    }
+   ]
   },
   "2016|אריאל·מרון": {
    "id": "2016|אריאל·מרון",
@@ -1671177,7 +1675170,36 @@ window.SWIM_DATA = {
      "points": 125
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:47.47",
+     "seedSeconds": 107.47
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "11:17",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:24.36",
+     "seedSeconds": 84.36
+    }
+   ]
   },
   "2016|אמיטון·שון": {
    "id": "2016|אמיטון·שון",
@@ -1671847,7 +1675869,50 @@ window.SWIM_DATA = {
      "points": 164
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:46.38",
+     "seedSeconds": 106.38
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:37",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:43.51",
+     "seedSeconds": 103.51
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:59",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:31.33",
+     "seedSeconds": 91.33
+    }
+   ]
   },
   "2016|יונתן·סומשיק·רומן": {
    "id": "2016|יונתן·סומשיק·רומן",
@@ -1673851,7 +1677916,50 @@ window.SWIM_DATA = {
      "points": 198
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "00:38.60",
+     "seedSeconds": 38.6
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:15",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:20.88",
+     "seedSeconds": 80.88
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:55",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2016|דניאל·פוליאקוב": {
    "id": "2016|דניאל·פוליאקוב",
@@ -1677864,7 +1681972,36 @@ window.SWIM_DATA = {
      "points": 245
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:36",
+     "heat": "4",
+     "lane": "5",
+     "seedStr": "01:41.88",
+     "seedSeconds": 101.88
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:24",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2016|טיבין·מרתה": {
    "id": "2016|טיבין·מרתה",
@@ -1678175,7 +1682312,50 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "00:38.64",
+     "seedSeconds": 38.64
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:15",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:20.00",
+     "seedSeconds": 80.0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:57",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "01:29.28",
+     "seedSeconds": 89.28
+    }
+   ]
   },
   "2016|צליל·קפלון": {
    "id": "2016|צליל·קפלון",
@@ -1679067,7 +1683247,50 @@ window.SWIM_DATA = {
      "points": 92
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:17",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:16.72",
+     "seedSeconds": 76.72
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:37",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:45.60",
+     "seedSeconds": 105.6
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:59",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:31.25",
+     "seedSeconds": 91.25
+    }
+   ]
   },
   "2016|חסן·כתה": {
    "id": "2016|חסן·כתה",
@@ -1680318,7 +1684541,36 @@ window.SWIM_DATA = {
      "points": 219
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:34",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "01:52.25",
+     "seedSeconds": 112.25
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:31",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|גולדשטיין·ענבר": {
    "id": "2015|גולדשטיין·ענבר",
@@ -1689040,7 +1693292,36 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "00:40.31",
+     "seedSeconds": 40.31
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:57",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:35.89",
+     "seedSeconds": 95.89
+    }
+   ]
   },
   "2016|אטינגר·אלה": {
    "id": "2016|אטינגר·אלה",
@@ -1691593,7 +1695874,36 @@ window.SWIM_DATA = {
      "points": 218
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:19",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:23.09",
+     "seedSeconds": 83.09
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:03",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "01:31.81",
+     "seedSeconds": 91.81
+    }
+   ]
   },
   "2015|אימרי·מיניס": {
    "id": "2015|אימרי·מיניס",
@@ -1691914,7 +1696224,36 @@ window.SWIM_DATA = {
      "points": 267
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:19",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "01:22.93",
+     "seedSeconds": 82.93
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:01",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|הדר·שייביץ": {
    "id": "2015|הדר·שייביץ",
@@ -1692081,7 +1696420,36 @@ window.SWIM_DATA = {
      "points": 183
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "00:34.38",
+     "seedSeconds": 34.38
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:25",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "01:19.61",
+     "seedSeconds": 79.61
+    }
+   ]
   },
   "2016|יובל·שנון": {
    "id": "2016|יובל·שנון",
@@ -1719993,7 +1724361,50 @@ window.SWIM_DATA = {
      "points": 195
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "00:35.05",
+     "seedSeconds": 35.05
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:25",
+     "heat": "3",
+     "lane": "3",
+     "seedStr": "01:12.63",
+     "seedSeconds": 72.63
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:44",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:30.93",
+     "seedSeconds": 90.93
+    }
+   ]
   },
   "2016|מזוז·רפאל": {
    "id": "2016|מזוז·רפאל",
@@ -1730928,7 +1735339,36 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:55",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:17",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "2:16.60",
+     "seedSeconds": 136.6
+    }
+   ]
   },
   "2016|לייבסקי·מרק": {
    "id": "2016|לייבסקי·מרק",
@@ -1752052,7 +1756492,36 @@ window.SWIM_DATA = {
      "points": 281
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:50",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "03:17.80",
+     "seedSeconds": 197.8
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:31",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "03:16.76",
+     "seedSeconds": 196.76
+    }
+   ]
   },
   "2013|גאיה·צ'אק": {
    "id": "2013|גאיה·צ'אק",
@@ -1753728,7 +1758197,50 @@ window.SWIM_DATA = {
      "points": 121
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "00:44.28",
+     "seedSeconds": 44.28
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:15",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "01:35.82",
+     "seedSeconds": 95.82
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "12:17",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "02:12.16",
+     "seedSeconds": 132.16
+    }
+   ]
   },
   "2016|חייטמן·נטע": {
    "id": "2016|חייטמן·נטע",
@@ -1754255,7 +1758767,36 @@ window.SWIM_DATA = {
      "points": 155
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 גב",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:00",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "03:28.01",
+     "seedSeconds": 208.01
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:41",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2014|גלוטוב·דוידוב·ורלם": {
    "id": "2014|גלוטוב·דוידוב·ורלם",
@@ -1754628,7 +1759169,22 @@ window.SWIM_DATA = {
      "points": 140
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:44",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "01:45.65",
+     "seedSeconds": 105.65
+    }
+   ]
   },
   "2016|יאן·קפובסקי": {
    "id": "2016|יאן·קפובסקי",
@@ -1756794,7 +1761350,36 @@ window.SWIM_DATA = {
      "points": 139
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:37",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:18",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2014|בר·מתן": {
    "id": "2014|בר·מתן",
@@ -1756974,7 +1761559,36 @@ window.SWIM_DATA = {
      "points": 187
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:41",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:22",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "03:07.00",
+     "seedSeconds": 187.0
+    }
+   ]
   },
   "2015|ליה·מרידור·קידרון": {
    "id": "2015|ליה·מרידור·קידרון",
@@ -1757334,7 +1761948,36 @@ window.SWIM_DATA = {
      "points": 173
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:36",
+     "heat": "4",
+     "lane": "1",
+     "seedStr": "01:47.44",
+     "seedSeconds": 107.44
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:31",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "03:36.98",
+     "seedSeconds": 216.98
+    }
+   ]
   },
   "2016|זאנה·מיה": {
    "id": "2016|זאנה·מיה",
@@ -1757553,7 +1762196,36 @@ window.SWIM_DATA = {
      "points": 153
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:34",
+     "heat": "3",
+     "lane": "5",
+     "seedStr": "01:58.77",
+     "seedSeconds": 118.77
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:24",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2016|ליה·קריסטל": {
    "id": "2016|ליה·קריסטל",
@@ -1757772,7 +1762444,36 @@ window.SWIM_DATA = {
      "points": 141
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:34",
+     "heat": "3",
+     "lane": "2",
+     "seedStr": "01:57.68",
+     "seedSeconds": 117.68
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 מעורב אישי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:28",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2016|עמית·פולג": {
    "id": "2016|עמית·פולג",
@@ -1757991,7 +1762692,22 @@ window.SWIM_DATA = {
      "points": 137
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:34",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "02:07.44",
+     "seedSeconds": 127.44
+    }
+   ]
   },
   "2017|אוליביה·כץ": {
    "id": "2017|אוליביה·כץ",
@@ -1758481,7 +1763197,22 @@ window.SWIM_DATA = {
      "points": 131
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:32",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "02:11.27",
+     "seedSeconds": 131.27
+    }
+   ]
   },
   "2016|אדל·רוזין": {
    "id": "2016|אדל·רוזין",
@@ -1760300,7 +1765031,36 @@ window.SWIM_DATA = {
      "points": 133
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:43",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "01:54.90",
+     "seedSeconds": 114.9
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:37",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|בן·סגל": {
    "id": "2015|בן·סגל",
@@ -1761202,7 +1765962,22 @@ window.SWIM_DATA = {
      "points": 105
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:44",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "01:49.34",
+     "seedSeconds": 109.34
+    }
+   ]
   },
   "2016|עדן·שביט": {
    "id": "2016|עדן·שביט",
@@ -1761408,7 +1766183,22 @@ window.SWIM_DATA = {
      "points": 96
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:43",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "02:09.52",
+     "seedSeconds": 129.52
+    }
+   ]
   },
   "2017|וולינסקי·עומר": {
    "id": "2017|וולינסקי·עומר",
@@ -1763162,7 +1767952,36 @@ window.SWIM_DATA = {
      "points": 132
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "00:40.84",
+     "seedSeconds": 40.84
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:17",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "01:27.30",
+     "seedSeconds": 87.3
+    }
+   ]
   },
   "2016|בן·בנימין·ברינקר": {
    "id": "2016|בן·בנימין·ברינקר",
@@ -1832257,7 +1837076,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:34",
+     "heat": "3",
+     "lane": "4",
+     "seedStr": "01:56.70",
+     "seedSeconds": 116.7
+    }
+   ]
   },
   "2015|בנדרסקי·גלי": {
    "id": "2015|בנדרסקי·גלי",
@@ -1832411,7 +1837245,36 @@ window.SWIM_DATA = {
      "points": 166
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:32",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "02:19.33",
+     "seedSeconds": 139.33
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:57",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|הופמן·ליה": {
    "id": "2015|הופמן·ליה",
@@ -1837441,7 +1842304,22 @@ window.SWIM_DATA = {
      "points": 131
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:55.12",
+     "seedSeconds": 115.12
+    }
+   ]
   },
   "2017|דניאל·כהן": {
    "id": "2017|דניאל·כהן",
@@ -1838392,7 +1843270,36 @@ window.SWIM_DATA = {
      "points": 90
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "00:39.14",
+     "seedSeconds": 39.14
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:17",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "01:28.88",
+     "seedSeconds": 88.88
+    }
+   ]
   },
   "2016|קירה·קריוצקוב": {
    "id": "2016|קירה·קריוצקוב",
@@ -1844334,7 +1849241,22 @@ window.SWIM_DATA = {
      "points": 139
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "00:44.06",
+     "seedSeconds": 44.06
+    }
+   ]
   },
   "2017|מחאמיד·ניל": {
    "id": "2017|מחאמיד·ניל",
@@ -1844879,7 +1849801,22 @@ window.SWIM_DATA = {
      "points": 330
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "גברים 15-99",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "00:28.78",
+     "seedSeconds": 28.78
+    }
+   ]
   },
   "2010|דוידוביץ·מיכאל": {
    "id": "2010|דוידוביץ·מיכאל",
@@ -1844981,7 +1849918,22 @@ window.SWIM_DATA = {
      "points": 337
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "גברים 15-99",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:28.57",
+     "seedSeconds": 28.57
+    }
+   ]
   },
   "2009|איתן·בר·טל": {
    "id": "2009|איתן·בר·טל",
@@ -1845309,7 +1850261,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "גברים 15-99",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "00:34.75",
+     "seedSeconds": 34.75
+    }
+   ]
   },
   "2016|אמיר·טיארה": {
    "id": "2016|אמיר·טיארה",
@@ -1846034,7 +1851001,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "00:47.48",
+     "seedSeconds": 47.48
+    }
+   ]
   },
   "2017|אבו·ודיע·עטא": {
    "id": "2017|אבו·ודיע·עטא",
@@ -1846390,7 +1851372,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "00:47.46",
+     "seedSeconds": 47.46
+    }
+   ]
   },
   "2017|ורד·עאשור": {
    "id": "2017|ורד·עאשור",
@@ -1847964,7 +1852961,22 @@ window.SWIM_DATA = {
      "points": 206
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "00:33.67",
+     "seedSeconds": 33.67
+    }
+   ]
   },
   "2012|גריבסקי·טל": {
    "id": "2012|גריבסקי·טל",
@@ -1853713,7 +1858725,22 @@ window.SWIM_DATA = {
      "points": 102
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנים 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:56",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "00:52.27",
+     "seedSeconds": 52.27
+    }
+   ]
   },
   "2017|אייל·ברכה": {
    "id": "2017|אייל·ברכה",
@@ -1853854,7 +1858881,22 @@ window.SWIM_DATA = {
      "points": 96
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנים 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:56",
+     "heat": "2",
+     "lane": "4",
+     "seedStr": "00:51.21",
+     "seedSeconds": 51.21
+    }
+   ]
   },
   "2015|אלדין·חלף·עז": {
    "id": "2015|אלדין·חלף·עז",
@@ -1854469,7 +1859511,36 @@ window.SWIM_DATA = {
      "points": 162
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:41",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:37",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2014|מעיין·קגנה": {
    "id": "2014|מעיין·קגנה",
@@ -1855280,7 +1860351,36 @@ window.SWIM_DATA = {
      "points": 122
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "00:40.06",
+     "seedSeconds": 40.06
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "12:05",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2018|איידן·חייק": {
    "id": "2018|איידן·חייק",
@@ -1873025,7 +1878125,50 @@ window.SWIM_DATA = {
      "points": 187
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "00:37.39",
+     "seedSeconds": 37.39
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:27",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:46",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "01:42.75",
+     "seedSeconds": 102.75
+    }
+   ]
   },
   "2014|מינייב·מרגריטה": {
    "id": "2014|מינייב·מרגריטה",
@@ -1873192,7 +1878335,36 @@ window.SWIM_DATA = {
      "points": 209
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "01:44.92",
+     "seedSeconds": 104.92
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "12:09",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2013|ליאת·ליבסטר": {
    "id": "2013|ליאת·ליבסטר",
@@ -1873320,7 +1878492,22 @@ window.SWIM_DATA = {
      "points": 340
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:02",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2016|ארד·בן·משה": {
    "id": "2016|ארד·בן·משה",
@@ -1898555,7 +1903742,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2013|איתן·פבלוב": {
    "id": "2013|איתן·פבלוב",
@@ -1898592,7 +1903794,22 @@ window.SWIM_DATA = {
      "points": 232
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:31.70",
+     "seedSeconds": 31.7
+    }
+   ]
   },
   "2012|מובין·עוויסאת": {
    "id": "2012|מובין·עוויסאת",
@@ -1898629,7 +1903846,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "גברים 15-99",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "00:33.06",
+     "seedSeconds": 33.06
+    }
+   ]
   },
   "2014|אלפסי·אריאל·קמחי": {
    "id": "2014|אלפסי·אריאל·קמחי",
@@ -1898666,7 +1903898,22 @@ window.SWIM_DATA = {
      "points": 162
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "00:35.00",
+     "seedSeconds": 35.0
+    }
+   ]
   },
   "2014|גבאי·ניתאי": {
    "id": "2014|גבאי·ניתאי",
@@ -1898777,7 +1904024,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "2",
+     "lane": "6",
+     "seedStr": "00:38.00",
+     "seedSeconds": 38.0
+    }
+   ]
   },
   "2014|אדם·עוויסאת": {
    "id": "2014|אדם·עוויסאת",
@@ -1898814,7 +1904076,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:38.55",
+     "seedSeconds": 38.55
+    }
+   ]
   },
   "2016|דניאל·כרמי·מזרחי": {
    "id": "2016|דניאל·כרמי·מזרחי",
@@ -1899371,7 +1904648,50 @@ window.SWIM_DATA = {
      "points": 154
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:15",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "01:35.20",
+     "seedSeconds": 95.2
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 גב",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "11:55",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:40.31",
+     "seedSeconds": 100.31
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חזה",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "startTime": "12:17",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "01:56.24",
+     "seedSeconds": 116.24
+    }
+   ]
   },
   "2016|טולסטונוג·מיה": {
    "id": "2016|טולסטונוג·מיה",
@@ -1903458,7 +1908778,36 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "17:41",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:28",
+     "heat": "5",
+     "lane": "4",
+     "seedStr": "02:04.91",
+     "seedSeconds": 124.91
+    }
+   ]
   },
   "2015|בכר·עידן": {
    "id": "2015|בכר·עידן",
@@ -1904978,7 +1910327,22 @@ window.SWIM_DATA = {
      "points": 73
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:30",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2018|יעל·סודקוב": {
    "id": "2018|יעל·סודקוב",
@@ -1907232,7 +1912596,22 @@ window.SWIM_DATA = {
      "points": 79
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנות 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:54",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2016|אלה·בן·עטר": {
    "id": "2016|אלה·בן·עטר",
@@ -1907447,7 +1912826,36 @@ window.SWIM_DATA = {
      "points": 142
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:37",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:18",
+     "heat": "2",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|זוהר·ספיר": {
    "id": "2015|זוהר·ספיר",
@@ -1907623,7 +1913031,36 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "6",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "11:23",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "01:26.13",
+     "seedSeconds": 86.13
+    }
+   ]
   },
   "2018|ברקו·שמיר·תומר": {
    "id": "2018|ברקו·שמיר·תומר",
@@ -1907660,7 +1913097,22 @@ window.SWIM_DATA = {
      "points": 50
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנים 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:55",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2016|לוי·נבו": {
    "id": "2016|לוי·נבו",
@@ -1907697,7 +1913149,22 @@ window.SWIM_DATA = {
      "points": 94
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:37",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2017|בניטה·דניאל": {
    "id": "2017|בניטה·דניאל",
@@ -1907871,7 +1913338,22 @@ window.SWIM_DATA = {
      "points": 44
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנים 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:55",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2017|טל·מוסקוביץ": {
    "id": "2017|טל·מוסקוביץ",
@@ -1915554,7 +1921036,22 @@ window.SWIM_DATA = {
      "points": 53
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנות 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:54",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2017|עלמה·עתיר": {
    "id": "2017|עלמה·עתיר",
@@ -1915591,7 +1921088,22 @@ window.SWIM_DATA = {
      "points": 65
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנות 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:54",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2019|אלי·מגורי·קסטן": {
    "id": "2019|אלי·מגורי·קסטן",
@@ -1915975,7 +1921487,22 @@ window.SWIM_DATA = {
      "points": 30
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנות 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:54",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2019|גלי·פרנס": {
    "id": "2019|גלי·פרנס",
@@ -1916688,7 +1922215,22 @@ window.SWIM_DATA = {
      "points": 43
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנים 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:55",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2018|אביתר·שובל": {
    "id": "2018|אביתר·שובל",
@@ -1916775,7 +1922317,22 @@ window.SWIM_DATA = {
      "points": 33
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנים 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:56",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2018|מרגוליס·ראם": {
    "id": "2018|מרגוליס·ראם",
@@ -1916875,7 +1922432,22 @@ window.SWIM_DATA = {
      "points": 49
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנים 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:56",
+     "heat": "2",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2017|יוסף·משה·פוגל": {
    "id": "2017|יוסף·משה·פוגל",
@@ -1919665,7 +1925237,36 @@ window.SWIM_DATA = {
      "points": 164
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:41",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 מעורב אישי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:48",
+     "heat": "4",
+     "lane": "1",
+     "seedStr": "01:29.78",
+     "seedSeconds": 89.78
+    }
+   ]
   },
   "2014|בליץ·תמר": {
    "id": "2014|בליץ·תמר",
@@ -1919715,7 +1925316,22 @@ window.SWIM_DATA = {
      "points": 188
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "18:02",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2015|אמה·שץ": {
    "id": "2015|אמה·שץ",
@@ -1919765,7 +1925381,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:57",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2003|גל·מרוז": {
    "id": "2003|גל·מרוז",
@@ -1919965,7 +1925596,36 @@ window.SWIM_DATA = {
      "points": 410
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 פרפר",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:00",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:22",
+     "heat": "3",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2014|חשפר·יונתן": {
    "id": "2014|חשפר·יונתן",
@@ -1920327,7 +1925987,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2014|נובוגוצקי·נעם": {
    "id": "2014|נובוגוצקי·נעם",
@@ -1920351,7 +1926026,22 @@ window.SWIM_DATA = {
      "points": 0
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2013|אדם·פוזביץ": {
    "id": "2013|אדם·פוזביץ",
@@ -1920880,7 +1926570,36 @@ window.SWIM_DATA = {
      "points": 161
     }
    ],
-   "future": []
+   "future": [
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "50 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "00:00",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "00:36.53",
+     "seedSeconds": 36.53
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "startTime": "11:21",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   },
   "2017|חיר·לים": {
    "id": "2017|חיר·לים",
@@ -1923932,9 +1929651,148 @@ window.SWIM_DATA = {
     }
    ],
    "future": []
+  },
+  "2016|נועה·קורמן": {
+   "id": "2016|נועה·קורמן",
+   "displayName": "נועה קורמן",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי תל אביב"
+   ],
+   "past": [],
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "נשים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:30",
+     "heat": "1",
+     "lane": "4",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
+  },
+  "2016|אפלבאום·רם": {
+   "id": "2016|אפלבאום·רם",
+   "displayName": "רם אפלבאום",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי תל אביב"
+   ],
+   "past": [],
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "16:41",
+     "heat": "1",
+     "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
+  },
+  "2012|אסף·כנען": {
+   "id": "2012|אסף·כנען",
+   "displayName": "אסף כנען",
+   "birthYear": 2012,
+   "clubs": [
+    "מכבי א.ס. רמת השרון"
+   ],
+   "past": [],
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "100 חזה",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:43",
+     "heat": "2",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "200 חופשי",
+     "category": "גברים 10-99",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "18:18",
+     "heat": "2",
+     "lane": "3",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
+  },
+  "2017|אופיר·יובל": {
+   "id": "2017|אופיר·יובל",
+   "displayName": "יובל אופיר",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי תל אביב"
+   ],
+   "past": [],
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנות 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:54",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
+  },
+  "2017|אלחנטי·פלג": {
+   "id": "2017|אלחנטי·פלג",
+   "displayName": "פלג אלחנטי",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי תל אביב"
+   ],
+   "past": [],
+   "future": [
+    {
+     "date": "2026-12-11",
+     "competition": "ליגה מס' 3- צעירים מכבי תל אביב - 11/12/2026",
+     "compId": 16167,
+     "event": "50 גב",
+     "category": "בנים 9-10",
+     "poolLength": 25,
+     "club": "מכבי תל אביב",
+     "startTime": "17:55",
+     "heat": "1",
+     "lane": "3",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
   }
  },
- "lastChecked": "2026-11-30 00:00",
- "newThisRun": 1350,
+ "lastChecked": "2026-12-01 08:39",
+ "newThisRun": 0,
  "newComps": []
 };
