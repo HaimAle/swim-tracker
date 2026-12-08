@@ -1,9 +1,9 @@
 // Auto-generated from swim.db
 window.SWIM_DATA = {
- "generated": "2026-11-30",
+ "generated": "2026-12-08",
  "source": "isr.org.il  →  loglig.com  (SQLite backend)",
  "isSeedSample": false,
- "swimmerCount": 6957,
+ "swimmerCount": 6960,
  "swimmers": {
   "2006|יבגניה·קליימן": {
    "id": "2006|יבגניה·קליימן",
@@ -2505,6 +2505,19 @@ window.SWIM_DATA = {
      "seconds": 32.58,
      "place": "9",
      "points": 396
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 גב",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "02:32.66",
+     "seconds": 152.66,
+     "place": "1",
+     "points": 462
     }
    ],
    "future": []
@@ -5617,6 +5630,45 @@ window.SWIM_DATA = {
      "seconds": 32.17,
      "place": "8",
      "points": 412
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:12.41",
+     "seconds": 72.41,
+     "place": "1",
+     "points": 415
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 גב",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "02:33.87",
+     "seconds": 153.87,
+     "place": "2",
+     "points": 451
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "02:41.11",
+     "seconds": 161.11,
+     "place": "1",
+     "points": 430
     }
    ],
    "future": []
@@ -9015,6 +9067,19 @@ window.SWIM_DATA = {
      "seconds": 34.93,
      "place": "18",
      "points": 321
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:30.98",
+     "seconds": 30.98,
+     "place": "1",
+     "points": 400
     }
    ],
    "future": []
@@ -9937,38 +10002,35 @@ window.SWIM_DATA = {
      "seconds": 73.78,
      "place": "23",
      "points": 416
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:32",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "00:33.89",
-     "seedSeconds": 33.89
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:57",
-     "heat": "10",
-     "lane": "5",
-     "seedStr": "01:08.77",
-     "seedSeconds": 68.77
+     "timeStr": "01:04.40",
+     "seconds": 64.4,
+     "place": "4",
+     "points": 475
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:33.11",
+     "seconds": 33.11,
+     "place": "2",
+     "points": 442
     }
-   ]
+   ],
+   "future": []
   },
   "2010|עדינה·קגן": {
    "id": "2010|עדינה·קגן",
@@ -11288,6 +11350,32 @@ window.SWIM_DATA = {
      "seconds": 37.23,
      "place": "25",
      "points": 265
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:09.80",
+     "seconds": 69.8,
+     "place": "3",
+     "points": 373
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:31.55",
+     "seconds": 31.55,
+     "place": "2",
+     "points": 378
     }
    ],
    "future": []
@@ -13220,6 +13308,45 @@ window.SWIM_DATA = {
      "seconds": 33.77,
      "place": "15",
      "points": 356
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:08.20",
+     "seconds": 68.2,
+     "place": "2",
+     "points": 399
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "02:33.51",
+     "seconds": 153.51,
+     "place": "3",
+     "points": 371
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "400 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "05:20.03",
+     "seconds": 320.03,
+     "place": "2",
+     "points": 372
     }
    ],
    "future": []
@@ -14659,6 +14786,45 @@ window.SWIM_DATA = {
      "seconds": 35.9,
      "place": "21",
      "points": 296
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "4",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 גב",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "5",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "11",
+     "points": 0
     }
    ],
    "future": []
@@ -19132,6 +19298,32 @@ window.SWIM_DATA = {
      "seconds": 33.31,
      "place": "11",
      "points": 371
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "02:44.88",
+     "seconds": 164.88,
+     "place": "3",
+     "points": 401
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "400 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "05:04.84",
+     "seconds": 304.84,
+     "place": "1",
+     "points": 430
     }
    ],
    "future": []
@@ -21592,6 +21784,19 @@ window.SWIM_DATA = {
      "seconds": 32.48,
      "place": "86",
      "points": 347
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "02:31.29",
+     "seconds": 151.29,
+     "place": "2",
+     "points": 387
     }
    ],
    "future": []
@@ -24845,6 +25050,45 @@ window.SWIM_DATA = {
      "seconds": 30.66,
      "place": "24",
      "points": 336
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "00:57.57",
+     "seconds": 57.57,
+     "place": "6",
+     "points": 472
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:16.68",
+     "seconds": 76.68,
+     "place": "2",
+     "points": 374
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "400 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "04:46.29",
+     "seconds": 286.29,
+     "place": "1",
+     "points": 407
     }
    ],
    "future": []
@@ -31353,6 +31597,45 @@ window.SWIM_DATA = {
      "seconds": 26.12,
      "place": "5",
      "points": 543
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:55.80",
+     "seconds": 55.8,
+     "place": "3",
+     "points": 518
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:07.28",
+     "seconds": 67.28,
+     "place": "5",
+     "points": 356
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:24.77",
+     "seconds": 24.77,
+     "place": "1",
+     "points": 518
     }
    ],
    "future": []
@@ -33326,6 +33609,32 @@ window.SWIM_DATA = {
      "seconds": 27.53,
      "place": "7",
      "points": 464
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:00.71",
+     "seconds": 60.71,
+     "place": "1",
+     "points": 485
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:24.94",
+     "seconds": 24.94,
+     "place": "3",
+     "points": 508
     }
    ],
    "future": []
@@ -37173,6 +37482,32 @@ window.SWIM_DATA = {
      "seconds": 25.6,
      "place": "7",
      "points": 469
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:06.38",
+     "seconds": 66.38,
+     "place": "3",
+     "points": 385
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:26.90",
+     "seconds": 26.9,
+     "place": "8",
+     "points": 404
     }
    ],
    "future": []
@@ -40075,6 +40410,19 @@ window.SWIM_DATA = {
      "seconds": 31.21,
      "place": "27",
      "points": 318
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:26.94",
+     "seconds": 26.94,
+     "place": "9",
+     "points": 403
     }
    ],
    "future": []
@@ -42019,6 +42367,19 @@ window.SWIM_DATA = {
      "seconds": 29.84,
      "place": "20",
      "points": 364
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "11",
+     "points": 0
     }
    ],
    "future": []
@@ -50777,6 +51138,45 @@ window.SWIM_DATA = {
      "seconds": 28.96,
      "place": "15",
      "points": 398
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:09.34",
+     "seconds": 69.34,
+     "place": "4",
+     "points": 338
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:05.60",
+     "seconds": 65.6,
+     "place": "2",
+     "points": 384
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:26.79",
+     "seconds": 26.79,
+     "place": "6",
+     "points": 409
     }
    ],
    "future": []
@@ -52164,6 +52564,19 @@ window.SWIM_DATA = {
      "seconds": 28.49,
      "place": "12",
      "points": 419
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:06.73",
+     "seconds": 66.73,
+     "place": "3",
+     "points": 365
     }
    ],
    "future": []
@@ -55001,6 +55414,32 @@ window.SWIM_DATA = {
      "seconds": 67.34,
      "place": "48",
      "points": 369
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:06.74",
+     "seconds": 66.74,
+     "place": "4",
+     "points": 365
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "02:32.64",
+     "seconds": 152.64,
+     "place": "3",
+     "points": 331
     }
    ],
    "future": []
@@ -59768,6 +60207,45 @@ window.SWIM_DATA = {
      "seconds": 78.19,
      "place": "197",
      "points": 250
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:16.37",
+     "seconds": 76.37,
+     "place": "6",
+     "points": 253
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "DQ / SW 4.4",
+     "seconds": null,
+     "place": "13",
+     "points": 317
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:28.52",
+     "seconds": 28.52,
+     "place": "10",
+     "points": 339
     }
    ],
    "future": []
@@ -60859,6 +61337,45 @@ window.SWIM_DATA = {
      "seconds": 81.97,
      "place": "215",
      "points": 217
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:11.17",
+     "seconds": 71.17,
+     "place": "15",
+     "points": 250
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:17.95",
+     "seconds": 77.95,
+     "place": "8",
+     "points": 229
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:30.95",
+     "seconds": 30.95,
+     "place": "13",
+     "points": 265
     }
    ],
    "future": []
@@ -67714,22 +68231,6 @@ window.SWIM_DATA = {
      "seconds": 71.15,
      "place": "21",
      "points": 437
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:33",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:32.21",
-     "seedSeconds": 32.21
     },
     {
      "date": "2026-12-04",
@@ -67739,13 +68240,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:09",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:29.78",
-     "seedSeconds": 149.78
+     "timeStr": "02:43.40",
+     "seconds": 163.4,
+     "place": "1",
+     "points": 376
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:34.43",
+     "seconds": 34.43,
+     "place": "1",
+     "points": 393
     }
-   ]
+   ],
+   "future": []
   },
   "2007|זרחין·נטע": {
    "id": "2007|זרחין·נטע",
@@ -75468,22 +75982,6 @@ window.SWIM_DATA = {
      "seconds": 30.93,
      "place": "52",
      "points": 402
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "00:30.93",
-     "seedSeconds": 30.93
     },
     {
      "date": "2026-12-04",
@@ -75493,13 +75991,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:42",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "02:40.65",
-     "seedSeconds": 160.65
+     "timeStr": "02:40.00",
+     "seconds": 160.0,
+     "place": "2",
+     "points": 327
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:31.74",
+     "seconds": 31.74,
+     "place": "1",
+     "points": 372
     }
-   ]
+   ],
+   "future": []
   },
   "2007|ויינטרוב·חזן·ליה": {
    "id": "2007|ויינטרוב·חזן·ליה",
@@ -78254,9 +78765,7 @@ window.SWIM_DATA = {
      "seconds": 31.8,
      "place": "58",
      "points": 370
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -78265,11 +78774,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "00:30.00",
-     "seedSeconds": 30.0
+     "timeStr": "00:32.98",
+     "seconds": 32.98,
+     "place": "4",
+     "points": 331
     },
     {
      "date": "2026-12-04",
@@ -78279,13 +78787,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:21",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:33.78",
-     "seedSeconds": 33.78
+     "timeStr": "00:36.78",
+     "seconds": 36.78,
+     "place": "2",
+     "points": 275
     }
-   ]
+   ],
+   "future": []
   },
   "2009|ארנר·מירב·רוני": {
    "id": "2009|ארנר·מירב·רוני",
@@ -105236,22 +105744,6 @@ window.SWIM_DATA = {
      "seconds": 28.27,
      "place": "118",
      "points": 348
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:18",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "00:27.70",
-     "seedSeconds": 27.7
     },
     {
      "date": "2026-12-04",
@@ -105261,13 +105753,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:37",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "00:33.64",
-     "seedSeconds": 33.64
+     "timeStr": "00:33.96",
+     "seconds": 33.96,
+     "place": "3",
+     "points": 275
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:27.90",
+     "seconds": 27.9,
+     "place": "8",
+     "points": 362
     }
-   ]
+   ],
+   "future": []
   },
   "2009|גוטגליק·יואב": {
    "id": "2009|גוטגליק·יואב",
@@ -119225,9 +119730,7 @@ window.SWIM_DATA = {
      "seconds": 40.16,
      "place": "25",
      "points": 352
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -119236,11 +119739,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "00:32.50",
-     "seedSeconds": 32.5
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "55",
+     "points": 0
     },
     {
      "date": "2026-12-04",
@@ -119250,13 +119752,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:28",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:39.88",
-     "seedSeconds": 39.88
+     "timeStr": "00:40.44",
+     "seconds": 40.44,
+     "place": "1",
+     "points": 345
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אדרי·איילה": {
    "id": "2011|אדרי·איילה",
@@ -120589,22 +121091,6 @@ window.SWIM_DATA = {
      "seconds": 90.88,
      "place": "23",
      "points": 323
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חזה",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:28",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:40.47",
-     "seedSeconds": 40.47
     },
     {
      "date": "2026-12-04",
@@ -120614,13 +121100,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:02",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "03:14.68",
-     "seedSeconds": 194.68
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "3",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חזה",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "12",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2010|נועה·עדן·צוקרמן": {
    "id": "2010|נועה·עדן·צוקרמן",
@@ -121175,22 +121674,6 @@ window.SWIM_DATA = {
      "seconds": 90.24,
      "place": "22",
      "points": 330
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חזה",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:28",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:41.37",
-     "seedSeconds": 41.37
     },
     {
      "date": "2026-12-04",
@@ -121200,13 +121683,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:42",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:46.19",
-     "seedSeconds": 166.19
+     "timeStr": "02:46.27",
+     "seconds": 166.27,
+     "place": "4",
+     "points": 292
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חזה",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:43.14",
+     "seconds": 43.14,
+     "place": "3",
+     "points": 284
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אורי·יובל": {
    "id": "2011|אורי·יובל",
@@ -143821,22 +144317,6 @@ window.SWIM_DATA = {
      "seconds": 26.12,
      "place": "75",
      "points": 442
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:25",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "00:31.92",
-     "seedSeconds": 31.92
     },
     {
      "date": "2026-12-04",
@@ -143846,13 +144326,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:30",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:31.75",
-     "seedSeconds": 31.75
+     "timeStr": "00:31.42",
+     "seconds": 31.42,
+     "place": "1",
+     "points": 500
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:28.74",
+     "seconds": 28.74,
+     "place": "1",
+     "points": 408
     }
-   ]
+   ],
+   "future": []
   },
   "2007|איתן·וייצל": {
    "id": "2007|איתן·וייצל",
@@ -252534,38 +253027,35 @@ window.SWIM_DATA = {
      "seconds": 23.75,
      "place": "9",
      "points": 588
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:32",
-     "heat": "13",
-     "lane": "4",
-     "seedStr": "00:49.98",
-     "seedSeconds": 49.98
+     "timeStr": "00:50.81",
+     "seconds": 50.81,
+     "place": "1",
+     "points": 687
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:29",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:53.75",
-     "seedSeconds": 53.75
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "44",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2007|ברנדינר·דניאל": {
    "id": "2007|ברנדינר·דניאל",
@@ -287018,9 +287508,7 @@ window.SWIM_DATA = {
      "seconds": 30.36,
      "place": "44",
      "points": 425
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -287029,11 +287517,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:42",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:20.99",
-     "seedSeconds": 140.99
+     "timeStr": "02:28.09",
+     "seconds": 148.09,
+     "place": "1",
+     "points": 413
     },
     {
      "date": "2026-12-04",
@@ -287043,13 +287530,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:02",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "03:03.84",
-     "seedSeconds": 183.84
+     "timeStr": "03:08.33",
+     "seconds": 188.33,
+     "place": "1",
+     "points": 348
     }
-   ]
+   ],
+   "future": []
   },
   "2010|איתי·פירוגובסקי": {
    "id": "2010|איתי·פירוגובסקי",
@@ -294300,22 +294787,6 @@ window.SWIM_DATA = {
      "seconds": 27.56,
      "place": "105",
      "points": 376
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:19",
-     "heat": "10",
-     "lane": "8",
-     "seedStr": "00:27.40",
-     "seedSeconds": 27.4
     },
     {
      "date": "2026-12-04",
@@ -294325,13 +294796,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:49",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:02.35",
-     "seedSeconds": 122.35
+     "timeStr": "02:11.92",
+     "seconds": 131.92,
+     "place": "2",
+     "points": 417
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:26.20",
+     "seconds": 26.2,
+     "place": "3",
+     "points": 438
     }
-   ]
+   ],
+   "future": []
   },
   "2005|אופק·פרץ": {
    "id": "2005|אופק·פרץ",
@@ -296093,22 +296577,6 @@ window.SWIM_DATA = {
      "seconds": 28.45,
      "place": "121",
      "points": 342
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:19",
-     "heat": "10",
-     "lane": "6",
-     "seedStr": "00:26.31",
-     "seedSeconds": 26.31
     },
     {
      "date": "2026-12-04",
@@ -296118,13 +296586,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:37",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "00:30.28",
-     "seedSeconds": 30.28
+     "timeStr": "00:31.00",
+     "seconds": 31.0,
+     "place": "1",
+     "points": 362
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:27.60",
+     "seconds": 27.6,
+     "place": "6",
+     "points": 374
     }
-   ]
+   ],
+   "future": []
   },
   "2010|עודי·רועי": {
    "id": "2010|עודי·רועי",
@@ -297598,38 +298079,35 @@ window.SWIM_DATA = {
      "seconds": 26.43,
      "place": "1",
      "points": 644
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:00",
-     "heat": "11",
-     "lane": "4",
-     "seedStr": "00:57.61",
-     "seedSeconds": 57.61
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "83",
+     "points": 0
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:09",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:05.27",
+     "seconds": 65.27,
+     "place": "1",
+     "points": 526
     }
-   ]
+   ],
+   "future": []
   },
   "2004|עידן·שומסקי": {
    "id": "2004|עידן·שומסקי",
@@ -325185,38 +325663,35 @@ window.SWIM_DATA = {
      "seconds": 40.06,
      "place": "5",
      "points": 241
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:45",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "00:34.00",
-     "seedSeconds": 34.0
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:30",
-     "heat": "12",
-     "lane": "3",
-     "seedStr": "01:04.97",
-     "seedSeconds": 64.97
+     "timeStr": "01:07.41",
+     "seconds": 67.41,
+     "place": "19",
+     "points": 294
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:34.28",
+     "seconds": 34.28,
+     "place": "10",
+     "points": 268
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אור·כהן": {
    "id": "2012|אור·כהן",
@@ -332954,38 +333429,35 @@ window.SWIM_DATA = {
      "seconds": 202.4,
      "place": "10",
      "points": 280
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:59",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:54.28",
-     "seedSeconds": 174.28
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:52",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "01:17.94",
-     "seedSeconds": 77.94
+     "timeStr": "01:14.39",
+     "seconds": 74.39,
+     "place": "26",
+     "points": 308
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:00.22",
+     "seconds": 180.22,
+     "place": "20",
+     "points": 307
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אילן·גונן": {
    "id": "2012|אילן·גונן",
@@ -335457,38 +335929,35 @@ window.SWIM_DATA = {
      "seconds": 31.57,
      "place": "58",
      "points": 307
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:26",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "02:41.78",
-     "seedSeconds": 161.78
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:30",
-     "heat": "12",
-     "lane": "8",
-     "seedStr": "01:07.01",
-     "seedSeconds": 67.01
+     "timeStr": "01:05.29",
+     "seconds": 65.29,
+     "place": "15",
+     "points": 323
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:38.81",
+     "seconds": 158.81,
+     "place": "14",
+     "points": 322
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אריאל·שטראובר": {
    "id": "2012|אריאל·שטראובר",
@@ -338078,38 +338547,35 @@ window.SWIM_DATA = {
      "seconds": 30.64,
      "place": "104",
      "points": 336
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:31",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "02:30.87",
-     "seedSeconds": 150.87
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:26",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:08.65",
-     "seedSeconds": 68.65
+     "timeStr": "01:10.28",
+     "seconds": 70.28,
+     "place": "14",
+     "points": 312
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:33.85",
+     "seconds": 153.85,
+     "place": "12",
+     "points": 354
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלעד·גרמן": {
    "id": "2011|אלעד·גרמן",
@@ -339015,38 +339481,35 @@ window.SWIM_DATA = {
      "seconds": 30.62,
      "place": "45",
      "points": 337
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:30",
-     "heat": "12",
-     "lane": "1",
-     "seedStr": "01:06.98",
-     "seedSeconds": 66.98
+     "timeStr": "01:02.83",
+     "seconds": 62.83,
+     "place": "10",
+     "points": 363
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:26",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:08.09",
-     "seedSeconds": 68.09
+     "timeStr": "01:08.15",
+     "seconds": 68.15,
+     "place": "13",
+     "points": 343
     }
-   ]
+   ],
+   "future": []
   },
   "2013|סקורניק·ריף": {
    "id": "2013|סקורניק·ריף",
@@ -362579,38 +363042,35 @@ window.SWIM_DATA = {
      "seconds": 32.49,
      "place": "16",
      "points": 346
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:32",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "00:36.26",
-     "seedSeconds": 36.26
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:57",
-     "heat": "10",
-     "lane": "3",
-     "seedStr": "01:08.96",
-     "seedSeconds": 68.96
+     "timeStr": "01:11.00",
+     "seconds": 71.0,
+     "place": "20",
+     "points": 354
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:36.92",
+     "seconds": 36.92,
+     "place": "8",
+     "points": 319
     }
-   ]
+   ],
+   "future": []
   },
   "2012|נעמה·קוויט": {
    "id": "2012|נעמה·קוויט",
@@ -366251,38 +366711,35 @@ window.SWIM_DATA = {
      "seconds": 36.08,
      "place": "1",
      "points": 330
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:31",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "02:29.03",
-     "seedSeconds": 149.03
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:27",
-     "heat": "11",
-     "lane": "4",
-     "seedStr": "01:07.18",
-     "seedSeconds": 67.18
+     "timeStr": "01:04.09",
+     "seconds": 64.09,
+     "place": "12",
+     "points": 342
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:29.51",
+     "seconds": 149.51,
+     "place": "8",
+     "points": 386
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דניאל·שטרן": {
    "id": "2012|דניאל·שטרן",
@@ -367149,24 +367606,22 @@ window.SWIM_DATA = {
      "seconds": 138.84,
      "place": "38",
      "points": 358
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 מעורב אישי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:26",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "02:33.57",
-     "seedSeconds": 153.57
+     "timeStr": "02:33.81",
+     "seconds": 153.81,
+     "place": "11",
+     "points": 354
     }
-   ]
+   ],
+   "future": []
   },
   "2011|לפל·תום": {
    "id": "2011|לפל·תום",
@@ -373065,24 +373520,22 @@ window.SWIM_DATA = {
      "seconds": 73.5,
      "place": "1",
      "points": 421
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:55",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "01:13.04",
-     "seedSeconds": 73.04
+     "timeStr": "01:04.99",
+     "seconds": 64.99,
+     "place": "5",
+     "points": 462
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אילת·רנה": {
    "id": "2010|אילת·רנה",
@@ -375259,38 +375712,35 @@ window.SWIM_DATA = {
      "seconds": 37.53,
      "place": "25",
      "points": 259
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:30",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "00:40.00",
-     "seedSeconds": 40.0
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:50",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "01:28.90",
-     "seedSeconds": 88.9
+     "timeStr": "01:19.21",
+     "seconds": 79.21,
+     "place": "34",
+     "points": 255
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:42.11",
+     "seconds": 42.11,
+     "place": "18",
+     "points": 215
     }
-   ]
+   ],
+   "future": []
   },
   "2011|רן·תמר": {
    "id": "2011|רן·תמר",
@@ -387560,24 +388010,22 @@ window.SWIM_DATA = {
      "seconds": 142.26,
      "place": "7",
      "points": 423
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 מעורב אישי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:26",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "02:50.26",
-     "seedSeconds": 170.26
+     "timeStr": "02:28.73",
+     "seconds": 148.73,
+     "place": "7",
+     "points": 392
     }
-   ]
+   ],
+   "future": []
   },
   "2010|כנרת·נתן": {
    "id": "2010|כנרת·נתן",
@@ -393401,24 +393849,22 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "129",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "50 גב",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "15:45",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "00:30.75",
-     "seedSeconds": 30.75
+     "timeStr": "00:30.39",
+     "seconds": 30.39,
+     "place": "6",
+     "points": 385
     }
-   ]
+   ],
+   "future": []
   },
   "2009|איוונוב·דניס": {
    "id": "2009|איוונוב·דניס",
@@ -397816,38 +398262,35 @@ window.SWIM_DATA = {
      "seconds": 29.94,
      "place": "39",
      "points": 443
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:00",
-     "heat": "11",
-     "lane": "1",
-     "seedStr": "01:05.04",
-     "seedSeconds": 65.04
+     "timeStr": "01:08.69",
+     "seconds": 68.69,
+     "place": "13",
+     "points": 391
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:14",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:11.27",
-     "seedSeconds": 71.27
+     "timeStr": "01:11.42",
+     "seconds": 71.42,
+     "place": "3",
+     "points": 401
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מעוז·עדי": {
    "id": "2013|מעוז·עדי",
@@ -398883,38 +399326,35 @@ window.SWIM_DATA = {
      "seconds": 27.26,
      "place": "2",
      "points": 587
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:04",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "02:46.13",
-     "seedSeconds": 166.13
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:00",
-     "heat": "11",
-     "lane": "5",
-     "seedStr": "01:01.49",
-     "seedSeconds": 61.49
+     "timeStr": "01:00.72",
+     "seconds": 60.72,
+     "place": "1",
+     "points": 566
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:26.15",
+     "seconds": 146.15,
+     "place": "2",
+     "points": 576
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מאיה·קרבקוב": {
    "id": "2012|מאיה·קרבקוב",
@@ -401207,24 +401647,22 @@ window.SWIM_DATA = {
      "seconds": 165.46,
      "place": "13",
      "points": 375
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 מעורב אישי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:04",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "02:35.77",
-     "seedSeconds": 155.77
+     "timeStr": "02:37.47",
+     "seconds": 157.47,
+     "place": "4",
+     "points": 460
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בקר·לינוי": {
    "id": "2012|בקר·לינוי",
@@ -402104,38 +402542,35 @@ window.SWIM_DATA = {
      "seconds": 29.03,
      "place": "17",
      "points": 486
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:59",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:50.49",
-     "seedSeconds": 170.49
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:14",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:08.16",
-     "seedSeconds": 68.16
+     "timeStr": "01:08.44",
+     "seconds": 68.44,
+     "place": "2",
+     "points": 456
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:39.77",
+     "seconds": 159.77,
+     "place": "5",
+     "points": 441
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דרור·קרן": {
    "id": "2012|דרור·קרן",
@@ -402963,38 +403398,35 @@ window.SWIM_DATA = {
      "seconds": 29.31,
      "place": "22",
      "points": 472
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:32",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "00:37.21",
-     "seedSeconds": 37.21
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:57",
-     "heat": "10",
-     "lane": "4",
-     "seedStr": "01:07.27",
-     "seedSeconds": 67.27
+     "timeStr": "01:06.10",
+     "seconds": 66.1,
+     "place": "7",
+     "points": 439
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:36.70",
+     "seconds": 36.7,
+     "place": "7",
+     "points": 324
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אליזבט·קריב": {
    "id": "2012|אליזבט·קריב",
@@ -403458,38 +403890,35 @@ window.SWIM_DATA = {
      "seconds": 29.5,
      "place": "29",
      "points": 463
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:32",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "00:35.45",
-     "seedSeconds": 35.45
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:00",
-     "heat": "11",
-     "lane": "8",
-     "seedStr": "01:05.37",
-     "seedSeconds": 65.37
+     "timeStr": "01:05.90",
+     "seconds": 65.9,
+     "place": "6",
+     "points": 443
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:34.78",
+     "seconds": 34.78,
+     "place": "5",
+     "points": 381
     }
-   ]
+   ],
+   "future": []
   },
   "2013|יודולוביץ·מילנה": {
    "id": "2013|יודולוביץ·מילנה",
@@ -407426,38 +407855,35 @@ window.SWIM_DATA = {
      "seconds": 145.04,
      "place": "30",
      "points": 439
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:59",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:51.45",
-     "seedSeconds": 171.45
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:57",
-     "heat": "10",
-     "lane": "7",
-     "seedStr": "01:10.68",
-     "seedSeconds": 70.68
+     "timeStr": "01:08.28",
+     "seconds": 68.28,
+     "place": "11",
+     "points": 398
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:48.63",
+     "seconds": 168.63,
+     "place": "11",
+     "points": 375
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ארלין·גרין": {
    "id": "2013|ארלין·גרין",
@@ -408866,38 +409292,35 @@ window.SWIM_DATA = {
      "seconds": 30.59,
      "place": "46",
      "points": 415
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:04",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "02:39.97",
-     "seedSeconds": 159.97
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:00",
-     "heat": "11",
-     "lane": "2",
-     "seedStr": "01:04.58",
-     "seedSeconds": 64.58
+     "timeStr": "01:06.69",
+     "seconds": 66.69,
+     "place": "9",
+     "points": 427
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:42.81",
+     "seconds": 162.81,
+     "place": "6",
+     "points": 416
     }
-   ]
+   ],
+   "future": []
   },
   "2008|ברונפמן·מארק": {
    "id": "2008|ברונפמן·מארק",
@@ -412514,38 +412937,35 @@ window.SWIM_DATA = {
      "seconds": 123.52,
      "place": "6",
      "points": 508
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:43",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "00:39.69",
-     "seedSeconds": 39.69
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:53",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "03:27.11",
-     "seedSeconds": 207.11
+     "timeStr": "02:21.25",
+     "seconds": 141.25,
+     "place": "2",
+     "points": 418
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:29.60",
+     "seconds": 29.6,
+     "place": "4",
+     "points": 416
     }
-   ]
+   ],
+   "future": []
   },
   "2010|יניב·ספוקוייני": {
    "id": "2010|יניב·ספוקוייני",
@@ -414916,24 +415336,22 @@ window.SWIM_DATA = {
      "seconds": 25.46,
      "place": "50",
      "points": 477
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:02",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:27.49",
-     "seedSeconds": 147.49
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "27",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אבדייאב·גל": {
    "id": "2012|אבדייאב·גל",
@@ -417018,38 +417436,48 @@ window.SWIM_DATA = {
      "seconds": 25.1,
      "place": "2",
      "points": 498
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:26",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "02:43.50",
-     "seedSeconds": 163.5
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:29",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:04.25",
-     "seedSeconds": 64.25
+     "timeStr": "01:00.47",
+     "seconds": 60.47,
+     "place": "5",
+     "points": 491
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:14.66",
+     "seconds": 134.66,
+     "place": "5",
+     "points": 528
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:55.13",
+     "seconds": 55.13,
+     "place": "2",
+     "points": 538
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אריאל·גרונטווגה": {
    "id": "2011|אריאל·גרונטווגה",
@@ -418150,24 +418578,22 @@ window.SWIM_DATA = {
      "seconds": 138.71,
      "place": "24",
      "points": 457
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 מעורב אישי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:31",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "02:14.08",
-     "seedSeconds": 134.08
+     "timeStr": "02:12.20",
+     "seconds": 132.2,
+     "place": "4",
+     "points": 558
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אליאם·מדבדב": {
    "id": "2012|אליאם·מדבדב",
@@ -422843,38 +423269,35 @@ window.SWIM_DATA = {
      "seconds": 25.92,
      "place": "9",
      "points": 452
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:26",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "02:33.46",
-     "seedSeconds": 153.46
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:30",
-     "heat": "12",
-     "lane": "5",
-     "seedStr": "01:00.66",
-     "seedSeconds": 60.66
+     "timeStr": "00:56.15",
+     "seconds": 56.15,
+     "place": "5",
+     "points": 509
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "DQ / SW 9.4",
+     "seconds": null,
+     "place": "47",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אשלי·נמסניקוב": {
    "id": "2012|אשלי·נמסניקוב",
@@ -428059,38 +428482,35 @@ window.SWIM_DATA = {
      "seconds": 39.2,
      "place": "168",
      "points": 160
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:27",
-     "heat": "11",
-     "lane": "1",
-     "seedStr": "01:10.91",
-     "seedSeconds": 70.91
+     "timeStr": "01:10.04",
+     "seconds": 70.04,
+     "place": "24",
+     "points": 262
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:21",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:40.24",
-     "seedSeconds": 100.24
+     "timeStr": "01:25.14",
+     "seconds": 85.14,
+     "place": "27",
+     "points": 175
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גיל·עדן": {
    "id": "2012|גיל·עדן",
@@ -430175,38 +430595,35 @@ window.SWIM_DATA = {
      "seconds": 28.11,
      "place": "12",
      "points": 535
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:04",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "02:35.92",
-     "seedSeconds": 155.92
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:00",
-     "heat": "11",
-     "lane": "6",
-     "seedStr": "01:03.81",
-     "seedSeconds": 63.81
+     "timeStr": "01:01.01",
+     "seconds": 61.01,
+     "place": "2",
+     "points": 558
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:24.30",
+     "seconds": 144.3,
+     "place": "1",
+     "points": 598
     }
-   ]
+   ],
+   "future": []
   },
   "2012|נועה·קמינסקי": {
    "id": "2012|נועה·קמינסקי",
@@ -431164,38 +431581,35 @@ window.SWIM_DATA = {
      "seconds": 28.0,
      "place": "6",
      "points": 542
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:04",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "02:29.59",
-     "seedSeconds": 149.59
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:00",
-     "heat": "11",
-     "lane": "7",
-     "seedStr": "01:04.94",
-     "seedSeconds": 64.94
+     "timeStr": "01:02.76",
+     "seconds": 62.76,
+     "place": "3",
+     "points": 513
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:29.34",
+     "seconds": 149.34,
+     "place": "3",
+     "points": 540
     }
-   ]
+   ],
+   "future": []
   },
   "2013|עדן·שץ": {
    "id": "2013|עדן·שץ",
@@ -433374,24 +433788,22 @@ window.SWIM_DATA = {
      "seconds": 29.5,
      "place": "29",
      "points": 463
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:00",
-     "heat": "11",
-     "lane": "3",
-     "seedStr": "01:03.50",
-     "seedSeconds": 63.5
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "83",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2012|עלמה·פלדמן": {
    "id": "2012|עלמה·פלדמן",
@@ -435192,24 +435604,22 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "74",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 מעורב אישי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:04",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "02:44.60",
-     "seedSeconds": 164.6
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "32",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2011|לוזין·מייקל": {
    "id": "2011|לוזין·מייקל",
@@ -436141,38 +436551,35 @@ window.SWIM_DATA = {
      "seconds": 58.14,
      "place": "4",
      "points": 608
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:31",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "02:07.71",
-     "seedSeconds": 127.71
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:29",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:58.46",
-     "seedSeconds": 58.46
+     "timeStr": "00:57.83",
+     "seconds": 57.83,
+     "place": "3",
+     "points": 561
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:05.17",
+     "seconds": 125.17,
+     "place": "1",
+     "points": 658
     }
-   ]
+   ],
+   "future": []
   },
   "2008|בוייקה·מיקיטה": {
    "id": "2008|בוייקה·מיקיטה",
@@ -437271,38 +437678,35 @@ window.SWIM_DATA = {
      "seconds": 31.66,
      "place": "4",
      "points": 489
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:31",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "02:22.48",
-     "seedSeconds": 142.48
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:32",
-     "heat": "13",
-     "lane": "6",
-     "seedStr": "00:57.11",
-     "seedSeconds": 57.11
+     "timeStr": "00:54.21",
+     "seconds": 54.21,
+     "place": "3",
+     "points": 565
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:10.16",
+     "seconds": 130.16,
+     "place": "3",
+     "points": 585
     }
-   ]
+   ],
+   "future": []
   },
   "2010|גנקין·רון": {
    "id": "2010|גנקין·רון",
@@ -438273,38 +438677,35 @@ window.SWIM_DATA = {
      "seconds": 27.27,
      "place": "100",
      "points": 388
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:31",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "02:27.95",
-     "seedSeconds": 147.95
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:29",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:04.93",
-     "seedSeconds": 64.93
+     "timeStr": "01:07.67",
+     "seconds": 67.67,
+     "place": "11",
+     "points": 350
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:30.31",
+     "seconds": 150.31,
+     "place": "9",
+     "points": 380
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ולדי·פיסחוב": {
    "id": "2012|ולדי·פיסחוב",
@@ -439639,38 +440040,35 @@ window.SWIM_DATA = {
      "seconds": 69.23,
      "place": "2",
      "points": 509
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:45",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "00:31.18",
-     "seedSeconds": 31.18
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:24",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:17.46",
-     "seedSeconds": 77.46
+     "timeStr": "01:02.47",
+     "seconds": 62.47,
+     "place": "7",
+     "points": 445
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:29.97",
+     "seconds": 29.97,
+     "place": "5",
+     "points": 401
     }
-   ]
+   ],
+   "future": []
   },
   "2011|איליה·שאמדקו": {
    "id": "2011|איליה·שאמדקו",
@@ -445464,38 +445862,35 @@ window.SWIM_DATA = {
      "seconds": 30.9,
      "place": "75",
      "points": 267
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:17",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "03:06.20",
-     "seedSeconds": 186.2
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:26",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:11.56",
-     "seedSeconds": 71.56
+     "timeStr": "01:15.96",
+     "seconds": 75.96,
+     "place": "17",
+     "points": 247
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:40.94",
+     "seconds": 160.94,
+     "place": "16",
+     "points": 309
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מקסים·קסיאננקו": {
    "id": "2011|מקסים·קסיאננקו",
@@ -445972,24 +446367,22 @@ window.SWIM_DATA = {
      "seconds": 38.21,
      "place": "43",
      "points": 278
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:22",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "01:21.39",
-     "seedSeconds": 81.39
+     "timeStr": "01:08.34",
+     "seconds": 68.34,
+     "place": "21",
+     "points": 282
     }
-   ]
+   ],
+   "future": []
   },
   "2012|עמית·שפייזר": {
    "id": "2012|עמית·שפייזר",
@@ -510232,38 +510625,35 @@ window.SWIM_DATA = {
      "seconds": 1236.95,
      "place": "64",
      "points": 320
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:17",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "03:32.84",
-     "seedSeconds": 212.84
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:19",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:18.31",
+     "seconds": 78.31,
+     "place": "18",
+     "points": 226
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:45.92",
+     "seconds": 165.92,
+     "place": "19",
+     "points": 282
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אברהם·לבוביץ·שליו": {
    "id": "2015|אברהם·לבוביץ·שליו",
@@ -510896,36 +511286,32 @@ window.SWIM_DATA = {
      "seconds": 42.18,
      "place": "30",
      "points": 129
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:17",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "03:21.59",
-     "seedSeconds": 201.59
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:21",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:35.93",
-     "seedSeconds": 95.93
+     "timeStr": "01:30.94",
+     "seconds": 90.94,
+     "place": "33",
+     "points": 144
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "03:04.34",
+     "seconds": 184.34,
+     "place": "28",
+     "points": 206
     },
     {
      "date": "2026-12-05",
@@ -510935,25 +511321,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:23",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:20.16",
-     "seedSeconds": 80.16
-    },
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 12",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:41",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:35.93",
-     "seedSeconds": 95.93
+     "timeStr": "01:15.71",
+     "seconds": 75.71,
+     "place": "5",
+     "points": 207
     },
     {
      "date": "2026-12-05",
@@ -510963,13 +511334,26 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:23",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:44.93",
-     "seedSeconds": 104.93
+     "timeStr": "01:36.03",
+     "seconds": 96.03,
+     "place": "1",
+     "points": 190
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:34.28",
+     "seconds": 94.28,
+     "place": "5",
+     "points": 129
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אגרונוב·איתי": {
    "id": "2014|אגרונוב·איתי",
@@ -512339,36 +512723,32 @@ window.SWIM_DATA = {
      "seconds": 41.36,
      "place": "27",
      "points": 136
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:13",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "04:06.69",
-     "seedSeconds": 246.69
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:21",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:41.27",
-     "seedSeconds": 101.27
+     "timeStr": "01:29.96",
+     "seconds": 89.96,
+     "place": "32",
+     "points": 149
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "03:14.73",
+     "seconds": 194.73,
+     "place": "35",
+     "points": 174
     },
     {
      "date": "2026-12-05",
@@ -512378,11 +512758,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:21",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:51.40",
-     "seedSeconds": 111.4
+     "timeStr": "01:20.83 NMin",
+     "seconds": null,
+     "place": "10",
+     "points": 170
     },
     {
      "date": "2026-12-05",
@@ -512392,11 +512771,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:41",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:41.27",
-     "seedSeconds": 101.27
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -512406,13 +512784,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:37",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "00:37.83",
-     "seedSeconds": 37.83
+     "timeStr": "00:35.74 NMin",
+     "seconds": null,
+     "place": "6",
+     "points": 172
     }
-   ]
+   ],
+   "future": []
   },
   "2015|יריב·עזאני": {
    "id": "2015|יריב·עזאני",
@@ -513317,22 +513695,6 @@ window.SWIM_DATA = {
      "seconds": 187.46,
      "place": "26",
      "points": 178
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 12",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:23",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:24.84",
-     "seedSeconds": 84.84
     },
     {
      "date": "2026-12-05",
@@ -513342,13 +513704,26 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:07",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:29.07",
-     "seedSeconds": 89.07
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "8",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "14",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2015|יובל·מדר": {
    "id": "2015|יובל·מדר",
@@ -515183,64 +515558,32 @@ window.SWIM_DATA = {
      "seconds": 43.1,
      "place": "33",
      "points": 121
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:17",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "03:24.34",
-     "seedSeconds": 204.34
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:21",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:38.38",
-     "seedSeconds": 98.38
+     "timeStr": "01:28.67",
+     "seconds": 88.67,
+     "place": "29",
+     "points": 155
     },
     {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 12",
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:21",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:36.10",
-     "seedSeconds": 96.1
-    },
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 12",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:41",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:38.38",
-     "seedSeconds": 98.38
+     "timeStr": "03:09.05",
+     "seconds": 189.05,
+     "place": "32",
+     "points": 191
     },
     {
      "date": "2026-12-05",
@@ -515250,13 +515593,39 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:07",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:32.46",
-     "seedSeconds": 92.46
+     "timeStr": "01:30.01",
+     "seconds": 90.01,
+     "place": "3",
+     "points": 154
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:17.94",
+     "seconds": 77.94,
+     "place": "6",
+     "points": 190
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:29.99",
+     "seconds": 89.99,
+     "place": "3",
+     "points": 149
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אסף·זהר": {
    "id": "2014|אסף·זהר",
@@ -521578,38 +521947,35 @@ window.SWIM_DATA = {
      "seconds": 29.11,
      "place": "27",
      "points": 482
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:04",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "02:41.03",
-     "seedSeconds": 161.03
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:14",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "01:09.40",
-     "seedSeconds": 69.4
+     "timeStr": "01:13.01",
+     "seconds": 73.01,
+     "place": "5",
+     "points": 376
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:44.87",
+     "seconds": 164.87,
+     "place": "8",
+     "points": 401
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מרי·פלייטמן": {
    "id": "2012|מרי·פלייטמן",
@@ -523876,24 +524242,22 @@ window.SWIM_DATA = {
      "seconds": 29.07,
      "place": "18",
      "points": 484
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:57",
-     "heat": "10",
-     "lane": "6",
-     "seedStr": "01:08.97",
-     "seedSeconds": 68.97
+     "timeStr": "01:07.99",
+     "seconds": 67.99,
+     "place": "10",
+     "points": 403
     }
-   ]
+   ],
+   "future": []
   },
   "2011|סלבסקי·עידן": {
    "id": "2011|סלבסקי·עידן",
@@ -525772,38 +526136,35 @@ window.SWIM_DATA = {
      "seconds": 25.72,
      "place": "60",
      "points": 463
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:45",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "00:30.70",
-     "seedSeconds": 30.7
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:32",
-     "heat": "13",
-     "lane": "3",
-     "seedStr": "00:54.39",
-     "seedSeconds": 54.39
+     "timeStr": "00:54.26",
+     "seconds": 54.26,
+     "place": "4",
+     "points": 564
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:28.40",
+     "seconds": 28.4,
+     "place": "3",
+     "points": 471
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אביב·פרידמן": {
    "id": "2012|אביב·פרידמן",
@@ -526969,38 +527330,35 @@ window.SWIM_DATA = {
      "seconds": 141.61,
      "place": "5",
      "points": 429
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:25",
-     "heat": "10",
-     "lane": "5",
-     "seedStr": "01:13.46",
-     "seedSeconds": 73.46
+     "timeStr": "00:59.40",
+     "seconds": 59.4,
+     "place": "9",
+     "points": 430
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:29",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:05.60",
-     "seedSeconds": 65.6
+     "timeStr": "01:05.53",
+     "seconds": 65.53,
+     "place": "8",
+     "points": 385
     }
-   ]
+   ],
+   "future": []
   },
   "2011|יונתן·קונסון": {
    "id": "2011|יונתן·קונסון",
@@ -527893,38 +528251,35 @@ window.SWIM_DATA = {
      "seconds": 28.54,
      "place": "123",
      "points": 338
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:26",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "02:37.92",
-     "seedSeconds": 157.92
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:57",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "03:07.94",
-     "seedSeconds": 187.94
+     "timeStr": "02:28.51",
+     "seconds": 148.51,
+     "place": "3",
+     "points": 359
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:27.45",
+     "seconds": 147.45,
+     "place": "6",
+     "points": 402
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלין·רטנר": {
    "id": "2011|אלין·רטנר",
@@ -530633,38 +530988,35 @@ window.SWIM_DATA = {
      "seconds": 73.84,
      "place": "24",
      "points": 415
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:32",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "00:31.08",
-     "seedSeconds": 31.08
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:44",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "02:30.33",
-     "seedSeconds": 150.33
+     "timeStr": "02:27.09",
+     "seconds": 147.09,
+     "place": "1",
+     "points": 516
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:32.65",
+     "seconds": 32.65,
+     "place": "1",
+     "points": 461
     }
-   ]
+   ],
+   "future": []
   },
   "2008|אלון·מנדל": {
    "id": "2008|אלון·מנדל",
@@ -532914,38 +533266,48 @@ window.SWIM_DATA = {
      "seconds": 75.25,
      "place": "35",
      "points": 396
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:22",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:55.92",
-     "seedSeconds": 175.92
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:32",
-     "heat": "13",
-     "lane": "7",
-     "seedStr": "01:00.00",
-     "seedSeconds": 60.0
+     "timeStr": "01:04.24",
+     "seconds": 64.24,
+     "place": "14",
+     "points": 340
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:32.73",
+     "seconds": 152.73,
+     "place": "10",
+     "points": 362
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:49.81",
+     "seconds": 169.81,
+     "place": "4",
+     "points": 354
     }
-   ]
+   ],
+   "future": []
   },
   "2011|דרוניצ'ב·תומר": {
    "id": "2011|דרוניצ'ב·תומר",
@@ -576968,6 +577330,19 @@ window.SWIM_DATA = {
      "seconds": 31.35,
      "place": "2",
      "points": 445
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:09.68",
+     "seconds": 69.68,
+     "place": "1",
+     "points": 432
     }
    ],
    "future": []
@@ -579825,6 +580200,32 @@ window.SWIM_DATA = {
      "seconds": 31.07,
      "place": "26",
      "points": 323
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:04.04",
+     "seconds": 64.04,
+     "place": "11",
+     "points": 343
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:11.04",
+     "seconds": 71.04,
+     "place": "6",
+     "points": 302
     }
    ],
    "future": []
@@ -580641,6 +581042,19 @@ window.SWIM_DATA = {
      "timeStr": "00:26.87",
      "seconds": 26.87,
      "place": "20",
+     "points": 406
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:26.87",
+     "seconds": 26.87,
+     "place": "7",
      "points": 406
     }
    ],
@@ -583209,6 +583623,45 @@ window.SWIM_DATA = {
      "seconds": 49.5,
      "place": "79",
      "points": 79
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:32.33",
+     "seconds": 92.33,
+     "place": "7",
+     "points": 143
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:20.89",
+     "seconds": 80.89,
+     "place": "21",
+     "points": 170
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "00:35.90",
+     "seconds": 35.9,
+     "place": "18",
+     "points": 170
     }
    ],
    "future": []
@@ -583974,6 +584427,19 @@ window.SWIM_DATA = {
      "seconds": 29.09,
      "place": "54",
      "points": 320
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "01:21.97",
+     "seconds": 81.97,
+     "place": "4",
+     "points": 306
     }
    ],
    "future": []
@@ -584479,6 +584945,45 @@ window.SWIM_DATA = {
      "seconds": 47.3,
      "place": "33",
      "points": 215
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:33.12",
+     "seconds": 93.12,
+     "place": "3",
+     "points": 195
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "DNF",
+     "seconds": null,
+     "place": "10",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:35.94",
+     "seconds": 35.94,
+     "place": "10",
+     "points": 256
     }
    ],
    "future": []
@@ -588021,6 +588526,32 @@ window.SWIM_DATA = {
      "seconds": 43.62,
      "place": "39",
      "points": 165
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:40.46",
+     "seconds": 100.46,
+     "place": "5",
+     "points": 144
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "00:33.40",
+     "seconds": 33.4,
+     "place": "5",
+     "points": 319
     }
    ],
    "future": []
@@ -590507,6 +591038,32 @@ window.SWIM_DATA = {
      "seconds": 31.82,
      "place": "29",
      "points": 300
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:01.94",
+     "seconds": 61.94,
+     "place": "8",
+     "points": 379
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "03:03.17",
+     "seconds": 183.17,
+     "place": "6",
+     "points": 282
     }
    ],
    "future": []
@@ -591103,6 +591660,32 @@ window.SWIM_DATA = {
      "seconds": 167.63,
      "place": "6",
      "points": 274
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:26.06",
+     "seconds": 86.06,
+     "place": "5",
+     "points": 265
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "03:12.63",
+     "seconds": 192.63,
+     "place": "7",
+     "points": 242
     }
    ],
    "future": []
@@ -593379,6 +593962,32 @@ window.SWIM_DATA = {
      "seconds": 35.42,
      "place": "2",
      "points": 177
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:19.47",
+     "seconds": 79.47,
+     "place": "18",
+     "points": 179
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:35.89",
+     "seconds": 35.89,
+     "place": "17",
+     "points": 170
     }
    ],
    "future": []
@@ -597323,6 +597932,45 @@ window.SWIM_DATA = {
      "seconds": 28.93,
      "place": "14",
      "points": 400
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:18.46",
+     "seconds": 78.46,
+     "place": "3",
+     "points": 349
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "02:36.92",
+     "seconds": 156.92,
+     "place": "1",
+     "points": 448
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "02:26.38",
+     "seconds": 146.38,
+     "place": "2",
+     "points": 411
     }
    ],
    "future": []
@@ -614685,9 +615333,7 @@ window.SWIM_DATA = {
      "seconds": 31.87,
      "place": "71",
      "points": 367
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -614696,13 +615342,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:52",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "03:09.89",
-     "seedSeconds": 189.89
+     "timeStr": "02:52.53",
+     "seconds": 172.53,
+     "place": "1",
+     "points": 350
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ויינרוט·מאיה": {
    "id": "2013|ויינרוט·מאיה",
@@ -617184,22 +617830,6 @@ window.SWIM_DATA = {
      "seconds": 33.74,
      "place": "103",
      "points": 309
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "00:33.74",
-     "seedSeconds": 33.74
     },
     {
      "date": "2026-12-04",
@@ -617209,13 +617839,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:09",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:56.76",
-     "seedSeconds": 176.76
+     "timeStr": "03:01.86",
+     "seconds": 181.86,
+     "place": "2",
+     "points": 273
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:36.57",
+     "seconds": 36.57,
+     "place": "7",
+     "points": 243
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אמה·דקל": {
    "id": "2014|אמה·דקל",
@@ -634986,36 +635629,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "41",
      "points": 321
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "00:37.76",
-     "seedSeconds": 37.76
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:37",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "00:32.96",
-     "seedSeconds": 32.96
     },
     {
      "date": "2026-12-04",
@@ -635025,13 +635638,39 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:13",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:31.35",
-     "seedSeconds": 151.35
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "4",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:33.18",
+     "seconds": 33.18,
+     "place": "2",
+     "points": 295
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:29.84",
+     "seconds": 29.84,
+     "place": "14",
+     "points": 296
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אשל·סטרול": {
    "id": "2012|אשל·סטרול",
@@ -664815,38 +665454,35 @@ window.SWIM_DATA = {
      "seconds": 25.99,
      "place": "15",
      "points": 552
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:45",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "00:27.07",
-     "seedSeconds": 27.07
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:29",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:59.51",
-     "seedSeconds": 59.51
+     "timeStr": "00:57.04",
+     "seconds": 57.04,
+     "place": "2",
+     "points": 585
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:26.66",
+     "seconds": 26.66,
+     "place": "2",
+     "points": 570
     }
-   ]
+   ],
+   "future": []
   },
   "2010|רוני·שמש": {
    "id": "2010|רוני·שמש",
@@ -676670,22 +677306,6 @@ window.SWIM_DATA = {
      "seconds": 29.45,
      "place": "25",
      "points": 465
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:21",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
@@ -676695,13 +677315,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:52",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "03:24.81",
-     "seedSeconds": 204.81
+     "timeStr": "03:04.76",
+     "seconds": 184.76,
+     "place": "3",
+     "points": 285
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:34.84",
+     "seconds": 34.84,
+     "place": "1",
+     "points": 324
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מאיה·מזרחי": {
    "id": "2011|מאיה·מזרחי",
@@ -679751,22 +680384,6 @@ window.SWIM_DATA = {
      "seconds": 30.66,
      "place": "49",
      "points": 412
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חזה",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:28",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:44.32",
-     "seedSeconds": 44.32
     },
     {
      "date": "2026-12-04",
@@ -679776,13 +680393,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:42",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:47.43",
-     "seedSeconds": 167.43
+     "timeStr": "02:45.06",
+     "seconds": 165.06,
+     "place": "3",
+     "points": 298
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חזה",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:41.45",
+     "seconds": 41.45,
+     "place": "2",
+     "points": 320
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אחמד·אמגד·באנה·סייד": {
    "id": "2012|אחמד·אמגד·באנה·סייד",
@@ -680802,9 +681432,7 @@ window.SWIM_DATA = {
      "seconds": 95.61,
      "place": "32",
      "points": 191
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -680813,11 +681441,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:07",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "00:36.87",
-     "seedSeconds": 36.87
+     "timeStr": "00:37.34",
+     "seconds": 37.34,
+     "place": "9",
+     "points": 228
     },
     {
      "date": "2026-12-04",
@@ -680827,13 +681454,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:28",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:44.32",
-     "seedSeconds": 44.32
+     "timeStr": "00:47.02",
+     "seconds": 47.02,
+     "place": "4",
+     "points": 219
     }
-   ]
+   ],
+   "future": []
   },
   "2013|עמית·שחר": {
    "id": "2013|עמית·שחר",
@@ -684414,22 +685041,6 @@ window.SWIM_DATA = {
      "seconds": 98.67,
      "place": "33",
      "points": 174
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:07",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "00:35.10",
-     "seedSeconds": 35.1
     },
     {
      "date": "2026-12-04",
@@ -684439,13 +685050,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:09",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "03:28.35",
-     "seedSeconds": 208.35
+     "timeStr": "03:25.88",
+     "seconds": 205.88,
+     "place": "3",
+     "points": 188
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:37.00",
+     "seconds": 37.0,
+     "place": "8",
+     "points": 234
     }
-   ]
+   ],
+   "future": []
   },
   "2015|מאייר·נופר": {
    "id": "2015|מאייר·נופר",
@@ -691841,22 +692465,6 @@ window.SWIM_DATA = {
      "seconds": 26.43,
      "place": "16",
      "points": 426
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "200 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:45",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "02:33.94",
-     "seedSeconds": 153.94
     },
     {
      "date": "2026-12-04",
@@ -691866,13 +692474,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:13",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:32.47",
+     "seconds": 152.47,
+     "place": "1",
+     "points": 332
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "200 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "02:14.01",
+     "seconds": 134.01,
+     "place": "3",
+     "points": 398
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נתנאל·עוז·קופרמן": {
    "id": "2009|נתנאל·עוז·קופרמן",
@@ -700188,22 +700809,6 @@ window.SWIM_DATA = {
      "seconds": 28.34,
      "place": "38",
      "points": 346
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:18",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "00:28.34",
-     "seedSeconds": 28.34
     },
     {
      "date": "2026-12-04",
@@ -700213,13 +700818,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:49",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "02:24.64",
-     "seedSeconds": 144.64
+     "timeStr": "02:26.86",
+     "seconds": 146.86,
+     "place": "6",
+     "points": 302
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:27.66",
+     "seconds": 27.66,
+     "place": "7",
+     "points": 372
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אלון·דור": {
    "id": "2013|אלון·דור",
@@ -747128,38 +747746,35 @@ window.SWIM_DATA = {
      "seconds": 31.17,
      "place": "4",
      "points": 320
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:30",
-     "heat": "12",
-     "lane": "6",
-     "seedStr": "01:05.81",
-     "seedSeconds": 65.81
+     "timeStr": "01:05.34",
+     "seconds": 65.34,
+     "place": "16",
+     "points": 323
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:26",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:10.71",
-     "seedSeconds": 70.71
+     "timeStr": "01:10.50",
+     "seconds": 70.5,
+     "place": "15",
+     "points": 309
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ינאי·נבו": {
    "id": "2014|ינאי·נבו",
@@ -755714,38 +756329,48 @@ window.SWIM_DATA = {
      "seconds": 35.53,
      "place": "154",
      "points": 216
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:43",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "00:44.87",
-     "seedSeconds": 44.87
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:27",
-     "heat": "11",
-     "lane": "2",
-     "seedStr": "01:10.36",
-     "seedSeconds": 70.36
+     "timeStr": "01:08.41",
+     "seconds": 68.41,
+     "place": "22",
+     "points": 281
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:39.40",
+     "seconds": 39.4,
+     "place": "17",
+     "points": 176
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:31.27",
+     "seconds": 31.27,
+     "place": "14",
+     "points": 257
     }
-   ]
+   ],
+   "future": []
   },
   "2015|מקסים·מרגוליס": {
    "id": "2015|מקסים·מרגוליס",
@@ -770409,24 +771034,22 @@ window.SWIM_DATA = {
      "seconds": 26.25,
      "place": "14",
      "points": 435
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:32",
-     "heat": "13",
-     "lane": "8",
-     "seedStr": "01:00.01",
-     "seedSeconds": 60.01
+     "timeStr": "00:57.92",
+     "seconds": 57.92,
+     "place": "7",
+     "points": 463
     }
-   ]
+   ],
+   "future": []
   },
   "2009|בן·יאיש·שירה": {
    "id": "2009|בן·יאיש·שירה",
@@ -779461,38 +780084,35 @@ window.SWIM_DATA = {
      "seconds": 118.16,
      "place": "25",
      "points": 581
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:32",
-     "heat": "13",
-     "lane": "5",
-     "seedStr": "00:50.77",
-     "seedSeconds": 50.77
+     "timeStr": "00:52.07",
+     "seconds": 52.07,
+     "place": "2",
+     "points": 638
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:29",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:02.23",
-     "seedSeconds": 62.23
+     "timeStr": "00:58.92",
+     "seconds": 58.92,
+     "place": "4",
+     "points": 530
     }
-   ]
+   ],
+   "future": []
   },
   "2013|פרבן·שנטל": {
    "id": "2013|פרבן·שנטל",
@@ -795016,22 +795636,6 @@ window.SWIM_DATA = {
      "seconds": 27.22,
      "place": "22",
      "points": 390
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:19",
-     "heat": "10",
-     "lane": "1",
-     "seedStr": "00:27.22",
-     "seedSeconds": 27.22
     },
     {
      "date": "2026-12-04",
@@ -795041,13 +795645,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:13",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "02:49.24",
-     "seedSeconds": 169.24
+     "timeStr": "02:43.36",
+     "seconds": 163.36,
+     "place": "2",
+     "points": 270
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:28.06",
+     "seconds": 28.06,
+     "place": "9",
+     "points": 356
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתן·כהנוב": {
    "id": "2012|איתן·כהנוב",
@@ -821036,38 +821653,35 @@ window.SWIM_DATA = {
      "seconds": 94.22,
      "place": "63",
      "points": 143
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:20",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "01:23.71",
-     "seedSeconds": 83.71
+     "timeStr": "01:18.74",
+     "seconds": 78.74,
+     "place": "49",
+     "points": 184
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:40.78",
+     "seconds": 100.78,
+     "place": "38",
+     "points": 106
     }
-   ]
+   ],
+   "future": []
   },
   "2015|מרקברייט·עידו": {
    "id": "2015|מרקברייט·עידו",
@@ -827936,22 +828550,6 @@ window.SWIM_DATA = {
      "seconds": 35.94,
      "place": "160",
      "points": 256
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:21",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
@@ -827961,13 +828559,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:42",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:55.45",
-     "seedSeconds": 175.45
+     "timeStr": "03:13.02",
+     "seconds": 193.02,
+     "place": "7",
+     "points": 186
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:47.64",
+     "seconds": 47.64,
+     "place": "5",
+     "points": 126
     }
-   ]
+   ],
+   "future": []
   },
   "2011|עואד·תוליב": {
    "id": "2011|עואד·תוליב",
@@ -828262,22 +828873,6 @@ window.SWIM_DATA = {
      "seconds": 34.43,
      "place": "150",
      "points": 291
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:33",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "00:55.48",
-     "seedSeconds": 55.48
     },
     {
      "date": "2026-12-04",
@@ -828287,13 +828882,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:38",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:13.13",
+     "seconds": 193.13,
+     "place": "8",
+     "points": 186
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:45.57",
+     "seconds": 45.57,
+     "place": "5",
+     "points": 169
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אבו·סאלח·סירין": {
    "id": "2011|אבו·סאלח·סירין",
@@ -828588,22 +829196,6 @@ window.SWIM_DATA = {
      "seconds": 35.11,
      "place": "155",
      "points": 274
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:21",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:44.22",
-     "seedSeconds": 44.22
     },
     {
      "date": "2026-12-04",
@@ -828613,13 +829205,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:42",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "02:59.94",
-     "seedSeconds": 179.94
+     "timeStr": "02:49.74",
+     "seconds": 169.74,
+     "place": "5",
+     "points": 274
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:38.75",
+     "seconds": 38.75,
+     "place": "3",
+     "points": 235
     }
-   ]
+   ],
+   "future": []
   },
   "2012|משאש·עמליה": {
    "id": "2012|משאש·עמליה",
@@ -829306,22 +829911,6 @@ window.SWIM_DATA = {
      "seconds": 38.24,
      "place": "173",
      "points": 212
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:07",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "00:38.24",
-     "seedSeconds": 38.24
     },
     {
      "date": "2026-12-04",
@@ -829331,13 +829920,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:33",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:46.04",
-     "seedSeconds": 46.04
+     "timeStr": "00:46.16",
+     "seconds": 46.16,
+     "place": "6",
+     "points": 163
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:38.47",
+     "seconds": 38.47,
+     "place": "11",
+     "points": 209
     }
-   ]
+   ],
+   "future": []
   },
   "2015|וייסהאוט·ליהיא": {
    "id": "2015|וייסהאוט·ליהיא",
@@ -829760,22 +830362,6 @@ window.SWIM_DATA = {
      "seconds": 44.15,
      "place": "178",
      "points": 138
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:07",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "00:38.19",
-     "seedSeconds": 38.19
     },
     {
      "date": "2026-12-04",
@@ -829785,13 +830371,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:33",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:00.53",
-     "seedSeconds": 60.53
+     "timeStr": "00:55.11",
+     "seconds": 55.11,
+     "place": "8",
+     "points": 95
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:37.56",
+     "seconds": 37.56,
+     "place": "10",
+     "points": 224
     }
-   ]
+   ],
+   "future": []
   },
   "1978|דיקלה·לגיסמו": {
    "id": "1978|דיקלה·לגיסמו",
@@ -830006,9 +830605,7 @@ window.SWIM_DATA = {
      "seconds": 41.05,
      "place": "176",
      "points": 172
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -830017,13 +830614,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:07",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "00:40.47",
-     "seedSeconds": 40.47
+     "timeStr": "00:42.18",
+     "seconds": 42.18,
+     "place": "24",
+     "points": 158
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אל·ולי·טליה·עבד": {
    "id": "2015|אל·ולי·טליה·עבד",
@@ -831375,9 +831972,7 @@ window.SWIM_DATA = {
      "seconds": 43.12,
      "place": "43",
      "points": 148
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -831386,13 +831981,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:07",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "00:41.09",
-     "seedSeconds": 41.09
+     "timeStr": "00:40.59",
+     "seconds": 40.59,
+     "place": "18",
+     "points": 177
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אבינעם·גבאי·יצחק": {
    "id": "2010|אבינעם·גבאי·יצחק",
@@ -832007,9 +832602,7 @@ window.SWIM_DATA = {
      "seconds": 30.19,
      "place": "189",
      "points": 286
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -832018,11 +832611,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:18",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "00:29.52",
-     "seedSeconds": 29.52
+     "timeStr": "00:28.60",
+     "seconds": 28.6,
+     "place": "11",
+     "points": 336
     },
     {
      "date": "2026-12-04",
@@ -832032,13 +832624,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:25",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "00:34.29",
-     "seedSeconds": 34.29
+     "timeStr": "00:35.03",
+     "seconds": 35.03,
+     "place": "6",
+     "points": 225
     }
-   ]
+   ],
+   "future": []
   },
   "1975|איתי·אשרף": {
    "id": "1975|איתי·אשרף",
@@ -832687,9 +833279,7 @@ window.SWIM_DATA = {
      "seconds": 30.91,
      "place": "202",
      "points": 266
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -832698,11 +833288,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:16",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "00:30.91",
-     "seedSeconds": 30.91
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
     },
     {
      "date": "2026-12-04",
@@ -832712,13 +833301,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:25",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "00:46.51",
-     "seedSeconds": 46.51
+     "timeStr": "00:44.79",
+     "seconds": 44.79,
+     "place": "9",
+     "points": 107
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מילאן·עמאשה": {
    "id": "2011|מילאן·עמאשה",
@@ -832948,9 +833537,7 @@ window.SWIM_DATA = {
      "seconds": 31.12,
      "place": "203",
      "points": 261
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -832959,11 +833546,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:18",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "00:30.75",
-     "seedSeconds": 30.75
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
     },
     {
      "date": "2026-12-04",
@@ -832973,13 +833559,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:30",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:46.18",
-     "seedSeconds": 46.18
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "15",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2010|יחיא·קיש": {
    "id": "2010|יחיא·קיש",
@@ -833619,22 +834205,6 @@ window.SWIM_DATA = {
      "seconds": 34.59,
      "place": "36",
      "points": 190
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:16",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "00:34.59",
-     "seedSeconds": 34.59
     },
     {
      "date": "2026-12-04",
@@ -833644,13 +834214,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:45",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:56.92",
+     "seconds": 176.92,
+     "place": "9",
+     "points": 173
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:33.45",
+     "seconds": 33.45,
+     "place": "18",
+     "points": 210
     }
-   ]
+   ],
+   "future": []
   },
   "2011|ביאן·בריק": {
    "id": "2011|ביאן·בריק",
@@ -853478,38 +854061,35 @@ window.SWIM_DATA = {
      "seconds": 156.7,
      "place": "1",
      "points": 467
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:39",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:14",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:11.28",
-     "seedSeconds": 71.28
+     "timeStr": "01:12.95",
+     "seconds": 72.95,
+     "place": "4",
+     "points": 377
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:35.50",
+     "seconds": 155.5,
+     "place": "2",
+     "points": 437
     }
-   ]
+   ],
+   "future": []
   },
   "2013|זוהר·קופליאנסקי": {
    "id": "2013|זוהר·קופליאנסקי",
@@ -856500,38 +857080,35 @@ window.SWIM_DATA = {
      "seconds": 35.42,
      "place": "1",
      "points": 361
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:32",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "00:35.42",
-     "seedSeconds": 35.42
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:57",
-     "heat": "10",
-     "lane": "2",
-     "seedStr": "01:10.23",
-     "seedSeconds": 70.23
+     "timeStr": "01:06.62",
+     "seconds": 66.62,
+     "place": "8",
+     "points": 429
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:33.61",
+     "seconds": 33.61,
+     "place": "3",
+     "points": 423
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אריאל·מרום": {
    "id": "2014|אריאל·מרום",
@@ -857204,38 +857781,35 @@ window.SWIM_DATA = {
      "seconds": 170.21,
      "place": "2",
      "points": 364
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:26",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:55",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "01:12.18",
-     "seedSeconds": 72.18
+     "timeStr": "01:10.23",
+     "seconds": 70.23,
+     "place": "17",
+     "points": 366
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:37.12",
+     "seconds": 37.12,
+     "place": "9",
+     "points": 313
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גאיה·תמיר": {
    "id": "2012|גאיה·תמיר",
@@ -858191,38 +858765,48 @@ window.SWIM_DATA = {
      "seconds": 86.08,
      "place": "27",
      "points": 380
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:30",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "00:39.05",
-     "seedSeconds": 39.05
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:55",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "01:14.90",
-     "seedSeconds": 74.9
+     "timeStr": "01:17.91",
+     "seconds": 77.91,
+     "place": "29",
+     "points": 268
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:39.41",
+     "seconds": 39.41,
+     "place": "14",
+     "points": 262
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "03:10.07",
+     "seconds": 190.07,
+     "place": "5",
+     "points": 338
     }
-   ]
+   ],
+   "future": []
   },
   "2012|יובל·פרסי": {
    "id": "2012|יובל·פרסי",
@@ -859280,38 +859864,35 @@ window.SWIM_DATA = {
      "seconds": 32.84,
      "place": "128",
      "points": 335
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:30",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "00:40.32",
-     "seedSeconds": 40.32
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:52",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "01:17.91",
-     "seedSeconds": 77.91
+     "timeStr": "01:12.77",
+     "seconds": 72.77,
+     "place": "22",
+     "points": 329
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:39.22",
+     "seconds": 39.22,
+     "place": "13",
+     "points": 266
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ברקוביץ·גפן": {
    "id": "2012|ברקוביץ·גפן",
@@ -861097,38 +861678,35 @@ window.SWIM_DATA = {
      "seconds": 177.1,
      "place": "9",
      "points": 323
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:44",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "03:02.87",
-     "seedSeconds": 182.87
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:11",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:39.17",
-     "seedSeconds": 99.17
+     "timeStr": "01:28.35",
+     "seconds": 88.35,
+     "place": "15",
+     "points": 212
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:54.32",
+     "seconds": 174.32,
+     "place": "5",
+     "points": 310
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אמה·ריבקוב": {
    "id": "2013|אמה·ריבקוב",
@@ -862306,38 +862884,35 @@ window.SWIM_DATA = {
      "seconds": 376.02,
      "place": "72",
      "points": 313
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:55",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "03:06.24",
-     "seedSeconds": 186.24
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:14",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:19.51",
-     "seedSeconds": 79.51
+     "timeStr": "01:16.24",
+     "seconds": 76.24,
+     "place": "7",
+     "points": 330
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:52.76",
+     "seconds": 172.76,
+     "place": "16",
+     "points": 348
     }
-   ]
+   ],
+   "future": []
   },
   "2014|יובל·רז": {
    "id": "2014|יובל·רז",
@@ -862931,38 +863506,35 @@ window.SWIM_DATA = {
      "seconds": 90.26,
      "place": "164",
      "points": 227
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:30",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "00:40.07",
-     "seedSeconds": 40.07
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:52",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "01:19.66",
-     "seedSeconds": 79.66
+     "timeStr": "01:18.50",
+     "seconds": 78.5,
+     "place": "32",
+     "points": 262
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:39.67",
+     "seconds": 39.67,
+     "place": "15",
+     "points": 257
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ברברה·שטיכוב": {
    "id": "2014|ברברה·שטיכוב",
@@ -863543,38 +864115,35 @@ window.SWIM_DATA = {
      "seconds": 37.16,
      "place": "79",
      "points": 267
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:55",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "03:32.30",
-     "seedSeconds": 212.3
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:11",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:26.24",
-     "seedSeconds": 86.24
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "28",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "32",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2015|לאורה·ניר": {
    "id": "2015|לאורה·ניר",
@@ -864194,38 +864763,35 @@ window.SWIM_DATA = {
      "seconds": 337.3,
      "place": "130",
      "points": 318
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:52",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "01:15.71",
-     "seedSeconds": 75.71
+     "timeStr": "01:13.37",
+     "seconds": 73.37,
+     "place": "24",
+     "points": 321
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:44",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "02:51.67",
-     "seedSeconds": 171.67
+     "timeStr": "02:51.51",
+     "seconds": 171.51,
+     "place": "3",
+     "points": 326
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אור·עתיר": {
    "id": "2013|אור·עתיר",
@@ -864949,38 +865515,35 @@ window.SWIM_DATA = {
      "seconds": 33.39,
      "place": "101",
      "points": 319
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:30",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "00:40.01",
-     "seedSeconds": 40.01
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 מעורב אישי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "15:55",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "03:37.96",
-     "seedSeconds": 217.96
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "32",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "62",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2013|דניאל·שנבל": {
    "id": "2013|דניאל·שנבל",
@@ -865483,38 +866046,35 @@ window.SWIM_DATA = {
      "seconds": 33.03,
      "place": "95",
      "points": 330
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:55",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "01:11.07",
-     "seedSeconds": 71.07
+     "timeStr": "01:10.32",
+     "seconds": 70.32,
+     "place": "18",
+     "points": 364
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:09",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:27.57",
+     "seconds": 87.57,
+     "place": "13",
+     "points": 218
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אודל·ברבי": {
    "id": "2014|אודל·ברבי",
@@ -866353,38 +866913,35 @@ window.SWIM_DATA = {
      "seconds": 91.44,
      "place": "41",
      "points": 218
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:26",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:52",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "01:20.34",
-     "seedSeconds": 80.34
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "83",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "62",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בכר·מיה": {
    "id": "2014|בכר·מיה",
@@ -867054,38 +867611,35 @@ window.SWIM_DATA = {
      "seconds": 107.22,
      "place": "31",
      "points": 196
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:29",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "00:42.66",
-     "seedSeconds": 42.66
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:50",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "01:26.22",
-     "seedSeconds": 86.22
+     "timeStr": "01:17.93",
+     "seconds": 77.93,
+     "place": "30",
+     "points": 268
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:41.18",
+     "seconds": 41.18,
+     "place": "17",
+     "points": 229
     }
-   ]
+   ],
+   "future": []
   },
   "2014|גולצר·מריה": {
    "id": "2014|גולצר·מריה",
@@ -868249,38 +868803,35 @@ window.SWIM_DATA = {
      "seconds": 45.56,
      "place": "9",
      "points": 241
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:44",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "03:23.14",
-     "seedSeconds": 203.14
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:11",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:28.66",
-     "seedSeconds": 88.66
+     "timeStr": "01:26.48",
+     "seconds": 86.48,
+     "place": "12",
+     "points": 226
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:04.79",
+     "seconds": 184.79,
+     "place": "7",
+     "points": 260
     }
-   ]
+   ],
+   "future": []
   },
   "2013|חייפץ·רוני": {
    "id": "2013|חייפץ·רוני",
@@ -868875,38 +869426,61 @@ window.SWIM_DATA = {
      "seconds": 34.34,
      "place": "110",
      "points": 293
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:30",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "00:40.67",
-     "seedSeconds": 40.67
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:50",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "01:28.57",
-     "seedSeconds": 88.57
+     "timeStr": "01:15.97",
+     "seconds": 75.97,
+     "place": "28",
+     "points": 289
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:38.78",
+     "seconds": 38.78,
+     "place": "11",
+     "points": 275
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:22.87",
+     "seconds": 82.87,
+     "place": "2",
+     "points": 276
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "03:00.35",
+     "seconds": 180.35,
+     "place": "5",
+     "points": 306
     }
-   ]
+   ],
+   "future": []
   },
   "2014|מאיה·סלנט": {
    "id": "2014|מאיה·סלנט",
@@ -869758,38 +870332,35 @@ window.SWIM_DATA = {
      "seconds": 44.42,
      "place": "105",
      "points": 156
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:26",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:50",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "01:26.25",
-     "seedSeconds": 86.25
+     "timeStr": "01:21.39",
+     "seconds": 81.39,
+     "place": "39",
+     "points": 235
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:43.41",
+     "seconds": 43.41,
+     "place": "19",
+     "points": 196
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דניאלי·רומי": {
    "id": "2014|דניאלי·רומי",
@@ -871184,8 +871755,8 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:14",
-     "heat": "3",
+     "startTime": "17:16",
+     "heat": "4",
      "lane": "2",
      "seedStr": "01:22.31",
      "seedSeconds": 82.31
@@ -871717,9 +872288,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "5",
+     "startTime": "16:50",
+     "heat": "1",
+     "lane": "3",
      "seedStr": "NT",
      "seedSeconds": null
     },
@@ -871731,9 +872302,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:19",
-     "heat": "5",
-     "lane": "2",
+     "startTime": "17:16",
+     "heat": "4",
+     "lane": "3",
      "seedStr": "01:21.22",
      "seedSeconds": 81.22
     }
@@ -872344,38 +872915,35 @@ window.SWIM_DATA = {
      "seconds": 90.86,
      "place": "23",
      "points": 195
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:50",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:11",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:30.86",
-     "seedSeconds": 90.86
+     "timeStr": "01:32.27",
+     "seconds": 92.27,
+     "place": "17",
+     "points": 186
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:52.72",
+     "seconds": 172.72,
+     "place": "15",
+     "points": 349
     }
-   ]
+   ],
+   "future": []
   },
   "2015|יצחקי·רומי": {
    "id": "2015|יצחקי·רומי",
@@ -872943,38 +873511,35 @@ window.SWIM_DATA = {
      "seconds": 44.18,
      "place": "31",
      "points": 159
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:47",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:32.04",
-     "seedSeconds": 92.04
+     "timeStr": "01:23.31",
+     "seconds": 83.31,
+     "place": "40",
+     "points": 219
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:44",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "03:22.85",
-     "seedSeconds": 202.85
+     "timeStr": "03:11.00",
+     "seconds": 191.0,
+     "place": "8",
+     "points": 236
     }
-   ]
+   ],
+   "future": []
   },
   "2014|איסט·רומי": {
    "id": "2014|איסט·רומי",
@@ -873761,38 +874326,35 @@ window.SWIM_DATA = {
      "seconds": 337.79,
      "place": "132",
      "points": 316
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:50",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:45",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:43.63",
-     "seedSeconds": 103.63
+     "timeStr": "01:09.23",
+     "seconds": 69.23,
+     "place": "15",
+     "points": 382
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:54.70",
+     "seconds": 174.7,
+     "place": "18",
+     "points": 337
     }
-   ]
+   ],
+   "future": []
   },
   "2015|וינטר·מיכל·פיירטג": {
    "id": "2015|וינטר·מיכל·פיירטג",
@@ -874345,9 +874907,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "16:59",
-     "heat": "1",
-     "lane": "3",
+     "startTime": "17:02",
+     "heat": "3",
+     "lane": "2",
      "seedStr": "00:41.57",
      "seedSeconds": 41.57
     },
@@ -874361,7 +874923,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:16",
      "heat": "4",
-     "lane": "2",
+     "lane": "4",
      "seedStr": "01:22.14",
      "seedSeconds": 82.14
     }
@@ -874866,8 +875428,8 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:02",
-     "heat": "3",
+     "startTime": "17:01",
+     "heat": "2",
      "lane": "5",
      "seedStr": "00:53.86",
      "seedSeconds": 53.86
@@ -874880,9 +875442,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:19",
-     "heat": "5",
-     "lane": "1",
+     "startTime": "17:14",
+     "heat": "3",
+     "lane": "3",
      "seedStr": "01:26.90",
      "seedSeconds": 86.9
     }
@@ -875415,7 +875977,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:02",
      "heat": "3",
-     "lane": "4",
+     "lane": "5",
      "seedStr": "00:42.48",
      "seedSeconds": 42.48
     },
@@ -875427,9 +875989,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:14",
-     "heat": "3",
-     "lane": "5",
+     "startTime": "17:16",
+     "heat": "4",
+     "lane": "6",
      "seedStr": "01:25.85",
      "seedSeconds": 85.85
     }
@@ -875923,38 +876485,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "57",
      "points": 206
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:55",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:47",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:35.39",
-     "seedSeconds": 95.39
+     "timeStr": "01:21.25",
+     "seconds": 81.25,
+     "place": "38",
+     "points": 236
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:18.18",
+     "seconds": 198.18,
+     "place": "27",
+     "points": 231
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ועקנין·לורן": {
    "id": "2014|ועקנין·לורן",
@@ -877608,38 +878167,35 @@ window.SWIM_DATA = {
      "seconds": 41.17,
      "place": "18",
      "points": 230
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:29",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "00:41.17",
-     "seedSeconds": 41.17
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:50",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "01:26.42",
-     "seedSeconds": 86.42
+     "timeStr": "01:19.50",
+     "seconds": 79.5,
+     "place": "35",
+     "points": 252
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:40.66",
+     "seconds": 40.66,
+     "place": "16",
+     "points": 238
     }
-   ]
+   ],
+   "future": []
   },
   "2015|איליהו·לירון": {
    "id": "2015|איליהו·לירון",
@@ -878064,38 +878620,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "49",
      "points": 234
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:52",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "01:21.26",
-     "seedSeconds": 81.26
+     "timeStr": "01:18.20",
+     "seconds": 78.2,
+     "place": "31",
+     "points": 265
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:39",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:19.83",
+     "seconds": 199.83,
+     "place": "9",
+     "points": 206
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אמי·ירזין-ליבוביץ": {
    "id": "2015|אמי·ירזין-ליבוביץ",
@@ -879012,38 +879565,35 @@ window.SWIM_DATA = {
      "seconds": 364.79,
      "place": "156",
      "points": 251
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:50",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:09",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:36.14",
+     "seconds": 96.14,
+     "place": "21",
+     "points": 164
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:08.24",
+     "seconds": 188.24,
+     "place": "22",
+     "points": 269
     }
-   ]
+   ],
+   "future": []
   },
   "2015|מרון·סהר": {
    "id": "2015|מרון·סהר",
@@ -879687,38 +880237,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "28",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:50",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:50",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "01:23.89",
-     "seedSeconds": 83.89
+     "timeStr": "01:21.19",
+     "seconds": 81.19,
+     "place": "37",
+     "points": 237
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:24.17",
+     "seconds": 204.17,
+     "place": "29",
+     "points": 211
     }
-   ]
+   ],
+   "future": []
   },
   "2015|ירקוני·לוטם": {
    "id": "2015|ירקוני·לוטם",
@@ -882393,38 +882940,61 @@ window.SWIM_DATA = {
      "seconds": 28.86,
      "place": "51",
      "points": 327
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:45",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "00:36.35",
-     "seedSeconds": 36.35
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:02",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "02:53.32",
-     "seedSeconds": 173.32
+     "timeStr": "02:34.50",
+     "seconds": 154.5,
+     "place": "5",
+     "points": 319
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:33.28",
+     "seconds": 33.28,
+     "place": "8",
+     "points": 293
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:11.71",
+     "seconds": 71.71,
+     "place": "5",
+     "points": 306
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:02.26",
+     "seconds": 62.26,
+     "place": "9",
+     "points": 373
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אביב·עמית": {
    "id": "2013|אביב·עמית",
@@ -883109,38 +883679,35 @@ window.SWIM_DATA = {
      "seconds": 70.92,
      "place": "5",
      "points": 304
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:22",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "03:03.31",
-     "seedSeconds": 183.31
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:26",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:10.92",
-     "seedSeconds": 70.92
+     "timeStr": "01:07.94",
+     "seconds": 67.94,
+     "place": "12",
+     "points": 346
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:39.84",
+     "seconds": 159.84,
+     "place": "15",
+     "points": 316
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ניב·קרדוש": {
    "id": "2013|ניב·קרדוש",
@@ -883631,22 +884198,6 @@ window.SWIM_DATA = {
      "seconds": 174.5,
      "place": "14",
      "points": 221
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 14",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:33",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "01:10.30",
-     "seedSeconds": 70.3
     },
     {
      "date": "2026-12-05",
@@ -883656,13 +884207,26 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:15",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:19.56",
-     "seedSeconds": 79.56
+     "timeStr": "01:18.62",
+     "seconds": 78.62,
+     "place": "2",
+     "points": 232
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "01:10.60",
+     "seconds": 70.6,
+     "place": "5",
+     "points": 256
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אייל·דוד": {
    "id": "2013|אייל·דוד",
@@ -886844,38 +887408,35 @@ window.SWIM_DATA = {
      "seconds": 35.63,
      "place": "9",
      "points": 238
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:17",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "03:20.95",
-     "seedSeconds": 200.95
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:02",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "02:48.72",
-     "seedSeconds": 168.72
+     "timeStr": "02:47.15",
+     "seconds": 167.15,
+     "place": "10",
+     "points": 252
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:54.03",
+     "seconds": 174.03,
+     "place": "23",
+     "points": 244
     }
-   ]
+   ],
+   "future": []
   },
   "2014|יאנג·ניק": {
    "id": "2014|יאנג·ניק",
@@ -888926,38 +889487,35 @@ window.SWIM_DATA = {
      "seconds": 71.8,
      "place": "24",
      "points": 243
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:42",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "00:45.64",
-     "seedSeconds": 45.64
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 מעורב אישי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:17",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "03:14.73",
-     "seedSeconds": 194.73
+     "timeStr": "02:57.62",
+     "seconds": 177.62,
+     "place": "25",
+     "points": 230
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:39.18",
+     "seconds": 39.18,
+     "place": "16",
+     "points": 179
     }
-   ]
+   ],
+   "future": []
   },
   "2015|יעקובוביץ·ניב": {
    "id": "2015|יעקובוביץ·ניב",
@@ -889486,38 +890044,35 @@ window.SWIM_DATA = {
      "seconds": 34.9,
      "place": "6",
      "points": 227
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:22",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:59.24",
-     "seedSeconds": 179.24
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:24",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "01:18.74",
-     "seedSeconds": 78.74
+     "timeStr": "01:19.29",
+     "seconds": 79.29,
+     "place": "22",
+     "points": 217
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:51.27",
+     "seconds": 171.27,
+     "place": "21",
+     "points": 256
     }
-   ]
+   ],
+   "future": []
   },
   "2014|איליהו·אלון": {
    "id": "2014|איליהו·אלון",
@@ -890163,38 +890718,35 @@ window.SWIM_DATA = {
      "seconds": 171.58,
      "place": "12",
      "points": 255
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:22",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "02:51.58",
-     "seedSeconds": 171.58
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:27",
-     "heat": "11",
-     "lane": "3",
-     "seedStr": "01:09.56",
-     "seedSeconds": 69.56
+     "timeStr": "01:09.90",
+     "seconds": 69.9,
+     "place": "23",
+     "points": 263
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:50.50",
+     "seconds": 170.5,
+     "place": "20",
+     "points": 260
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אדם·קרפנקו": {
    "id": "2015|אדם·קרפנקו",
@@ -892479,38 +893031,35 @@ window.SWIM_DATA = {
      "seconds": 33.82,
      "place": "12",
      "points": 203
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:08",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:20",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "01:25.41",
-     "seedSeconds": 85.41
+     "timeStr": "01:13.26",
+     "seconds": 73.26,
+     "place": "36",
+     "points": 229
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "03:03.25",
+     "seconds": 183.25,
+     "place": "27",
+     "points": 209
     }
-   ]
+   ],
+   "future": []
   },
   "2012|פרנטה·שקד": {
    "id": "2012|פרנטה·שקד",
@@ -893219,38 +893768,35 @@ window.SWIM_DATA = {
      "seconds": 43.34,
      "place": "15",
      "points": 190
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:13",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:20",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "01:22.55",
-     "seedSeconds": 82.55
+     "timeStr": "01:14.16",
+     "seconds": 74.16,
+     "place": "37",
+     "points": 221
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:56.28",
+     "seconds": 176.28,
+     "place": "24",
+     "points": 235
     }
-   ]
+   ],
+   "future": []
   },
   "2013|לולקו·לירון": {
    "id": "2013|לולקו·לירון",
@@ -894139,38 +894685,35 @@ window.SWIM_DATA = {
      "seconds": 185.04,
      "place": "26",
      "points": 203
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:25",
-     "heat": "10",
-     "lane": "1",
-     "seedStr": "01:15.90",
-     "seedSeconds": 75.9
+     "timeStr": "01:15.67",
+     "seconds": 75.67,
+     "place": "42",
+     "points": 208
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:24",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:24.05",
-     "seedSeconds": 84.05
+     "timeStr": "01:22.32",
+     "seconds": 82.32,
+     "place": "26",
+     "points": 194
     }
-   ]
+   ],
+   "future": []
   },
   "2015|איתן·מגן": {
    "id": "2015|איתן·מגן",
@@ -894660,38 +895203,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "35",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:08",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:25",
-     "heat": "10",
-     "lane": "6",
-     "seedStr": "01:15.02",
-     "seedSeconds": 75.02
+     "timeStr": "01:14.85",
+     "seconds": 74.85,
+     "place": "40",
+     "points": 214
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:09.31",
+     "seconds": 189.31,
+     "place": "33",
+     "points": 190
     }
-   ]
+   ],
+   "future": []
   },
   "2015|בן·שומינוב": {
    "id": "2015|בן·שומינוב",
@@ -895194,38 +895734,35 @@ window.SWIM_DATA = {
      "seconds": 31.91,
      "place": "2",
      "points": 242
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:43",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "00:40.53",
-     "seedSeconds": 40.53
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:27",
-     "heat": "11",
-     "lane": "7",
-     "seedStr": "01:10.89",
-     "seedSeconds": 70.89
+     "timeStr": "01:12.50",
+     "seconds": 72.5,
+     "place": "31",
+     "points": 236
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:37.53",
+     "seconds": 37.53,
+     "place": "13",
+     "points": 204
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אביב·רימון": {
    "id": "2013|אביב·רימון",
@@ -895895,38 +896432,35 @@ window.SWIM_DATA = {
      "seconds": 35.81,
      "place": "24",
      "points": 171
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:22",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "01:19.76",
-     "seedSeconds": 79.76
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 פרפר",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:00:00.00",
+     "seconds": null,
+     "place": "1",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:57",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "03:17.31",
-     "seedSeconds": 197.31
+     "timeStr": "02:58.98",
+     "seconds": 178.98,
+     "place": "16",
+     "points": 205
     }
-   ]
+   ],
+   "future": []
   },
   "2014|נחום·עמוס": {
    "id": "2014|נחום·עמוס",
@@ -896621,9 +897155,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:24",
-     "heat": "2",
-     "lane": "4",
+     "startTime": "17:29",
+     "heat": "4",
+     "lane": "6",
      "seedStr": "01:16.43",
      "seedSeconds": 76.43
     }
@@ -897144,9 +897678,7 @@ window.SWIM_DATA = {
      "seconds": 45.28,
      "place": "6",
      "points": 167
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -897155,11 +897687,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:25",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "01:19.37",
-     "seedSeconds": 79.37
+     "timeStr": "01:18.19",
+     "seconds": 78.19,
+     "place": "8",
+     "points": 188
     },
     {
      "date": "2026-12-05",
@@ -897169,13 +897700,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:23",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:38.32",
-     "seedSeconds": 98.32
+     "timeStr": "01:37.87",
+     "seconds": 97.87,
+     "place": "2",
+     "points": 180
     }
-   ]
+   ],
+   "future": []
   },
   "2015|ווצלר·רפאל": {
    "id": "2015|ווצלר·רפאל",
@@ -897705,9 +898236,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "15",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -897716,11 +898245,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:31.82",
-     "seedSeconds": 91.82
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -897730,13 +898258,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:38",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "00:35.86",
-     "seedSeconds": 35.86
+     "timeStr": "00:36.17 NMin",
+     "seconds": null,
+     "place": "7",
+     "points": 166
     }
-   ]
+   ],
+   "future": []
   },
   "2014|יונתן·רוזן": {
    "id": "2014|יונתן·רוזן",
@@ -898456,9 +898984,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "16:56",
-     "heat": "3",
-     "lane": "3",
+     "startTime": "16:58",
+     "heat": "4",
+     "lane": "4",
      "seedStr": "00:43.23",
      "seedSeconds": 43.23
     },
@@ -898470,9 +898998,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "3",
+     "startTime": "17:07",
+     "heat": "4",
+     "lane": "2",
      "seedStr": "00:36.97",
      "seedSeconds": 36.97
     }
@@ -899003,38 +899531,35 @@ window.SWIM_DATA = {
      "seconds": 86.32,
      "place": "7",
      "points": 168
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:25",
-     "heat": "10",
-     "lane": "7",
-     "seedStr": "01:15.61",
-     "seedSeconds": 75.61
+     "timeStr": "01:12.86",
+     "seconds": 72.86,
+     "place": "34",
+     "points": 233
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:24",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "01:26.32",
-     "seedSeconds": 86.32
+     "timeStr": "01:21.96",
+     "seconds": 81.96,
+     "place": "24",
+     "points": 197
     }
-   ]
+   ],
+   "future": []
   },
   "2015|יובל·שמיר": {
    "id": "2015|יובל·שמיר",
@@ -899511,38 +900036,35 @@ window.SWIM_DATA = {
      "seconds": 37.25,
      "place": "40",
      "points": 152
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:13",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:22",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "01:20.28",
-     "seedSeconds": 80.28
+     "timeStr": "01:21.52",
+     "seconds": 81.52,
+     "place": "54",
+     "points": 166
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:17.84",
+     "seconds": 197.84,
+     "place": "38",
+     "points": 166
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אסולין·סהר": {
    "id": "2014|אסולין·סהר",
@@ -900329,38 +900851,35 @@ window.SWIM_DATA = {
      "seconds": 36.83,
      "place": "1",
      "points": 216
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:22",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "01:16.15",
-     "seedSeconds": 76.15
+     "timeStr": "01:16.15",
+     "seconds": 76.15,
+     "place": "44",
+     "points": 204
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:57",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "02:59.53",
-     "seedSeconds": 179.53
+     "timeStr": "02:50.50",
+     "seconds": 170.5,
+     "place": "14",
+     "points": 237
     }
-   ]
+   ],
+   "future": []
   },
   "2015|גדסי·דניאל": {
    "id": "2015|גדסי·דניאל",
@@ -900876,38 +901395,35 @@ window.SWIM_DATA = {
      "seconds": 39.94,
      "place": "1",
      "points": 243
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:17",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "03:23.01",
-     "seedSeconds": 203.01
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:17",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "01:31.53",
-     "seedSeconds": 91.53
+     "timeStr": "01:15.60",
+     "seconds": 75.6,
+     "place": "41",
+     "points": 208
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:02.08",
+     "seconds": 182.08,
+     "place": "26",
+     "points": 213
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בן·יעקב·ריף": {
    "id": "2014|בן·יעקב·ריף",
@@ -902609,38 +903125,35 @@ window.SWIM_DATA = {
      "seconds": 99.66,
      "place": "71",
      "points": 120
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:17",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "01:33.07",
-     "seedSeconds": 93.07
+     "timeStr": "01:21.63",
+     "seconds": 81.63,
+     "place": "55",
+     "points": 165
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:19",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:52.32",
+     "seconds": 112.32,
+     "place": "41",
+     "points": 76
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מקס·קימלמן": {
    "id": "2013|מקס·קימלמן",
@@ -903683,38 +904196,35 @@ window.SWIM_DATA = {
      "seconds": 52.28,
      "place": "27",
      "points": 108
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:17",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "01:36.23",
-     "seedSeconds": 96.23
+     "timeStr": "01:22.35",
+     "seconds": 82.35,
+     "place": "56",
+     "points": 161
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:53",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:14.11",
+     "seconds": 194.11,
+     "place": "23",
+     "points": 161
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אביב·חטיבה": {
    "id": "2015|אביב·חטיבה",
@@ -904191,38 +904701,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "35",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:13",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:17",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "01:37.73",
-     "seedSeconds": 97.73
+     "timeStr": "01:26.52",
+     "seconds": 86.52,
+     "place": "61",
+     "points": 139
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:27.49",
+     "seconds": 207.49,
+     "place": "40",
+     "points": 144
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אריה·גלימברג": {
    "id": "2013|אריה·גלימברג",
@@ -904814,38 +905321,35 @@ window.SWIM_DATA = {
      "seconds": 187.17,
      "place": "28",
      "points": 196
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:43",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "00:36.78",
-     "seedSeconds": 36.78
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 מעורב אישי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:17",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "03:07.17",
-     "seedSeconds": 187.17
+     "timeStr": "03:05.11",
+     "seconds": 185.11,
+     "place": "29",
+     "points": 203
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:37.60",
+     "seconds": 37.6,
+     "place": "14",
+     "points": 203
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מיכאל·שלום": {
    "id": "2013|מיכאל·שלום",
@@ -913226,24 +913730,22 @@ window.SWIM_DATA = {
      "seconds": 41.8,
      "place": "9",
      "points": 312
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "50 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "15:32",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "00:35.29",
-     "seedSeconds": 35.29
+     "timeStr": "00:35.38",
+     "seconds": 35.38,
+     "place": "6",
+     "points": 362
     }
-   ]
+   ],
+   "future": []
   },
   "2009|דניאל·קיסלוק": {
    "id": "2009|דניאל·קיסלוק",
@@ -917066,38 +917568,35 @@ window.SWIM_DATA = {
      "seconds": 25.0,
      "place": "30",
      "points": 504
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנים 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "18:02",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "02:16.19",
-     "seedSeconds": 136.19
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:24",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:17.04",
-     "seedSeconds": 77.04
+     "timeStr": "01:02.25",
+     "seconds": 62.25,
+     "place": "6",
+     "points": 450
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:14.90",
+     "seconds": 134.9,
+     "place": "1",
+     "points": 480
     }
-   ]
+   ],
+   "future": []
   },
   "2009|נועם·קגנוביץ": {
    "id": "2009|נועם·קגנוביץ",
@@ -929157,22 +929656,6 @@ window.SWIM_DATA = {
      "seconds": 29.51,
      "place": "174",
      "points": 306
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:24",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
@@ -929182,13 +929665,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:30",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:41.93",
+     "seconds": 41.93,
+     "place": "4",
+     "points": 210
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:40.66",
+     "seconds": 40.66,
+     "place": "8",
+     "points": 144
     }
-   ]
+   ],
+   "future": []
   },
   "2009|חורב·רביב": {
    "id": "2009|חורב·רביב",
@@ -931310,38 +931806,35 @@ window.SWIM_DATA = {
      "seconds": 76.05,
      "place": "22",
      "points": 380
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:59",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "02:48.77",
-     "seedSeconds": 168.77
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:57",
-     "heat": "10",
-     "lane": "8",
-     "seedStr": "01:10.95",
-     "seedSeconds": 70.95
+     "timeStr": "01:09.06",
+     "seconds": 69.06,
+     "place": "14",
+     "points": 385
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:45.69",
+     "seconds": 165.69,
+     "place": "10",
+     "points": 395
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גוטהילף·שירה": {
    "id": "2013|גוטהילף·שירה",
@@ -933574,38 +934067,48 @@ window.SWIM_DATA = {
      "seconds": 76.62,
      "place": "25",
      "points": 372
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:59",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "03:03.14",
-     "seedSeconds": 183.14
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:55",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "01:12.18",
-     "seedSeconds": 72.18
+     "timeStr": "01:09.39",
+     "seconds": 69.39,
+     "place": "16",
+     "points": 379
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:48.86",
+     "seconds": 168.86,
+     "place": "12",
+     "points": 373
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:59.96",
+     "seconds": 179.96,
+     "place": "3",
+     "points": 399
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אלפנדרי·רוני": {
    "id": "2013|אלפנדרי·רוני",
@@ -936494,38 +936997,35 @@ window.SWIM_DATA = {
      "seconds": 183.81,
      "place": "14",
      "points": 289
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:55",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "01:13.32",
-     "seedSeconds": 73.32
+     "timeStr": "01:13.33",
+     "seconds": 73.33,
+     "place": "23",
+     "points": 321
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:44",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "03:03.42",
-     "seedSeconds": 183.42
+     "timeStr": "02:53.00",
+     "seconds": 173.0,
+     "place": "4",
+     "points": 317
     }
-   ]
+   ],
+   "future": []
   },
   "2013|לב·עמית": {
    "id": "2013|לב·עמית",
@@ -939464,38 +939964,35 @@ window.SWIM_DATA = {
      "seconds": 147.25,
      "place": "7",
      "points": 420
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:32",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "00:36.13",
-     "seedSeconds": 36.13
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:57",
-     "heat": "10",
-     "lane": "1",
-     "seedStr": "01:10.86",
-     "seedSeconds": 70.86
+     "timeStr": "01:08.59",
+     "seconds": 68.59,
+     "place": "12",
+     "points": 393
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:34.22",
+     "seconds": 34.22,
+     "place": "4",
+     "points": 400
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ליאם·צ'רנין": {
    "id": "2013|ליאם·צ'רנין",
@@ -940969,38 +941466,35 @@ window.SWIM_DATA = {
      "seconds": 43.5,
      "place": "112",
      "points": 188
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:42",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "00:51.32",
-     "seedSeconds": 51.32
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:27",
-     "heat": "11",
-     "lane": "8",
-     "seedStr": "01:13.21",
-     "seedSeconds": 73.21
+     "timeStr": "01:12.75",
+     "seconds": 72.75,
+     "place": "32",
+     "points": 234
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:42.84",
+     "seconds": 42.84,
+     "place": "21",
+     "points": 137
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אלון·גולן": {
    "id": "2013|אלון·גולן",
@@ -942435,38 +942929,35 @@ window.SWIM_DATA = {
      "seconds": 166.2,
      "place": "8",
      "points": 281
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:22",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "01:20.30",
-     "seedSeconds": 80.3
+     "timeStr": "01:10.50",
+     "seconds": 70.5,
+     "place": "27",
+     "points": 257
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:26",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:15.59",
-     "seedSeconds": 75.59
+     "timeStr": "01:14.82",
+     "seconds": 74.82,
+     "place": "16",
+     "points": 259
     }
-   ]
+   ],
+   "future": []
   },
   "2012|ארבל·טימור": {
    "id": "2012|ארבל·טימור",
@@ -952833,9 +953324,7 @@ window.SWIM_DATA = {
      "seconds": 183.74,
      "place": "8",
      "points": 290
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -952844,11 +953333,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:09",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:32.23",
-     "seedSeconds": 92.23
+     "timeStr": "01:25.45",
+     "seconds": 85.45,
+     "place": "5",
+     "points": 252
     },
     {
      "date": "2026-12-05",
@@ -952858,13 +953346,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:25",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:37.49",
-     "seedSeconds": 97.49
+     "timeStr": "01:31.38",
+     "seconds": 91.38,
+     "place": "2",
+     "points": 317
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מושקוביץ·רננה": {
    "id": "2013|מושקוביץ·רננה",
@@ -955296,9 +955784,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "75",
      "points": 235
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -955307,11 +955793,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "11:29",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:14.48",
-     "seedSeconds": 74.48
+     "timeStr": "01:13.80",
+     "seconds": 73.8,
+     "place": "6",
+     "points": 315
     },
     {
      "date": "2026-12-05",
@@ -955321,11 +955806,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:25",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:28.21",
-     "seedSeconds": 88.21
+     "timeStr": "01:29.15",
+     "seconds": 89.15,
+     "place": "1",
+     "points": 342
     },
     {
      "date": "2026-12-05",
@@ -955335,13 +955819,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:40",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:32.08",
-     "seedSeconds": 32.08
+     "timeStr": "00:33.03",
+     "seconds": 33.03,
+     "place": "5",
+     "points": 330
     }
-   ]
+   ],
+   "future": []
   },
   "2008|ביבי·ישי": {
    "id": "2008|ביבי·ישי",
@@ -963392,22 +963876,6 @@ window.SWIM_DATA = {
      "seconds": 160.03,
      "place": "7",
      "points": 314
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 13",
-     "poolLength": 25,
-     "club": "הפועל ירושלים",
-     "startTime": "11:50",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:20.69",
-     "seedSeconds": 80.69
     },
     {
      "date": "2026-12-05",
@@ -963417,13 +963885,26 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:13",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:21.24",
-     "seedSeconds": 81.24
+     "timeStr": "01:14.46",
+     "seconds": 74.46,
+     "place": "1",
+     "points": 273
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "timeStr": "01:13.90",
+     "seconds": 73.9,
+     "place": "2",
+     "points": 269
     }
-   ]
+   ],
+   "future": []
   },
   "2015|ירין·פרסי": {
    "id": "2015|ירין·פרסי",
@@ -963913,9 +964394,7 @@ window.SWIM_DATA = {
      "seconds": 197.47,
      "place": "8",
      "points": 153
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -963924,11 +964403,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:05",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:44.10",
-     "seedSeconds": 104.1
+     "timeStr": "01:32.16",
+     "seconds": 92.16,
+     "place": "4",
+     "points": 144
     },
     {
      "date": "2026-12-05",
@@ -963938,13 +964416,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:23",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:53.17",
-     "seedSeconds": 113.17
+     "timeStr": "01:42.86",
+     "seconds": 102.86,
+     "place": "3",
+     "points": 155
     }
-   ]
+   ],
+   "future": []
   },
   "2015|בנימין·פיליפ·רוייטמן": {
    "id": "2015|בנימין·פיליפ·רוייטמן",
@@ -979156,6 +979634,32 @@ window.SWIM_DATA = {
      "seconds": 28.07,
      "place": "10",
      "points": 438
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "Eilat Swimming",
+     "timeStr": "02:38.00",
+     "seconds": 158.0,
+     "place": "2",
+     "points": 439
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "Eilat Swimming",
+     "timeStr": "02:21.56",
+     "seconds": 141.56,
+     "place": "1",
+     "points": 455
     }
    ],
    "future": []
@@ -983107,38 +983611,35 @@ window.SWIM_DATA = {
      "seconds": 185.14,
      "place": "15",
      "points": 283
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:55",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "03:05.14",
-     "seedSeconds": 185.14
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:14",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:17.81",
-     "seedSeconds": 77.81
+     "timeStr": "01:18.53",
+     "seconds": 78.53,
+     "place": "8",
+     "points": 302
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:59.50",
+     "seconds": 179.5,
+     "place": "19",
+     "points": 311
     }
-   ]
+   ],
+   "future": []
   },
   "2013|לויטוס·ריף": {
    "id": "2013|לויטוס·ריף",
@@ -985435,38 +985936,35 @@ window.SWIM_DATA = {
      "seconds": 173.51,
      "place": "4",
      "points": 344
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:59",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:53.51",
-     "seedSeconds": 173.51
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:14",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:22.25",
-     "seedSeconds": 82.25
+     "timeStr": "01:21.53",
+     "seconds": 81.53,
+     "place": "10",
+     "points": 270
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:48.92",
+     "seconds": 168.92,
+     "place": "13",
+     "points": 373
     }
-   ]
+   ],
+   "future": []
   },
   "2014|נוגה·שנהר": {
    "id": "2014|נוגה·שנהר",
@@ -987733,9 +988231,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:26",
-     "heat": "3",
-     "lane": "3",
+     "startTime": "17:29",
+     "heat": "4",
+     "lane": "4",
      "seedStr": "01:08.73",
      "seedSeconds": 68.73
     }
@@ -988307,38 +988805,35 @@ window.SWIM_DATA = {
      "seconds": 165.79,
      "place": "8",
      "points": 258
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:22",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "03:00.69",
-     "seedSeconds": 180.69
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:26",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:15.32",
-     "seedSeconds": 75.32
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "44",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "43",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בן·להמן": {
    "id": "2014|בן·להמן",
@@ -989049,38 +989544,35 @@ window.SWIM_DATA = {
      "seconds": 165.79,
      "place": "7",
      "points": 283
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:30",
-     "heat": "12",
-     "lane": "2",
-     "seedStr": "01:06.45",
-     "seedSeconds": 66.45
+     "timeStr": "01:07.03",
+     "seconds": 67.03,
+     "place": "18",
+     "points": 299
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:57",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "03:04.50",
-     "seedSeconds": 184.5
+     "timeStr": "02:45.35",
+     "seconds": 165.35,
+     "place": "9",
+     "points": 260
     }
-   ]
+   ],
+   "future": []
   },
   "2014|גרטנר·לוקה": {
    "id": "2014|גרטנר·לוקה",
@@ -989765,38 +990257,35 @@ window.SWIM_DATA = {
      "seconds": 169.29,
      "place": "10",
      "points": 266
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנים 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:57",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "03:01.57",
-     "seedSeconds": 181.57
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:24",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "01:28.15",
-     "seedSeconds": 88.15
+     "timeStr": "01:26.00",
+     "seconds": 86.0,
+     "place": "28",
+     "points": 170
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:48.64",
+     "seconds": 168.64,
+     "place": "11",
+     "points": 245
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אליה·לזמי": {
    "id": "2012|אליה·לזמי",
@@ -990247,38 +990736,48 @@ window.SWIM_DATA = {
      "seconds": 28.6,
      "place": "45",
      "points": 336
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:42",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "00:47.57",
-     "seedSeconds": 47.57
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:30",
-     "heat": "12",
-     "lane": "7",
-     "seedStr": "01:06.51",
-     "seedSeconds": 66.51
+     "timeStr": "01:04.12",
+     "seconds": 64.12,
+     "place": "13",
+     "points": 341
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:33.63",
+     "seconds": 33.63,
+     "place": "9",
+     "points": 284
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:01.49",
+     "seconds": 61.49,
+     "place": "7",
+     "points": 387
     }
-   ]
+   ],
+   "future": []
   },
   "2013|הלמן·טום": {
    "id": "2013|הלמן·טום",
@@ -991015,38 +991514,35 @@ window.SWIM_DATA = {
      "seconds": 170.87,
      "place": "11",
      "points": 258
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנים 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:57",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "02:56.64",
-     "seedSeconds": 176.64
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:21",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "01:47.55",
-     "seedSeconds": 107.55
+     "timeStr": "01:22.22",
+     "seconds": 82.22,
+     "place": "25",
+     "points": 195
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:50.22",
+     "seconds": 170.22,
+     "place": "13",
+     "points": 238
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ינאי·סטולין": {
    "id": "2013|ינאי·סטולין",
@@ -991536,38 +992032,35 @@ window.SWIM_DATA = {
      "seconds": 1387.3,
      "place": "66",
      "points": 227
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:22",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:59.64",
-     "seedSeconds": 179.64
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:25",
-     "heat": "10",
-     "lane": "3",
-     "seedStr": "01:14.01",
-     "seedSeconds": 74.01
+     "timeStr": "01:10.38",
+     "seconds": 70.38,
+     "place": "26",
+     "points": 258
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:52.81",
+     "seconds": 172.81,
+     "place": "22",
+     "points": 250
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גולדשמידט·עידו": {
    "id": "2013|גולדשמידט·עידו",
@@ -999666,38 +1000159,35 @@ window.SWIM_DATA = {
      "seconds": 67.04,
      "place": "1",
      "points": 360
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:31",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "02:33.34",
-     "seedSeconds": 153.34
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:29",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:07.04",
-     "seedSeconds": 67.04
+     "timeStr": "01:06.00",
+     "seconds": 66.0,
+     "place": "9",
+     "points": 377
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "DQ / SW 7.6",
+     "seconds": null,
+     "place": "47",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אדם·נוימן": {
    "id": "2013|אדם·נוימן",
@@ -1001069,38 +1001559,35 @@ window.SWIM_DATA = {
      "seconds": 34.01,
      "place": "4",
      "points": 274
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:26",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "02:50.10",
-     "seedSeconds": 170.1
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:02",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:45.59",
-     "seedSeconds": 165.59
+     "timeStr": "02:38.97",
+     "seconds": 158.97,
+     "place": "6",
+     "points": 293
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:38.03",
+     "seconds": 158.03,
+     "place": "13",
+     "points": 327
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אורי·מערבי": {
    "id": "2013|אורי·מערבי",
@@ -1001850,38 +1002337,35 @@ window.SWIM_DATA = {
      "seconds": 35.41,
      "place": "8",
      "points": 243
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:22",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:53.03",
-     "seedSeconds": 173.03
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:02",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:45.86",
-     "seedSeconds": 165.86
+     "timeStr": "02:39.00",
+     "seconds": 159.0,
+     "place": "7",
+     "points": 293
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:42.88",
+     "seconds": 162.88,
+     "place": "17",
+     "points": 298
     }
-   ]
+   ],
+   "future": []
   },
   "2013|טום·סופריצ'ב": {
    "id": "2013|טום·סופריצ'ב",
@@ -1002941,38 +1003425,35 @@ window.SWIM_DATA = {
      "seconds": 163.47,
      "place": "6",
      "points": 295
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנים 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "18:02",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:41.00",
-     "seedSeconds": 161.0
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:24",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "01:18.82",
-     "seedSeconds": 78.82
+     "timeStr": "01:18.50",
+     "seconds": 78.5,
+     "place": "19",
+     "points": 224
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:31.82",
+     "seconds": 151.82,
+     "place": "4",
+     "points": 336
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אטיאס·ארי": {
    "id": "2014|אטיאס·ארי",
@@ -1004733,38 +1005214,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "38",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:25",
-     "heat": "10",
-     "lane": "2",
-     "seedStr": "01:15.23",
-     "seedSeconds": 75.23
+     "timeStr": "01:14.72",
+     "seconds": 74.72,
+     "place": "39",
+     "points": 216
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:02",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "02:56.02",
-     "seedSeconds": 176.02
+     "timeStr": "02:57.50",
+     "seconds": 177.5,
+     "place": "15",
+     "points": 210
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גולדפוס·דרור": {
    "id": "2013|גולדפוס·דרור",
@@ -1018176,9 +1018654,7 @@ window.SWIM_DATA = {
      "seconds": 300.13,
      "place": "140",
      "points": 353
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1018187,11 +1018663,10 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:33",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:04.28",
-     "seedSeconds": 64.28
+     "timeStr": "01:04.09",
+     "seconds": 64.09,
+     "place": "2",
+     "points": 342
     },
     {
      "date": "2026-12-05",
@@ -1018201,11 +1018676,10 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:30",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:35.54",
-     "seedSeconds": 95.54
+     "timeStr": "01:25.03",
+     "seconds": 85.03,
+     "place": "2",
+     "points": 274
     },
     {
      "date": "2026-12-05",
@@ -1018215,13 +1018689,13 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:44",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:29.46",
-     "seedSeconds": 29.46
+     "timeStr": "00:29.02",
+     "seconds": 29.02,
+     "place": "2",
+     "points": 322
     }
-   ]
+   ],
+   "future": []
   },
   "2011|יובל·רווה": {
    "id": "2011|יובל·רווה",
@@ -1035623,38 +1036097,35 @@ window.SWIM_DATA = {
      "seconds": 138.91,
      "place": "5",
      "points": 647
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:31",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "02:03.31",
-     "seedSeconds": 123.31
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:32",
-     "heat": "13",
-     "lane": "2",
-     "seedStr": "00:58.50",
-     "seedSeconds": 58.5
+     "timeStr": "01:05.78",
+     "seconds": 65.78,
+     "place": "17",
+     "points": 316
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:07.71",
+     "seconds": 127.71,
+     "place": "2",
+     "points": 619
     }
-   ]
+   ],
+   "future": []
   },
   "2010|ג'וליאן·זהר": {
    "id": "2010|ג'וליאן·זהר",
@@ -1043597,9 +1044068,7 @@ window.SWIM_DATA = {
      "seconds": 53.19,
      "place": "8",
      "points": 151
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1043608,11 +1044077,10 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "01:43.00",
-     "seedSeconds": 103.0
+     "timeStr": "01:20.13",
+     "seconds": 80.13,
+     "place": "2",
+     "points": 246
     },
     {
      "date": "2026-12-05",
@@ -1043622,13 +1044090,13 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:39",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:35.59",
+     "seconds": 95.59,
+     "place": "1",
+     "points": 167
     }
-   ]
+   ],
+   "future": []
   },
   "2015|חודורוב·נויה": {
    "id": "2015|חודורוב·נויה",
@@ -1048972,9 +1049440,7 @@ window.SWIM_DATA = {
      "seconds": 43.28,
      "place": "15",
      "points": 148
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1048983,13 +1049449,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:06",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:42.34",
-     "seedSeconds": 42.34
+     "timeStr": "00:42.13",
+     "seconds": 42.13,
+     "place": "23",
+     "points": 159
     }
-   ]
+   ],
+   "future": []
   },
   "2008|בטחיש·נור": {
    "id": "2008|בטחיש·נור",
@@ -1049346,9 +1049812,7 @@ window.SWIM_DATA = {
      "seconds": 36.16,
      "place": "161",
      "points": 251
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1049357,11 +1049821,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:08",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "00:35.03",
-     "seedSeconds": 35.03
+     "timeStr": "00:35.70",
+     "seconds": 35.7,
+     "place": "5",
+     "points": 261
     },
     {
      "date": "2026-12-04",
@@ -1049371,13 +1049834,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:21",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:44.99",
+     "seconds": 44.99,
+     "place": "4",
+     "points": 150
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אלין·ברודסקי": {
    "id": "2010|אלין·ברודסקי",
@@ -1082912,6 +1083375,32 @@ window.SWIM_DATA = {
      "seconds": 35.49,
      "place": "19",
      "points": 306
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:10.22",
+     "seconds": 70.22,
+     "place": "4",
+     "points": 366
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:33.31",
+     "seconds": 33.31,
+     "place": "4",
+     "points": 321
     }
    ],
    "future": []
@@ -1083261,6 +1083750,19 @@ window.SWIM_DATA = {
      "seconds": 32.3,
      "place": "3",
      "points": 357
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "02:54.35",
+     "seconds": 174.35,
+     "place": "2",
+     "points": 438
     }
    ],
    "future": []
@@ -1091595,38 +1092097,35 @@ window.SWIM_DATA = {
      "seconds": 168.78,
      "place": "14",
      "points": 353
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:04",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "02:41.65",
-     "seedSeconds": 161.65
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:14",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "01:18.40",
-     "seedSeconds": 78.4
+     "timeStr": "01:19.46",
+     "seconds": 79.46,
+     "place": "9",
+     "points": 291
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:44.23",
+     "seconds": 164.23,
+     "place": "7",
+     "points": 406
     }
-   ]
+   ],
+   "future": []
   },
   "2009|לוי·ליהי": {
    "id": "2009|לוי·ליהי",
@@ -1101623,6 +1102122,32 @@ window.SWIM_DATA = {
      "seconds": 34.3,
      "place": "4",
      "points": 340
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:07.05",
+     "seconds": 67.05,
+     "place": "1",
+     "points": 420
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "02:25.05",
+     "seconds": 145.05,
+     "place": "1",
+     "points": 439
     }
    ],
    "future": []
@@ -1127143,9 +1127668,7 @@ window.SWIM_DATA = {
      "seconds": 28.3,
      "place": "119",
      "points": 347
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1127154,13 +1127677,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי שוהם",
-     "startTime": "10:18",
-     "heat": "9",
-     "lane": "3",
-     "seedStr": "00:28.23",
-     "seedSeconds": 28.23
+     "timeStr": "00:28.52",
+     "seconds": 28.52,
+     "place": "10",
+     "points": 339
     }
-   ]
+   ],
+   "future": []
   },
   "2011|זאמל·מוחמד": {
    "id": "2011|זאמל·מוחמד",
@@ -1152789,9 +1153312,7 @@ window.SWIM_DATA = {
      "seconds": 125.69,
      "place": "63",
      "points": 482
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1152800,13 +1153321,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:13",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:30.62",
-     "seedSeconds": 150.62
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "4",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אוהד·רוטשילד·רז": {
    "id": "2011|אוהד·רוטשילד·רז",
@@ -1180293,9 +1180814,7 @@ window.SWIM_DATA = {
      "seconds": 301.0,
      "place": "5",
      "points": 447
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1180304,11 +1180823,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:29",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:11.72",
-     "seedSeconds": 71.72
+     "timeStr": "01:10.10",
+     "seconds": 70.1,
+     "place": "4",
+     "points": 368
     },
     {
      "date": "2026-12-05",
@@ -1180318,11 +1180836,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:46",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:20.12",
-     "seedSeconds": 80.12
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -1180332,13 +1180849,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:40",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:32.65",
-     "seedSeconds": 32.65
+     "timeStr": "00:32.92",
+     "seconds": 32.92,
+     "place": "4",
+     "points": 333
     }
-   ]
+   ],
+   "future": []
   },
   "2013|סמל·תמר": {
    "id": "2013|סמל·תמר",
@@ -1183248,22 +1183765,6 @@ window.SWIM_DATA = {
      "seconds": 192.17,
      "place": "29",
      "points": 263
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 13",
-     "poolLength": 25,
-     "club": "איגוד השחייה",
-     "startTime": "11:27",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:17.86",
-     "seedSeconds": 77.86
     },
     {
      "date": "2026-12-05",
@@ -1183273,11 +1183774,23 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "איגוד השחייה",
-     "startTime": "12:11",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "01:31.17",
-     "seedSeconds": 91.17
+     "timeStr": "01:26.69",
+     "seconds": 86.69,
+     "place": "6",
+     "points": 241
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "איגוד השחייה",
+     "timeStr": "01:15.31",
+     "seconds": 75.31,
+     "place": "7",
+     "points": 297
     },
     {
      "date": "2026-12-05",
@@ -1183287,13 +1183800,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "איגוד השחייה",
-     "startTime": "12:39",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:34.65",
-     "seedSeconds": 34.65
+     "timeStr": "00:34.83",
+     "seconds": 34.83,
+     "place": "9",
+     "points": 281
     }
-   ]
+   ],
+   "future": []
   },
   "2015|כהן·נועה": {
    "id": "2015|כהן·נועה",
@@ -1184494,22 +1185007,6 @@ window.SWIM_DATA = {
      "seconds": 73.99,
      "place": "16",
      "points": 313
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 13",
-     "poolLength": 25,
-     "club": "TLV SWIM",
-     "startTime": "11:29",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:13.11",
-     "seedSeconds": 73.11
     },
     {
      "date": "2026-12-05",
@@ -1184519,11 +1185016,23 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:11",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:23.83",
-     "seedSeconds": 83.83
+     "timeStr": "01:26.94",
+     "seconds": 86.94,
+     "place": "7",
+     "points": 239
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:12.81",
+     "seconds": 72.81,
+     "place": "5",
+     "points": 328
     },
     {
      "date": "2026-12-05",
@@ -1184533,13 +1185042,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:40",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "00:32.75",
-     "seedSeconds": 32.75
+     "timeStr": "00:34.09",
+     "seconds": 34.09,
+     "place": "7",
+     "points": 300
     }
-   ]
+   ],
+   "future": []
   },
   "2014|לביא·תמר": {
    "id": "2014|לביא·תמר",
@@ -1184990,22 +1185499,6 @@ window.SWIM_DATA = {
      "seconds": 104.24,
      "place": "20",
      "points": 147
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 13",
-     "poolLength": 25,
-     "club": "TLV SWIM",
-     "startTime": "11:27",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:22.18",
-     "seedSeconds": 82.18
     },
     {
      "date": "2026-12-05",
@@ -1185015,11 +1185508,23 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:09",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "02:08.66",
-     "seedSeconds": 128.66
+     "timeStr": "01:55.01 NMin",
+     "seconds": null,
+     "place": "8",
+     "points": 103
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:24.44 NMin",
+     "seconds": null,
+     "place": "9",
+     "points": 210
     },
     {
      "date": "2026-12-05",
@@ -1185029,13 +1185534,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:25",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:47.94",
-     "seedSeconds": 107.94
+     "timeStr": "01:41.51",
+     "seconds": 101.51,
+     "place": "4",
+     "points": 231
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דהן·ריף": {
    "id": "2014|דהן·ריף",
@@ -1185720,22 +1186225,6 @@ window.SWIM_DATA = {
      "seconds": 32.43,
      "place": "3",
      "points": 348
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 13",
-     "poolLength": 25,
-     "club": "TLV SWIM",
-     "startTime": "11:29",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:10.64",
-     "seedSeconds": 70.64
     },
     {
      "date": "2026-12-05",
@@ -1185745,11 +1186234,23 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:09",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:36.02",
-     "seedSeconds": 96.02
+     "timeStr": "01:24.02",
+     "seconds": 84.02,
+     "place": "4",
+     "points": 265
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:08.55",
+     "seconds": 68.55,
+     "place": "3",
+     "points": 393
     },
     {
      "date": "2026-12-05",
@@ -1185759,13 +1186260,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:40",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:32.43",
-     "seedSeconds": 32.43
+     "timeStr": "00:32.37",
+     "seconds": 32.37,
+     "place": "3",
+     "points": 350
     }
-   ]
+   ],
+   "future": []
   },
   "2015|מיטל·ניניו·שירה": {
    "id": "2015|מיטל·ניניו·שירה",
@@ -1186255,9 +1186756,7 @@ window.SWIM_DATA = {
      "seconds": 48.29,
      "place": "9",
      "points": 121
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1186266,11 +1186765,10 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:25.52",
-     "seedSeconds": 85.52
+     "timeStr": "01:25.02 NMin",
+     "seconds": null,
+     "place": "5",
+     "points": 206
     },
     {
      "date": "2026-12-05",
@@ -1186280,13 +1186778,13 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:35",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:38.76",
-     "seedSeconds": 38.76
+     "timeStr": "00:38.90 NMin",
+     "seconds": null,
+     "place": "4",
+     "points": 202
     }
-   ]
+   ],
+   "future": []
   },
   "2013|מילה·נפש": {
    "id": "2013|מילה·נפש",
@@ -1204789,22 +1205287,6 @@ window.SWIM_DATA = {
      "seconds": 78.23,
      "place": "24",
      "points": 188
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 13",
-     "poolLength": 25,
-     "club": "TLV SWIM",
-     "startTime": "11:31",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:18.23",
-     "seedSeconds": 78.23
     },
     {
      "date": "2026-12-05",
@@ -1204814,11 +1205296,23 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:13",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:27.70",
-     "seedSeconds": 87.7
+     "timeStr": "01:26.68",
+     "seconds": 86.68,
+     "place": "4",
+     "points": 173
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:12.56",
+     "seconds": 72.56,
+     "place": "4",
+     "points": 235
     },
     {
      "date": "2026-12-05",
@@ -1204828,13 +1205322,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:42",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:33.60",
-     "seedSeconds": 33.6
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "8",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דור·סווירי": {
    "id": "2014|דור·סווירי",
@@ -1206969,22 +1207463,6 @@ window.SWIM_DATA = {
      "seconds": 48.65,
      "place": "12",
      "points": 84
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 12",
-     "poolLength": 25,
-     "club": "TLV SWIM",
-     "startTime": "11:23",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:28.65",
-     "seedSeconds": 88.65
     },
     {
      "date": "2026-12-05",
@@ -1206994,11 +1207472,23 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:05",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:38.47",
-     "seedSeconds": 98.47
+     "timeStr": "01:33.90",
+     "seconds": 93.9,
+     "place": "5",
+     "points": 136
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:27.82 NMin",
+     "seconds": null,
+     "place": "13",
+     "points": 133
     },
     {
      "date": "2026-12-05",
@@ -1207008,13 +1207498,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:38",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:36.40",
-     "seedSeconds": 36.4
+     "timeStr": "00:36.67 NMin",
+     "seconds": null,
+     "place": "8",
+     "points": 159
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אלון·ארז": {
    "id": "2015|אלון·ארז",
@@ -1208487,9 +1208977,7 @@ window.SWIM_DATA = {
      "seconds": 294.38,
      "place": "9",
      "points": 374
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1208498,11 +1208986,10 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:33",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:07.16",
-     "seedSeconds": 67.16
+     "timeStr": "01:06.69",
+     "seconds": 66.69,
+     "place": "4",
+     "points": 303
     },
     {
      "date": "2026-12-05",
@@ -1208512,11 +1208999,10 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:53",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:25.56",
-     "seedSeconds": 85.56
+     "timeStr": "01:19.69",
+     "seconds": 79.69,
+     "place": "4",
+     "points": 214
     },
     {
      "date": "2026-12-05",
@@ -1208526,13 +1209012,13 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:43",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:32.61",
-     "seedSeconds": 32.61
+     "timeStr": "00:31.56",
+     "seconds": 31.56,
+     "place": "5",
+     "points": 250
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אמילי·צ'רניאבסקי": {
    "id": "2013|אמילי·צ'רניאבסקי",
@@ -1217045,9 +1217531,7 @@ window.SWIM_DATA = {
      "seconds": 84.0,
      "place": "3",
      "points": 282
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1217056,11 +1217540,10 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:03",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:18.91",
-     "seedSeconds": 78.91
+     "timeStr": "01:21.48",
+     "seconds": 81.48,
+     "place": "1",
+     "points": 291
     },
     {
      "date": "2026-12-05",
@@ -1217070,13 +1217553,13 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:36",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:35.46",
-     "seedSeconds": 35.46
+     "timeStr": "00:33.97",
+     "seconds": 33.97,
+     "place": "1",
+     "points": 303
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בכר·הדס": {
    "id": "2014|בכר·הדס",
@@ -1265559,6 +1266042,32 @@ window.SWIM_DATA = {
      "seconds": 35.89,
      "place": "5",
      "points": 296
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:19.59",
+     "seconds": 79.59,
+     "place": "2",
+     "points": 290
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "02:53.79",
+     "seconds": 173.79,
+     "place": "4",
+     "points": 342
     }
    ],
    "future": []
@@ -1275209,38 +1275718,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "44",
      "points": 73
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:13",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:19",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:07.32",
-     "seedSeconds": 127.32
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "44",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "43",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2013|סטלה·שולמן": {
    "id": "2013|סטלה·שולמן",
@@ -1280390,9 +1280896,7 @@ window.SWIM_DATA = {
      "seconds": 155.37,
      "place": "17",
      "points": 325
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1280401,13 +1280905,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "11:06",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:51.23",
-     "seedSeconds": 171.23
+     "timeStr": "02:53.00",
+     "seconds": 173.0,
+     "place": "1",
+     "points": 335
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אורי·גדיאל·חיבטוב": {
    "id": "2012|אורי·גדיאל·חיבטוב",
@@ -1282583,9 +1283087,7 @@ window.SWIM_DATA = {
      "seconds": 156.75,
      "place": "20",
      "points": 316
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1282594,13 +1283096,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:49",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "02:14.58",
-     "seedSeconds": 134.58
+     "timeStr": "02:15.53",
+     "seconds": 135.53,
+     "place": "4",
+     "points": 385
     }
-   ]
+   ],
+   "future": []
   },
   "2012|איתן·דיאמנד": {
    "id": "2012|איתן·דיאמנד",
@@ -1283428,22 +1283930,6 @@ window.SWIM_DATA = {
      "seconds": 29.66,
      "place": "60",
      "points": 302
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי קרית ביאליק",
-     "startTime": "10:18",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "00:29.66",
-     "seedSeconds": 29.66
     },
     {
      "date": "2026-12-04",
@@ -1283453,13 +1283939,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:49",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "02:16.61",
-     "seedSeconds": 136.61
+     "timeStr": "02:16.74",
+     "seconds": 136.74,
+     "place": "5",
+     "points": 375
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי קרית ביאליק",
+     "timeStr": "00:29.40",
+     "seconds": 29.4,
+     "place": "12",
+     "points": 310
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דמיטרייב·דניאל": {
    "id": "2012|דמיטרייב·דניאל",
@@ -1284274,9 +1284773,7 @@ window.SWIM_DATA = {
      "seconds": 28.61,
      "place": "46",
      "points": 336
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1284285,13 +1284782,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:49",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "02:19.37",
-     "seedSeconds": 139.37
+     "timeStr": "02:11.05",
+     "seconds": 131.05,
+     "place": "1",
+     "points": 426
     }
-   ]
+   ],
+   "future": []
   },
   "2014|חרקוב·סטפן": {
    "id": "2014|חרקוב·סטפן",
@@ -1301928,22 +1302425,6 @@ window.SWIM_DATA = {
      "seconds": 31.79,
      "place": "69",
      "points": 370
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "00:31.79",
-     "seedSeconds": 31.79
     },
     {
      "date": "2026-12-04",
@@ -1301953,13 +1302434,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:52",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "03:51.15",
-     "seedSeconds": 231.15
+     "timeStr": "02:52.79",
+     "seconds": 172.79,
+     "place": "2",
+     "points": 348
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:32.61",
+     "seconds": 32.61,
+     "place": "3",
+     "points": 343
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אליזבת·בנג'ו": {
    "id": "2014|אליזבת·בנג'ו",
@@ -1316998,24 +1317492,22 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "158",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "50 גב",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:45",
-     "heat": "9",
-     "lane": "4",
-     "seedStr": "00:25.18",
-     "seedSeconds": 25.18
+     "timeStr": "00:26.47",
+     "seconds": 26.47,
+     "place": "1",
+     "points": 582
     }
-   ]
+   ],
+   "future": []
   },
   "2002|ניק·רוזנברג": {
    "id": "2002|ניק·רוזנברג",
@@ -1327476,36 +1327968,6 @@ window.SWIM_DATA = {
      "seconds": 31.62,
      "place": "14",
      "points": 433
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 13",
-     "poolLength": 25,
-     "club": "הפועל בית שמש",
-     "startTime": "11:29",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:01.98",
-     "seedSeconds": 61.98
-    },
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנות 13",
-     "poolLength": 25,
-     "club": "הפועל בית שמש",
-     "startTime": "11:46",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:13.74",
-     "seedSeconds": 73.74
     },
     {
      "date": "2026-12-05",
@@ -1327515,13 +1327977,39 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:11",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:11.76",
-     "seedSeconds": 71.76
+     "timeStr": "01:12.65",
+     "seconds": 72.65,
+     "place": "1",
+     "points": 411
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "timeStr": "01:01.43",
+     "seconds": 61.43,
+     "place": "2",
+     "points": 547
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "timeStr": "01:15.96",
+     "seconds": 75.96,
+     "place": "1",
+     "points": 334
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גוטמן·יובל": {
    "id": "2013|גוטמן·יובל",
@@ -1329301,22 +1329789,6 @@ window.SWIM_DATA = {
      "seconds": 28.46,
      "place": "12",
      "points": 516
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 13",
-     "poolLength": 25,
-     "club": "TLV SWIM",
-     "startTime": "11:29",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:01.51",
-     "seedSeconds": 61.51
     },
     {
      "date": "2026-12-05",
@@ -1329326,11 +1329798,23 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:11",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:15.98",
-     "seedSeconds": 75.98
+     "timeStr": "01:16.47",
+     "seconds": 76.47,
+     "place": "2",
+     "points": 352
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:01.06",
+     "seconds": 61.06,
+     "place": "1",
+     "points": 557
     },
     {
      "date": "2026-12-05",
@@ -1329340,13 +1329824,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:40",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:28.46",
-     "seedSeconds": 28.46
+     "timeStr": "00:28.84",
+     "seconds": 28.84,
+     "place": "1",
+     "points": 496
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בראון·מייק": {
    "id": "2012|בראון·מייק",
@@ -1330382,6 +1330866,32 @@ window.SWIM_DATA = {
      "seconds": 59.95,
      "place": "1",
      "points": 523
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:00.59",
+     "seconds": 60.59,
+     "place": "1",
+     "points": 507
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "02:12.92",
+     "seconds": 132.92,
+     "place": "1",
+     "points": 501
     }
    ],
    "future": []
@@ -1332211,6 +1332721,32 @@ window.SWIM_DATA = {
      "seconds": 25.47,
      "place": "6",
      "points": 476
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל אילת",
+     "timeStr": "00:56.56",
+     "seconds": 56.56,
+     "place": "4",
+     "points": 498
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל אילת",
+     "timeStr": "02:21.74",
+     "seconds": 141.74,
+     "place": "2",
+     "points": 413
     }
    ],
    "future": []
@@ -1336545,9 +1337081,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1336556,13 +1337090,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "11:25",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:14.78",
-     "seedSeconds": 74.78
+     "timeStr": "01:12.33",
+     "seconds": 72.33,
+     "place": "1",
+     "points": 238
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אלעטאונה·עואד": {
    "id": "2012|אלעטאונה·עואד",
@@ -1338289,38 +1338823,35 @@ window.SWIM_DATA = {
      "seconds": 35.0,
      "place": "33",
      "points": 277
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:52",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "01:19.05",
-     "seedSeconds": 79.05
+     "timeStr": "01:15.75",
+     "seconds": 75.75,
+     "place": "27",
+     "points": 291
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:09",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:40.24",
+     "seconds": 100.24,
+     "place": "22",
+     "points": 145
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גרינברג·לילי": {
    "id": "2013|גרינברג·לילי",
@@ -1343130,9 +1343661,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:26",
-     "heat": "3",
-     "lane": "4",
+     "startTime": "17:29",
+     "heat": "4",
+     "lane": "1",
      "seedStr": "01:15.17",
      "seedSeconds": 75.17
     }
@@ -1343651,38 +1344182,35 @@ window.SWIM_DATA = {
      "seconds": 36.61,
      "place": "33",
      "points": 160
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:43",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "00:44.57",
-     "seedSeconds": 44.57
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:22",
-     "heat": "9",
-     "lane": "8",
-     "seedStr": "01:22.28",
-     "seedSeconds": 82.28
+     "timeStr": "01:18.89",
+     "seconds": 78.89,
+     "place": "50",
+     "points": 183
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:44.33",
+     "seconds": 44.33,
+     "place": "22",
+     "points": 124
     }
-   ]
+   ],
+   "future": []
   },
   "2013|חאסקיה·ראלי": {
    "id": "2013|חאסקיה·ראלי",
@@ -1349009,6 +1349537,19 @@ window.SWIM_DATA = {
      "seconds": 25.16,
      "place": "3",
      "points": 494
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "00:56.87",
+     "seconds": 56.87,
+     "place": "5",
+     "points": 490
     }
    ],
    "future": []
@@ -1350579,6 +1351120,32 @@ window.SWIM_DATA = {
      "seconds": 143.77,
      "place": "3",
      "points": 322
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "01:04.18",
+     "seconds": 64.18,
+     "place": "12",
+     "points": 341
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "00:28.80",
+     "seconds": 28.8,
+     "place": "11",
+     "points": 329
     }
    ],
    "future": []
@@ -1351474,6 +1352041,32 @@ window.SWIM_DATA = {
      "seconds": 70.76,
      "place": "21",
      "points": 337
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:13.67",
+     "seconds": 73.67,
+     "place": "1",
+     "points": 422
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "02:44.06",
+     "seconds": 164.06,
+     "place": "3",
+     "points": 392
     }
    ],
    "future": []
@@ -1352783,22 +1353376,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "84",
      "points": 157
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 13",
-     "poolLength": 25,
-     "club": "הפועל בית שמש",
-     "startTime": "11:48",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:42.65",
-     "seedSeconds": 102.65
     },
     {
      "date": "2026-12-05",
@@ -1352808,11 +1353385,10 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:13",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:24.78",
-     "seedSeconds": 84.78
+     "timeStr": "01:23.37",
+     "seconds": 83.37,
+     "place": "3",
+     "points": 194
     },
     {
      "date": "2026-12-05",
@@ -1352822,13 +1353398,26 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:28",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:50.67",
-     "seedSeconds": 110.67
+     "timeStr": "01:42.80 NMin",
+     "seconds": null,
+     "place": "2",
+     "points": 155
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל בית שמש",
+     "timeStr": "01:36.78 NMin",
+     "seconds": null,
+     "place": "8",
+     "points": 119
     }
-   ]
+   ],
+   "future": []
   },
   "2014|יאן·קרסלידזה": {
    "id": "2014|יאן·קרסלידזה",
@@ -1353448,9 +1354037,7 @@ window.SWIM_DATA = {
      "seconds": 38.4,
      "place": "59",
      "points": 190
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1353459,11 +1354046,10 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "11:31",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:37.38",
-     "seedSeconds": 97.38
+     "timeStr": "01:10.48",
+     "seconds": 70.48,
+     "place": "3",
+     "points": 257
     },
     {
      "date": "2026-12-05",
@@ -1353473,11 +1354059,10 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "11:48",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:36.19 NMin",
+     "seconds": null,
+     "place": "7",
+     "points": 122
     },
     {
      "date": "2026-12-05",
@@ -1353487,13 +1354072,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:42",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:33.07",
-     "seedSeconds": 33.07
+     "timeStr": "00:31.90",
+     "seconds": 31.9,
+     "place": "4",
+     "points": 242
     }
-   ]
+   ],
+   "future": []
   },
   "2015|איתי·נסים": {
    "id": "2015|איתי·נסים",
@@ -1355432,38 +1356017,35 @@ window.SWIM_DATA = {
      "seconds": 50.25,
      "place": "85",
      "points": 179
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:26",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:04.68",
-     "seedSeconds": 64.68
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:45",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "01:47.20",
-     "seedSeconds": 107.2
+     "timeStr": "01:29.90",
+     "seconds": 89.9,
+     "place": "50",
+     "points": 174
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:46.88",
+     "seconds": 46.88,
+     "place": "27",
+     "points": 155
     }
-   ]
+   ],
+   "future": []
   },
   "2015|גאיה·עזרא": {
    "id": "2015|גאיה·עזרא",
@@ -1356229,38 +1356811,35 @@ window.SWIM_DATA = {
      "seconds": 108.38,
      "place": "62",
      "points": 131
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:26",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:11.21",
-     "seedSeconds": 71.21
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:47",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:36.25",
-     "seedSeconds": 96.25
+     "timeStr": "01:31.00",
+     "seconds": 91.0,
+     "place": "52",
+     "points": 168
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:53.86",
+     "seconds": 53.86,
+     "place": "42",
+     "points": 102
     }
-   ]
+   ],
+   "future": []
   },
   "2015|נגה·פוקס": {
    "id": "2015|נגה·פוקס",
@@ -1357061,38 +1357640,35 @@ window.SWIM_DATA = {
      "seconds": 44.47,
      "place": "129",
      "points": 182
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:29",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "00:44.47",
-     "seedSeconds": 44.47
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:47",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:33.81",
-     "seedSeconds": 93.81
+     "timeStr": "01:24.10",
+     "seconds": 84.1,
+     "place": "41",
+     "points": 213
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:44.24",
+     "seconds": 44.24,
+     "place": "20",
+     "points": 185
     }
-   ]
+   ],
+   "future": []
   },
   "2015|עלמה·שלי": {
    "id": "2015|עלמה·שלי",
@@ -1358127,9 +1358703,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:01",
-     "heat": "2",
-     "lane": "4",
+     "startTime": "17:02",
+     "heat": "3",
+     "lane": "1",
      "seedStr": "00:43.48",
      "seedSeconds": 43.48
     }
@@ -1363813,8 +1364389,8 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:05",
-     "heat": "2",
+     "startTime": "17:06",
+     "heat": "3",
      "lane": "2",
      "seedStr": "00:44.17",
      "seedSeconds": 44.17
@@ -1364088,38 +1364664,35 @@ window.SWIM_DATA = {
      "seconds": 30.67,
      "place": "66",
      "points": 273
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:45",
-     "heat": "9",
-     "lane": "1",
-     "seedStr": "00:35.49",
-     "seedSeconds": 35.49
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:53",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:48.70",
+     "seconds": 168.7,
+     "place": "12",
+     "points": 245
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:35.62",
+     "seconds": 35.62,
+     "place": "12",
+     "points": 239
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אדם·פיינר": {
    "id": "2014|אדם·פיינר",
@@ -1366582,38 +1367155,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "74",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:22",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "03:02.73",
-     "seedSeconds": 182.73
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:25",
-     "heat": "10",
-     "lane": "8",
-     "seedStr": "01:15.90",
-     "seedSeconds": 75.9
+     "timeStr": "01:12.30",
+     "seconds": 72.3,
+     "place": "30",
+     "points": 238
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:07.93",
+     "seconds": 187.93,
+     "place": "30",
+     "points": 194
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מנסור·ראזי": {
    "id": "2011|מנסור·ראזי",
@@ -1367695,22 +1368265,6 @@ window.SWIM_DATA = {
      "seconds": 40.49,
      "place": "7",
      "points": 233
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 14",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:53",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-05",
@@ -1367720,13 +1368274,26 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:30",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:24.28",
-     "seedSeconds": 84.28
+     "timeStr": "01:23.28",
+     "seconds": 83.28,
+     "place": "1",
+     "points": 292
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "5",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2015|יקימוב·ניקולס": {
    "id": "2015|יקימוב·ניקולס",
@@ -1374408,9 +1374975,7 @@ window.SWIM_DATA = {
      "seconds": 77.97,
      "place": "8",
      "points": 229
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1374419,11 +1374984,10 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:53",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:17.97",
-     "seedSeconds": 77.97
+     "timeStr": "01:17.42",
+     "seconds": 77.42,
+     "place": "3",
+     "points": 234
     },
     {
      "date": "2026-12-05",
@@ -1374433,13 +1374997,13 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:44",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:30.33",
-     "seedSeconds": 30.33
+     "timeStr": "00:29.49",
+     "seconds": 29.49,
+     "place": "4",
+     "points": 307
     }
-   ]
+   ],
+   "future": []
   },
   "2012|בר·זיו·עידו": {
    "id": "2012|בר·זיו·עידו",
@@ -1379346,9 +1379910,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:16",
-     "heat": "4",
-     "lane": "3",
+     "startTime": "17:19",
+     "heat": "5",
+     "lane": "4",
      "seedStr": "01:08.99",
      "seedSeconds": 68.99
     },
@@ -1380415,7 +1380979,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "17:16",
      "heat": "4",
-     "lane": "5",
+     "lane": "1",
      "seedStr": "01:24.99",
      "seedSeconds": 84.99
     }
@@ -1386779,9 +1387343,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:59",
-     "heat": "1",
-     "lane": "4",
+     "startTime": "17:02",
+     "heat": "3",
+     "lane": "6",
      "seedStr": "00:45.25",
      "seedSeconds": 45.25
     },
@@ -1386793,9 +1387357,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:16",
-     "heat": "4",
-     "lane": "4",
+     "startTime": "17:19",
+     "heat": "5",
+     "lane": "1",
      "seedStr": "01:15.80",
      "seedSeconds": 75.8
     }
@@ -1389462,9 +1390026,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "4",
+     "startTime": "17:07",
+     "heat": "4",
+     "lane": "1",
      "seedStr": "00:38.96",
      "seedSeconds": 38.96
     },
@@ -1389478,7 +1390042,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "17:29",
      "heat": "4",
-     "lane": "4",
+     "lane": "5",
      "seedStr": "01:14.96",
      "seedSeconds": 74.96
     }
@@ -1396974,9 +1397538,7 @@ window.SWIM_DATA = {
      "seconds": 177.88,
      "place": "10",
      "points": 319
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1396985,11 +1397547,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:46",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:24.46",
-     "seedSeconds": 84.46
+     "timeStr": "01:17.90",
+     "seconds": 77.9,
+     "place": "2",
+     "points": 309
     },
     {
      "date": "2026-12-05",
@@ -1396999,13 +1397560,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:40",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:33.38",
-     "seedSeconds": 33.38
+     "timeStr": "00:31.85",
+     "seconds": 31.85,
+     "place": "2",
+     "points": 368
     }
-   ]
+   ],
+   "future": []
   },
   "2014|מישל·נעמי·סטפורה": {
    "id": "2014|מישל·נעמי·סטפורה",
@@ -1398633,22 +1399194,6 @@ window.SWIM_DATA = {
      "seconds": 193.32,
      "place": "22",
      "points": 249
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 12",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "01:37.74",
-     "seedSeconds": 97.74
     },
     {
      "date": "2026-12-05",
@@ -1398658,13 +1399203,26 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:01",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:46.37",
-     "seedSeconds": 106.37
+     "timeStr": "01:29.34",
+     "seconds": 89.34,
+     "place": "2",
+     "points": 221
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "01:17.34",
+     "seconds": 77.34,
+     "place": "1",
+     "points": 274
     }
-   ]
+   ],
+   "future": []
   },
   "2015|לאה·לוינשטיין": {
    "id": "2015|לאה·לוינשטיין",
@@ -1399102,22 +1399660,6 @@ window.SWIM_DATA = {
      "seconds": 187.92,
      "place": "11",
      "points": 247
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 12",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:21.96",
-     "seedSeconds": 81.96
     },
     {
      "date": "2026-12-05",
@@ -1399127,13 +1399669,26 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:03",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:29.83",
-     "seedSeconds": 89.83
+     "timeStr": "01:29.71",
+     "seconds": 89.71,
+     "place": "3",
+     "points": 218
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אליסבטה·קרושינסקי": {
    "id": "2015|אליסבטה·קרושינסקי",
@@ -1399506,9 +1400061,7 @@ window.SWIM_DATA = {
      "seconds": 204.01,
      "place": "17",
      "points": 193
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1399517,11 +1400070,10 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:03",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:36.48",
-     "seedSeconds": 96.48
+     "timeStr": "01:38.89",
+     "seconds": 98.89,
+     "place": "6",
+     "points": 163
     },
     {
      "date": "2026-12-05",
@@ -1399531,13 +1400083,13 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:36",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:38.21",
-     "seedSeconds": 38.21
+     "timeStr": "00:40.02 NMin",
+     "seconds": null,
+     "place": "5",
+     "points": 185
     }
-   ]
+   ],
+   "future": []
   },
   "2015|לוינזון·ליבי": {
    "id": "2015|לוינזון·ליבי",
@@ -1400523,9 +1401075,7 @@ window.SWIM_DATA = {
      "seconds": 76.87,
      "place": "7",
      "points": 239
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1400534,11 +1401084,10 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:50",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:16.87",
-     "seedSeconds": 76.87
+     "timeStr": "01:12.06",
+     "seconds": 72.06,
+     "place": "1",
+     "points": 290
     },
     {
      "date": "2026-12-05",
@@ -1400548,13 +1401097,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:41",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:29.45",
+     "seconds": 29.45,
+     "place": "1",
+     "points": 308
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בן·נון·שחר": {
    "id": "2014|בן·נון·שחר",
@@ -1401454,9 +1402003,7 @@ window.SWIM_DATA = {
      "seconds": 201.1,
      "place": "37",
      "points": 158
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1401465,13 +1402012,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:50",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:32.21",
-     "seedSeconds": 92.21
+     "timeStr": "01:28.16",
+     "seconds": 88.16,
+     "place": "5",
+     "points": 158
     }
-   ]
+   ],
+   "future": []
   },
   "2014|איתמר·חדד": {
    "id": "2014|איתמר·חדד",
@@ -1402915,22 +1403462,6 @@ window.SWIM_DATA = {
      "seconds": 172.78,
      "place": "12",
      "points": 228
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 12",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:25",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:12.89",
-     "seedSeconds": 72.89
     },
     {
      "date": "2026-12-05",
@@ -1402940,13 +1403471,26 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:07",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:23.38",
-     "seedSeconds": 83.38
+     "timeStr": "01:20.31",
+     "seconds": 80.31,
+     "place": "1",
+     "points": 217
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "01:13.45",
+     "seconds": 73.45,
+     "place": "2",
+     "points": 227
     }
-   ]
+   ],
+   "future": []
   },
   "2014|איתן·גוטיירז": {
    "id": "2014|איתן·גוטיירז",
@@ -1403499,9 +1404043,7 @@ window.SWIM_DATA = {
      "seconds": 92.26,
      "place": "22",
      "points": 207
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1403510,11 +1404052,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:46",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:25.85",
-     "seedSeconds": 85.85
+     "timeStr": "01:29.95",
+     "seconds": 89.95,
+     "place": "4",
+     "points": 201
     },
     {
      "date": "2026-12-05",
@@ -1403524,13 +1404065,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:39",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "00:35.23",
-     "seedSeconds": 35.23
+     "timeStr": "00:33.89",
+     "seconds": 33.89,
+     "place": "6",
+     "points": 305
     }
-   ]
+   ],
+   "future": []
   },
   "2014|נטע·רג'יניאנו": {
    "id": "2014|נטע·רג'יניאנו",
@@ -1404601,9 +1405142,7 @@ window.SWIM_DATA = {
      "seconds": 43.64,
      "place": "7",
      "points": 274
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1404612,11 +1405151,10 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:03",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:25.40",
-     "seedSeconds": 85.4
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "8",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -1404626,13 +1405164,13 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:21",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:36.12",
-     "seedSeconds": 96.12
+     "timeStr": "01:35.43",
+     "seconds": 95.43,
+     "place": "1",
+     "points": 279
     }
-   ]
+   ],
+   "future": []
   },
   "2015|הרן·ויינברגר·שיראל": {
    "id": "2015|הרן·ויינברגר·שיראל",
@@ -1405406,9 +1405944,7 @@ window.SWIM_DATA = {
      "seconds": 46.16,
      "place": "12",
      "points": 232
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1405417,11 +1405953,10 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:21",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:43.50",
-     "seedSeconds": 103.5
+     "timeStr": "01:43.78",
+     "seconds": 103.78,
+     "place": "2",
+     "points": 216
     },
     {
      "date": "2026-12-05",
@@ -1405431,13 +1405966,13 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:36",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:36.70",
-     "seedSeconds": 36.7
+     "timeStr": "00:37.11",
+     "seconds": 37.11,
+     "place": "3",
+     "points": 232
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ניל·קשב·רפאל": {
    "id": "2014|ניל·קשב·רפאל",
@@ -1406159,9 +1406694,7 @@ window.SWIM_DATA = {
      "seconds": 166.6,
      "place": "10",
      "points": 254
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1406170,11 +1406703,10 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:50",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:16.45",
-     "seedSeconds": 76.45
+     "timeStr": "01:14.40",
+     "seconds": 74.4,
+     "place": "3",
+     "points": 263
     },
     {
      "date": "2026-12-05",
@@ -1406184,13 +1406716,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:42",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:31.14",
-     "seedSeconds": 31.14
+     "timeStr": "00:30.94",
+     "seconds": 30.94,
+     "place": "2",
+     "points": 266
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דניאל·פטקביץ'": {
    "id": "2014|דניאל·פטקביץ'",
@@ -1406912,22 +1407444,6 @@ window.SWIM_DATA = {
      "seconds": 41.3,
      "place": "11",
      "points": 220
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 13",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:50",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:21.62",
-     "seedSeconds": 81.62
     },
     {
      "date": "2026-12-05",
@@ -1406937,13 +1407453,26 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:28",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:29.81",
-     "seedSeconds": 89.81
+     "timeStr": "01:32.51",
+     "seconds": 92.51,
+     "place": "1",
+     "points": 213
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "01:26.35",
+     "seconds": 86.35,
+     "place": "4",
+     "points": 168
     }
-   ]
+   ],
+   "future": []
   },
   "2014|חשצנסקי·לירן": {
    "id": "2014|חשצנסקי·לירן",
@@ -1407923,7 +1408452,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:07",
      "heat": "4",
-     "lane": "4",
+     "lane": "5",
      "seedStr": "00:37.62",
      "seedSeconds": 37.62
     }
@@ -1409709,9 +1410238,7 @@ window.SWIM_DATA = {
      "seconds": 187.93,
      "place": "27",
      "points": 177
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1409720,13 +1410247,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:07",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:26.66",
-     "seedSeconds": 86.66
+     "timeStr": "01:21.04",
+     "seconds": 81.04,
+     "place": "2",
+     "points": 212
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דילן·נעים": {
    "id": "2014|דילן·נעים",
@@ -1410680,22 +1411207,6 @@ window.SWIM_DATA = {
      "seconds": 206.21,
      "place": "34",
      "points": 134
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 12",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:25",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "01:19.89",
-     "seedSeconds": 79.89
     },
     {
      "date": "2026-12-05",
@@ -1410705,13 +1411216,26 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:07",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:34.51",
-     "seedSeconds": 94.51
+     "timeStr": "01:34.50",
+     "seconds": 94.5,
+     "place": "6",
+     "points": 133
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 12",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "01:15.50",
+     "seconds": 75.5,
+     "place": "3",
+     "points": 209
     }
-   ]
+   ],
+   "future": []
   },
   "2015|טימופיי·מורוזוב": {
    "id": "2015|טימופיי·מורוזוב",
@@ -1411122,9 +1411646,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "4",
+     "startTime": "17:07",
+     "heat": "4",
+     "lane": "6",
      "seedStr": "00:39.29",
      "seedSeconds": 39.29
     },
@@ -1411136,9 +1411660,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:24",
-     "heat": "2",
-     "lane": "3",
+     "startTime": "17:29",
+     "heat": "4",
+     "lane": "2",
      "seedStr": "01:13.61",
      "seedSeconds": 73.61
     }
@@ -1411619,22 +1412143,6 @@ window.SWIM_DATA = {
      "seconds": 172.0,
      "place": "13",
      "points": 253
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 13",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:31",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:20.82",
-     "seedSeconds": 80.82
     },
     {
      "date": "2026-12-05",
@@ -1411644,13 +1412152,26 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:13",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:40.37",
-     "seedSeconds": 100.37
+     "timeStr": "01:16.03",
+     "seconds": 76.03,
+     "place": "2",
+     "points": 256
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "01:06.66",
+     "seconds": 66.66,
+     "place": "2",
+     "points": 304
     }
-   ]
+   ],
+   "future": []
   },
   "2014|היבל·עדי": {
    "id": "2014|היבל·עדי",
@@ -1413122,9 +1413643,7 @@ window.SWIM_DATA = {
      "seconds": 81.15,
      "place": "13",
      "points": 203
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1413133,11 +1413652,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:21.15",
-     "seedSeconds": 81.15
+     "timeStr": "01:22.92",
+     "seconds": 82.92,
+     "place": "1",
+     "points": 190
     },
     {
      "date": "2026-12-05",
@@ -1413147,13 +1413665,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:38",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:33.24",
-     "seedSeconds": 33.24
+     "timeStr": "00:31.37",
+     "seconds": 31.37,
+     "place": "1",
+     "points": 255
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דין·מירונוב": {
    "id": "2014|דין·מירונוב",
@@ -1413526,22 +1414044,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "48",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 13",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:48",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:33.53",
-     "seedSeconds": 93.53
     },
     {
      "date": "2026-12-05",
@@ -1413551,13 +1414053,26 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:13",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "01:51.41",
-     "seedSeconds": 111.41
+     "timeStr": "01:27.03",
+     "seconds": 87.03,
+     "place": "5",
+     "points": 171
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "01:29.36",
+     "seconds": 89.36,
+     "place": "6",
+     "points": 152
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אדריאן·גומס·פומנטה": {
    "id": "2014|אדריאן·גומס·פומנטה",
@@ -1414681,9 +1415196,7 @@ window.SWIM_DATA = {
      "seconds": 35.42,
      "place": "20",
      "points": 267
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1414692,13 +1415205,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:33",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:42.54",
-     "seedSeconds": 42.54
+     "timeStr": "00:43.04",
+     "seconds": 43.04,
+     "place": "3",
+     "points": 201
     }
-   ]
+   ],
+   "future": []
   },
   "1965|Nathalie·Topolanski": {
    "id": "1965|Nathalie·Topolanski",
@@ -1418436,22 +1418949,6 @@ window.SWIM_DATA = {
      "seconds": 162.31,
      "place": "4",
      "points": 275
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:25",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "00:31.97",
-     "seedSeconds": 31.97
     },
     {
      "date": "2026-12-04",
@@ -1418461,13 +1418958,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:37",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "00:35.14",
-     "seedSeconds": 35.14
+     "timeStr": "00:37.38",
+     "seconds": 37.38,
+     "place": "4",
+     "points": 206
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:32.45",
+     "seconds": 32.45,
+     "place": "3",
+     "points": 283
     }
-   ]
+   ],
+   "future": []
   },
   "1998|טל·ליברמן": {
    "id": "1998|טל·ליברמן",
@@ -1434645,22 +1435155,6 @@ window.SWIM_DATA = {
      "seconds": 77.56,
      "place": "40",
      "points": 337
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "8",
-     "lane": "4",
-     "seedStr": "00:29.52",
-     "seedSeconds": 29.52
     },
     {
      "date": "2026-12-04",
@@ -1434670,13 +1435164,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:33",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:33.15",
-     "seedSeconds": 33.15
+     "timeStr": "00:35.34",
+     "seconds": 35.34,
+     "place": "2",
+     "points": 363
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:31.81",
+     "seconds": 31.81,
+     "place": "2",
+     "points": 369
     }
-   ]
+   ],
+   "future": []
   },
   "2015|קובלסקי·רון": {
    "id": "2015|קובלסקי·רון",
@@ -1448900,9 +1449407,7 @@ window.SWIM_DATA = {
      "seconds": 167.42,
      "place": "4",
      "points": 259
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1448911,13 +1449416,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:25",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "00:31.87",
-     "seedSeconds": 31.87
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "17",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "1978|גלעד·ולך": {
    "id": "1978|גלעד·ולך",
@@ -1452205,9 +1452710,7 @@ window.SWIM_DATA = {
      "seconds": 23.72,
      "place": "3",
      "points": 590
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1452216,13 +1452719,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:19",
-     "heat": "10",
-     "lane": "4",
-     "seedStr": "00:23.72",
-     "seedSeconds": 23.72
+     "timeStr": "00:24.66",
+     "seconds": 24.66,
+     "place": "1",
+     "points": 525
     }
-   ]
+   ],
+   "future": []
   },
   "1996|עידן·קול": {
    "id": "1996|עידן·קול",
@@ -1453677,22 +1454180,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "8",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:16",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "00:31.02",
-     "seedSeconds": 31.02
     },
     {
      "date": "2026-12-04",
@@ -1453702,13 +1454189,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:49",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "02:23.08",
-     "seedSeconds": 143.08
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "13",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "1982|נמרוד·פראוור": {
    "id": "1982|נמרוד·פראוור",
@@ -1461371,22 +1461871,6 @@ window.SWIM_DATA = {
      "seconds": 33.12,
      "place": "5",
      "points": 266
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:25",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "00:33.12",
-     "seedSeconds": 33.12
     },
     {
      "date": "2026-12-04",
@@ -1461396,13 +1461880,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:45",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:45.02",
-     "seedSeconds": 165.02
+     "timeStr": "02:41.27",
+     "seconds": 161.27,
+     "place": "8",
+     "points": 228
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:33.57",
+     "seconds": 33.57,
+     "place": "4",
+     "points": 256
     }
-   ]
+   ],
+   "future": []
   },
   "1965|בובובניקוב·סרגיי": {
    "id": "1965|בובובניקוב·סרגיי",
@@ -1464967,9 +1465464,7 @@ window.SWIM_DATA = {
      "seconds": 167.44,
      "place": "19",
      "points": 274
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1464978,13 +1465473,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:45",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:29.23",
+     "seconds": 149.23,
+     "place": "7",
+     "points": 288
     }
-   ]
+   ],
+   "future": []
   },
   "1964|יוחאי·ליפשיץ": {
    "id": "1964|יוחאי·ליפשיץ",
@@ -1466150,9 +1466645,7 @@ window.SWIM_DATA = {
      "seconds": 27.81,
      "place": "10",
      "points": 366
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1466161,13 +1466654,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:19",
-     "heat": "10",
-     "lane": "3",
-     "seedStr": "00:26.01",
-     "seedSeconds": 26.01
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2013|נחום·עומר": {
    "id": "2013|נחום·עומר",
@@ -1476056,9 +1476549,7 @@ window.SWIM_DATA = {
      "seconds": 28.13,
      "place": "12",
      "points": 354
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1476067,13 +1476558,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:19",
-     "heat": "10",
-     "lane": "2",
-     "seedStr": "00:26.40",
-     "seedSeconds": 26.4
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "1973|ברקאי·יעקב": {
    "id": "1973|ברקאי·יעקב",
@@ -1476481,9 +1476972,7 @@ window.SWIM_DATA = {
      "seconds": 88.02,
      "place": "33",
      "points": 247
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1476492,13 +1476981,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:30",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:38.28",
-     "seedSeconds": 38.28
+     "timeStr": "DQ / SW 4.4",
+     "seconds": null,
+     "place": "16",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "1982|כהן·קובי": {
    "id": "1982|כהן·קובי",
@@ -1478501,9 +1478990,7 @@ window.SWIM_DATA = {
      "seconds": 33.45,
      "place": "6",
      "points": 258
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1478512,13 +1478999,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:25",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "00:32.30",
-     "seedSeconds": 32.3
+     "timeStr": "00:34.21",
+     "seconds": 34.21,
+     "place": "5",
+     "points": 242
     }
-   ]
+   ],
+   "future": []
   },
   "2003|אשד·יובל": {
    "id": "2003|אשד·יובל",
@@ -1481639,9 +1482126,7 @@ window.SWIM_DATA = {
      "seconds": 77.42,
      "place": "6",
      "points": 194
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1481650,13 +1482135,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:16",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "00:32.57",
-     "seedSeconds": 32.57
+     "timeStr": "00:33.54",
+     "seconds": 33.54,
+     "place": "19",
+     "points": 208
     }
-   ]
+   ],
+   "future": []
   },
   "1976|בליץ·חגי": {
    "id": "1976|בליץ·חגי",
@@ -1483292,9 +1483777,7 @@ window.SWIM_DATA = {
      "seconds": 90.04,
      "place": "1",
      "points": 148
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1483303,13 +1483786,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:06",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "03:16.03",
-     "seedSeconds": 196.03
+     "timeStr": "03:11.69",
+     "seconds": 191.69,
+     "place": "2",
+     "points": 246
     }
-   ]
+   ],
+   "future": []
   },
   "1968|אורי·ענבר": {
    "id": "1968|אורי·ענבר",
@@ -1483921,9 +1484404,7 @@ window.SWIM_DATA = {
      "seconds": 47.16,
      "place": "92",
      "points": 125
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1483932,13 +1484413,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:06",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "00:43.83",
-     "seedSeconds": 43.83
+     "timeStr": "00:46.46",
+     "seconds": 46.46,
+     "place": "34",
+     "points": 118
     }
-   ]
+   ],
+   "future": []
   },
   "1989|מלאך·מנסור": {
    "id": "1989|מלאך·מנסור",
@@ -1488733,38 +1489214,61 @@ window.SWIM_DATA = {
      "seconds": 32.3,
      "place": "82",
      "points": 353
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:30",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "00:40.20",
-     "seedSeconds": 40.2
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:11",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "01:22.47",
-     "seedSeconds": 82.47
+     "timeStr": "01:22.60",
+     "seconds": 82.6,
+     "place": "11",
+     "points": 259
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:37.97",
+     "seconds": 37.97,
+     "place": "10",
+     "points": 293
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "11",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אהרון·דניאל": {
    "id": "2013|אהרון·דניאל",
@@ -1490236,9 +1490740,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "80",
      "points": 171
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1490247,11 +1490749,10 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:01",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:44.59",
-     "seedSeconds": 104.59
+     "timeStr": "01:42.17 NMin",
+     "seconds": null,
+     "place": "7",
+     "points": 147
     },
     {
      "date": "2026-12-05",
@@ -1490261,11 +1490762,10 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:21",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:58.90",
-     "seedSeconds": 118.9
+     "timeStr": "01:55.78 NMin",
+     "seconds": null,
+     "place": "3",
+     "points": 156
     },
     {
      "date": "2026-12-05",
@@ -1490275,13 +1490775,13 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:36",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:34.88",
-     "seedSeconds": 34.88
+     "timeStr": "00:35.65",
+     "seconds": 35.65,
+     "place": "2",
+     "points": 262
     }
-   ]
+   ],
+   "future": []
   },
   "2008|חלואני·רים": {
    "id": "2008|חלואני·רים",
@@ -1497402,7 +1497902,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "16:56",
      "heat": "3",
-     "lane": "2",
+     "lane": "4",
      "seedStr": "00:48.82",
      "seedSeconds": 48.82
     },
@@ -1497414,9 +1497914,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:29",
-     "heat": "4",
-     "lane": "2",
+     "startTime": "17:26",
+     "heat": "3",
+     "lane": "3",
      "seedStr": "01:18.34",
      "seedSeconds": 78.34
     }
@@ -1497898,38 +1498398,35 @@ window.SWIM_DATA = {
      "seconds": 681.68,
      "place": "129",
      "points": 343
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:55",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "03:17.87",
-     "seedSeconds": 197.87
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:55",
-     "heat": "9",
-     "lane": "2",
-     "seedStr": "01:12.56",
-     "seedSeconds": 72.56
+     "timeStr": "01:10.59",
+     "seconds": 70.59,
+     "place": "19",
+     "points": 360
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:44.98",
+     "seconds": 164.98,
+     "place": "9",
+     "points": 400
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אוריין·אללי": {
    "id": "2014|אוריין·אללי",
@@ -1505037,6 +1505534,32 @@ window.SWIM_DATA = {
      "seconds": 37.64,
      "place": "27",
      "points": 257
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "03:03.04",
+     "seconds": 183.04,
+     "place": "4",
+     "points": 379
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:32.45",
+     "seconds": 32.45,
+     "place": "3",
+     "points": 348
     }
    ],
    "future": []
@@ -1505917,6 +1506440,32 @@ window.SWIM_DATA = {
      "seconds": 159.5,
      "place": "1",
      "points": 318
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "02:59.35",
+     "seconds": 179.35,
+     "place": "5",
+     "points": 300
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "400 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "05:04.42",
+     "seconds": 304.42,
+     "place": "2",
+     "points": 338
     }
    ],
    "future": []
@@ -1512723,6 +1513272,19 @@ window.SWIM_DATA = {
      "seconds": 34.64,
      "place": "16",
      "points": 330
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "02:48.08",
+     "seconds": 168.08,
+     "place": "1",
+     "points": 489
     }
    ],
    "future": []
@@ -1524049,6 +1524611,19 @@ window.SWIM_DATA = {
      "seconds": 77.97,
      "place": "11",
      "points": 252
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:15.32",
+     "seconds": 75.32,
+     "place": "7",
+     "points": 254
     }
    ],
    "future": []
@@ -1530279,9 +1530854,7 @@ window.SWIM_DATA = {
      "seconds": 32.21,
      "place": "54",
      "points": 289
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1530290,11 +1530863,10 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "11:33",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:04.82",
-     "seedSeconds": 64.82
+     "timeStr": "01:05.82",
+     "seconds": 65.82,
+     "place": "3",
+     "points": 316
     },
     {
      "date": "2026-12-05",
@@ -1530304,11 +1530876,10 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "11:53",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:15.36",
-     "seedSeconds": 75.36
+     "timeStr": "01:14.80",
+     "seconds": 74.8,
+     "place": "2",
+     "points": 259
     },
     {
      "date": "2026-12-05",
@@ -1530318,13 +1530889,13 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל בית שמש",
-     "startTime": "12:44",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:29.57",
-     "seedSeconds": 29.57
+     "timeStr": "00:29.48",
+     "seconds": 29.48,
+     "place": "3",
+     "points": 307
     }
-   ]
+   ],
+   "future": []
   },
   "2013|שהם·שוורצמן": {
    "id": "2013|שהם·שוורצמן",
@@ -1531074,6 +1531645,32 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 248
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "02:45.98",
+     "seconds": 165.98,
+     "place": "4",
+     "points": 257
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "02:50.14",
+     "seconds": 170.14,
+     "place": "4",
+     "points": 262
     }
    ],
    "future": []
@@ -1531811,38 +1532408,35 @@ window.SWIM_DATA = {
      "seconds": 30.54,
      "place": "20",
      "points": 276
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:26",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "02:42.59",
-     "seedSeconds": 162.59
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:24",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "01:20.04",
-     "seedSeconds": 80.04
+     "timeStr": "01:18.81",
+     "seconds": 78.81,
+     "place": "20",
+     "points": 221
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "02:43.69",
+     "seconds": 163.69,
+     "place": "18",
+     "points": 294
     }
-   ]
+   ],
+   "future": []
   },
   "2012|הגר·לי-ים": {
    "id": "2012|הגר·לי-ים",
@@ -1535287,6 +1535881,32 @@ window.SWIM_DATA = {
      "seconds": 27.8,
      "place": "9",
      "points": 451
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 גב",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "01:04.08",
+     "seconds": 64.08,
+     "place": "2",
+     "points": 429
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל עומר",
+     "timeStr": "00:25.28",
+     "seconds": 25.28,
+     "place": "4",
+     "points": 487
     }
    ],
    "future": []
@@ -1538145,22 +1538765,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "20",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 14",
-     "poolLength": 25,
-     "club": "הפועל ירושלים",
-     "startTime": "11:53",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:19.42",
-     "seedSeconds": 79.42
     },
     {
      "date": "2026-12-05",
@@ -1538170,13 +1538774,26 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:15",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:17.35",
-     "seedSeconds": 77.35
+     "timeStr": "01:12.71",
+     "seconds": 72.71,
+     "place": "1",
+     "points": 293
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 14",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "timeStr": "01:10.27",
+     "seconds": 70.27,
+     "place": "1",
+     "points": 312
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גבריאל·גריג": {
    "id": "2013|גבריאל·גריג",
@@ -1543421,9 +1544038,7 @@ window.SWIM_DATA = {
      "seconds": 40.47,
      "place": "7",
      "points": 234
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1543432,11 +1544047,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:16",
-     "heat": "8",
-     "lane": "6",
-     "seedStr": "00:31.32",
-     "seedSeconds": 31.32
+     "timeStr": "00:26.06",
+     "seconds": 26.06,
+     "place": "2",
+     "points": 445
     },
     {
      "date": "2026-12-04",
@@ -1543446,13 +1544060,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:30",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:39.22",
-     "seedSeconds": 39.22
+     "timeStr": "00:37.67",
+     "seconds": 37.67,
+     "place": "3",
+     "points": 290
     }
-   ]
+   ],
+   "future": []
   },
   "2011|טייכנר·ישי": {
    "id": "2011|טייכנר·ישי",
@@ -1543808,22 +1544422,6 @@ window.SWIM_DATA = {
      "seconds": 32.49,
      "place": "20",
      "points": 229
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:16",
-     "heat": "8",
-     "lane": "3",
-     "seedStr": "00:31.25",
-     "seedSeconds": 31.25
     },
     {
      "date": "2026-12-04",
@@ -1543833,13 +1544431,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:37",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "00:42.36",
-     "seedSeconds": 42.36
+     "timeStr": "00:40.67",
+     "seconds": 40.67,
+     "place": "5",
+     "points": 160
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:31.28",
+     "seconds": 31.28,
+     "place": "16",
+     "points": 257
     }
-   ]
+   ],
+   "future": []
   },
   "1975|גולדז׳ק-קוניק·גלית": {
    "id": "1975|גולדז׳ק-קוניק·גלית",
@@ -1544243,9 +1544854,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "37",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1544254,13 +1544863,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:38",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "02:56.06",
-     "seedSeconds": 176.06
+     "timeStr": "02:53.89",
+     "seconds": 173.89,
+     "place": "6",
+     "points": 255
     }
-   ]
+   ],
+   "future": []
   },
   "1965|גיא·נבון": {
    "id": "1965|גיא·נבון",
@@ -1544553,22 +1545162,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "25",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:15",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "00:37.32",
-     "seedSeconds": 37.32
     },
     {
      "date": "2026-12-04",
@@ -1544578,13 +1545171,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:37",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "00:47.95",
-     "seedSeconds": 47.95
+     "timeStr": "00:47.16",
+     "seconds": 47.16,
+     "place": "7",
+     "points": 103
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:35.70",
+     "seconds": 35.7,
+     "place": "21",
+     "points": 173
     }
-   ]
+   ],
+   "future": []
   },
   "1976|אייסר·עואד": {
    "id": "1976|אייסר·עואד",
@@ -1544951,9 +1545557,7 @@ window.SWIM_DATA = {
      "seconds": 31.42,
      "place": "6",
      "points": 312
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1544962,11 +1545566,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:18",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "00:27.82",
-     "seedSeconds": 27.82
+     "timeStr": "00:27.22",
+     "seconds": 27.22,
+     "place": "5",
+     "points": 390
     },
     {
      "date": "2026-12-04",
@@ -1544976,13 +1545579,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:25",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "00:31.27",
-     "seedSeconds": 31.27
+     "timeStr": "00:30.78",
+     "seconds": 30.78,
+     "place": "2",
+     "points": 332
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איתמר·שרון": {
    "id": "2013|איתמר·שרון",
@@ -1548659,22 +1549262,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "16",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 13",
-     "poolLength": 25,
-     "club": "הפועל ירושלים",
-     "startTime": "11:27",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:16.24",
-     "seedSeconds": 76.24
     },
     {
      "date": "2026-12-05",
@@ -1548684,11 +1549271,23 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:11",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:22.05",
-     "seedSeconds": 82.05
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "10",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "10",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -1548698,13 +1549297,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:39",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:34.63",
-     "seedSeconds": 34.63
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "10",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אמיליה·רום": {
    "id": "2016|אמיליה·רום",
@@ -1550671,9 +1551270,7 @@ window.SWIM_DATA = {
      "seconds": 304.6,
      "place": "148",
      "points": 338
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1550682,11 +1551279,10 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:33",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:05.03",
-     "seedSeconds": 65.03
+     "timeStr": "01:03.53",
+     "seconds": 63.53,
+     "place": "1",
+     "points": 351
     },
     {
      "date": "2026-12-05",
@@ -1550696,13 +1551292,13 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:44",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:29.37",
-     "seedSeconds": 29.37
+     "timeStr": "00:28.92",
+     "seconds": 28.92,
+     "place": "1",
+     "points": 325
     }
-   ]
+   ],
+   "future": []
   },
   "2015|גבאי·עמוס": {
    "id": "2015|גבאי·עמוס",
@@ -1551555,9 +1552151,7 @@ window.SWIM_DATA = {
      "seconds": 37.01,
      "place": "6",
      "points": 155
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1551566,11 +1552160,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:23",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:20.47",
-     "seedSeconds": 80.47
+     "timeStr": "01:18.05",
+     "seconds": 78.05,
+     "place": "7",
+     "points": 189
     },
     {
      "date": "2026-12-05",
@@ -1551580,13 +1552173,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:37",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:37.01",
-     "seedSeconds": 37.01
+     "timeStr": "00:36.84 NMin",
+     "seconds": null,
+     "place": "9",
+     "points": 157
     }
-   ]
+   ],
+   "future": []
   },
   "2015|דעבוס·עמר": {
    "id": "2015|דעבוס·עמר",
@@ -1561055,9 +1561648,7 @@ window.SWIM_DATA = {
      "seconds": 88.01,
      "place": "21",
      "points": 159
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1561066,11 +1561657,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:28.01",
-     "seedSeconds": 88.01
+     "timeStr": "01:26.04",
+     "seconds": 86.04,
+     "place": "2",
+     "points": 170
     },
     {
      "date": "2026-12-05",
@@ -1561080,13 +1561670,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:38",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:32.01",
-     "seedSeconds": 32.01
+     "timeStr": "00:31.59",
+     "seconds": 31.59,
+     "place": "2",
+     "points": 249
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אדם·לאלזר": {
    "id": "2015|אדם·לאלזר",
@@ -1564511,9 +1565101,7 @@ window.SWIM_DATA = {
      "seconds": 31.8,
      "place": "11",
      "points": 245
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1564522,11 +1565110,10 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:31",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:07.48",
-     "seedSeconds": 67.48
+     "timeStr": "01:06.29",
+     "seconds": 66.29,
+     "place": "1",
+     "points": 309
     },
     {
      "date": "2026-12-05",
@@ -1564536,13 +1565123,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:42",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:31.28",
-     "seedSeconds": 31.28
+     "timeStr": "00:31.14",
+     "seconds": 31.14,
+     "place": "3",
+     "points": 260
     }
-   ]
+   ],
+   "future": []
   },
   "2014|איתמר·קומיסר": {
    "id": "2014|איתמר·קומיסר",
@@ -1573998,22 +1574585,6 @@ window.SWIM_DATA = {
      "seconds": 175.15,
      "place": "7",
      "points": 334
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנות 13",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:46",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-05",
@@ -1574023,13 +1574594,26 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:11",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:19.16",
-     "seedSeconds": 79.16
+     "timeStr": "01:18.36",
+     "seconds": 78.36,
+     "place": "3",
+     "points": 327
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנות 13",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "01:25.80",
+     "seconds": 85.8,
+     "place": "3",
+     "points": 231
     }
-   ]
+   ],
+   "future": []
   },
   "2014|ברודזל·שלומה": {
    "id": "2014|ברודזל·שלומה",
@@ -1582311,6 +1582895,32 @@ window.SWIM_DATA = {
      "seconds": 193.05,
      "place": "6",
      "points": 250
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:19.04",
+     "seconds": 79.04,
+     "place": "8",
+     "points": 256
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 גב",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "03:03.22",
+     "seconds": 183.22,
+     "place": "4",
+     "points": 267
     }
    ],
    "future": []
@@ -1583410,6 +1584020,19 @@ window.SWIM_DATA = {
      "seconds": 149.06,
      "place": "8",
      "points": 289
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:06.96",
+     "seconds": 66.96,
+     "place": "14",
+     "points": 300
     }
    ],
    "future": []
@@ -1584614,6 +1585237,32 @@ window.SWIM_DATA = {
      "seconds": 178.24,
      "place": "12",
      "points": 227
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:32.44",
+     "seconds": 92.44,
+     "place": "7",
+     "points": 213
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "03:16.29",
+     "seconds": 196.29,
+     "place": "8",
+     "points": 229
     }
    ],
    "future": []
@@ -1587241,24 +1587890,22 @@ window.SWIM_DATA = {
      "seconds": 43.21,
      "place": "21",
      "points": 199
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:50",
-     "heat": "7",
-     "lane": "4",
-     "seedStr": "01:21.89",
-     "seedSeconds": 81.89
+     "timeStr": "01:19.78",
+     "seconds": 79.78,
+     "place": "36",
+     "points": 249
     }
-   ]
+   ],
+   "future": []
   },
   "2010|בודסקי·זואי": {
    "id": "2010|בודסקי·זואי",
@@ -1589508,38 +1590155,35 @@ window.SWIM_DATA = {
      "seconds": 347.33,
      "place": "142",
      "points": 291
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:55",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:52",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "01:16.12",
-     "seedSeconds": 76.12
+     "timeStr": "01:13.69",
+     "seconds": 73.69,
+     "place": "25",
+     "points": 317
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:09.46",
+     "seconds": 189.46,
+     "place": "23",
+     "points": 264
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אופל·צאושו": {
    "id": "2014|אופל·צאושו",
@@ -1589744,7 +1590388,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "16:52",
      "heat": "2",
-     "lane": "4",
+     "lane": "2",
      "seedStr": "00:50.13",
      "seedSeconds": 50.13
     },
@@ -1589756,9 +1590400,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:19",
-     "heat": "5",
-     "lane": "6",
+     "startTime": "17:14",
+     "heat": "3",
+     "lane": "5",
      "seedStr": "01:31.68",
      "seedSeconds": 91.68
     }
@@ -1590266,38 +1590910,35 @@ window.SWIM_DATA = {
      "seconds": 85.35,
      "place": "41",
      "points": 192
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:43",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "00:39.11",
-     "seedSeconds": 39.11
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:32",
-     "heat": "13",
-     "lane": "1",
-     "seedStr": "01:00.00",
-     "seedSeconds": 60.0
+     "timeStr": "01:11.99",
+     "seconds": 71.99,
+     "place": "29",
+     "points": 241
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:38.01",
+     "seconds": 38.01,
+     "place": "15",
+     "points": 196
     }
-   ]
+   ],
+   "future": []
   },
   "2014|איתן·לוי": {
    "id": "2014|איתן·לוי",
@@ -1596737,6 +1597378,32 @@ window.SWIM_DATA = {
      "seconds": 40.4,
      "place": "33",
      "points": 208
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:20.57",
+     "seconds": 80.57,
+     "place": "9",
+     "points": 242
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:35.61",
+     "seconds": 35.61,
+     "place": "9",
+     "points": 263
     }
    ],
    "future": []
@@ -1598201,6 +1598868,32 @@ window.SWIM_DATA = {
      "seconds": 186.72,
      "place": "18",
      "points": 198
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:32.75",
+     "seconds": 92.75,
+     "place": "8",
+     "points": 211
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "03:16.57",
+     "seconds": 196.57,
+     "place": "9",
+     "points": 228
     }
    ],
    "future": []
@@ -1599508,24 +1600201,22 @@ window.SWIM_DATA = {
      "seconds": 28.24,
      "place": "117",
      "points": 349
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:57",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "02:57.73",
-     "seedSeconds": 177.73
+     "timeStr": "02:41.68",
+     "seconds": 161.68,
+     "place": "8",
+     "points": 278
     }
-   ]
+   ],
+   "future": []
   },
   "2012|סשה·קודינוב": {
    "id": "2012|סשה·קודינוב",
@@ -1599895,8 +1600586,8 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:58",
-     "heat": "4",
+     "startTime": "16:56",
+     "heat": "3",
      "lane": "5",
      "seedStr": "00:51.19",
      "seedSeconds": 51.19
@@ -1599909,8 +1600600,8 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:29",
-     "heat": "4",
+     "startTime": "17:26",
+     "heat": "3",
      "lane": "5",
      "seedStr": "01:29.95",
      "seedSeconds": 89.95
@@ -1600919,6 +1601610,45 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "31",
      "points": 147
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:21.14",
+     "seconds": 81.14,
+     "place": "22",
+     "points": 168
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:50.45",
+     "seconds": 110.45,
+     "place": "9",
+     "points": 125
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:35.95",
+     "seconds": 35.95,
+     "place": "19",
+     "points": 169
     }
    ],
    "future": []
@@ -1602302,6 +1603032,32 @@ window.SWIM_DATA = {
      "seconds": 187.38,
      "place": "20",
      "points": 196
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:12.44",
+     "seconds": 72.44,
+     "place": "16",
+     "points": 237
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:34.45",
+     "seconds": 34.45,
+     "place": "16",
+     "points": 192
     }
    ],
    "future": []
@@ -1608673,6 +1609429,32 @@ window.SWIM_DATA = {
      "seconds": 98.3,
      "place": "24",
      "points": 114
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "25",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "24",
+     "points": 0
     }
    ],
    "future": []
@@ -1626479,38 +1627261,35 @@ window.SWIM_DATA = {
      "seconds": 27.02,
      "place": "95",
      "points": 399
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:27",
-     "heat": "11",
-     "lane": "6",
-     "seedStr": "01:10.10",
-     "seedSeconds": 70.1
+     "timeStr": "00:59.27",
+     "seconds": 59.27,
+     "place": "8",
+     "points": 433
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:26",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:10.82",
-     "seedSeconds": 70.82
+     "timeStr": "01:06.65",
+     "seconds": 66.65,
+     "place": "10",
+     "points": 366
     }
-   ]
+   ],
+   "future": []
   },
   "2014|מעיין·צ'רדמן": {
    "id": "2014|מעיין·צ'רדמן",
@@ -1639134,6 +1639913,45 @@ window.SWIM_DATA = {
      "seconds": 36.45,
      "place": "4",
      "points": 283
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "01:16.33",
+     "seconds": 76.33,
+     "place": "6",
+     "points": 285
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "01:29.58",
+     "seconds": 89.58,
+     "place": "4",
+     "points": 203
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "00:34.86",
+     "seconds": 34.86,
+     "place": "8",
+     "points": 280
     }
    ],
    "future": []
@@ -1640012,6 +1640830,32 @@ window.SWIM_DATA = {
      "seconds": 29.69,
      "place": "180",
      "points": 301
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "01:02.93",
+     "seconds": 62.93,
+     "place": "10",
+     "points": 361
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "00:29.70",
+     "seconds": 29.7,
+     "place": "12",
+     "points": 300
     }
    ],
    "future": []
@@ -1640346,6 +1641190,32 @@ window.SWIM_DATA = {
      "seconds": 35.66,
      "place": "7",
      "points": 262
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "01:16.59",
+     "seconds": 76.59,
+     "place": "7",
+     "points": 282
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "00:34.81",
+     "seconds": 34.81,
+     "place": "7",
+     "points": 282
     }
    ],
    "future": []
@@ -1640864,38 +1641734,35 @@ window.SWIM_DATA = {
      "seconds": 181.2,
      "place": "12",
      "points": 302
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:59",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "03:01.20",
-     "seedSeconds": 181.2
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:11",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:38.18",
-     "seedSeconds": 98.18
+     "timeStr": "01:15.83",
+     "seconds": 75.83,
+     "place": "6",
+     "points": 335
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "02:51.39",
+     "seconds": 171.39,
+     "place": "14",
+     "points": 357
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אביטל·אלונה·מלכה·קפלן": {
    "id": "2014|אביטל·אלונה·מלכה·קפלן",
@@ -1658279,9 +1659146,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "16",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1658290,11 +1659155,10 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:57",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:39.19",
-     "seedSeconds": 99.19
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -1658304,13 +1659168,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:32",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:39.49",
-     "seedSeconds": 39.49
+     "timeStr": "00:40.55 NMin",
+     "seconds": null,
+     "place": "5",
+     "points": 178
     }
-   ]
+   ],
+   "future": []
   },
   "2016|סופיה·סטפנקוב": {
    "id": "2016|סופיה·סטפנקוב",
@@ -1670523,22 +1671387,6 @@ window.SWIM_DATA = {
      "seconds": 56.03,
      "place": "47",
      "points": 88
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 11",
-     "poolLength": 25,
-     "club": "הפועל דולפין נתניה",
-     "startTime": "11:17",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "01:35.94",
-     "seedSeconds": 95.94
     },
     {
      "date": "2026-12-05",
@@ -1670548,13 +1671396,26 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:59",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:35.86",
-     "seedSeconds": 95.86
+     "timeStr": "01:31.13",
+     "seconds": 91.13,
+     "place": "2",
+     "points": 149
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל דולפין נתניה",
+     "timeStr": "01:28.06 NMin",
+     "seconds": null,
+     "place": "4",
+     "points": 132
     }
-   ]
+   ],
+   "future": []
   },
   "2016|זחרוצקין·נועם": {
    "id": "2016|זחרוצקין·נועם",
@@ -1671354,9 +1672215,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:14",
-     "heat": "3",
-     "lane": "3",
+     "startTime": "17:19",
+     "heat": "5",
+     "lane": "2",
      "seedStr": "01:11.37",
      "seedSeconds": 71.37
     }
@@ -1672083,38 +1672944,35 @@ window.SWIM_DATA = {
      "seconds": 112.08,
      "place": "28",
      "points": 119
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:08",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:19",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:16.20",
+     "seconds": 136.2,
+     "place": "43",
+     "points": 42
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "03:45.45",
+     "seconds": 225.45,
+     "place": "41",
+     "points": 112
     }
-   ]
+   ],
+   "future": []
   },
   "2014|איב·פודוליאנקו": {
    "id": "2014|איב·פודוליאנקו",
@@ -1672927,9 +1673785,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:01",
-     "heat": "2",
-     "lane": "3",
+     "startTime": "17:02",
+     "heat": "3",
+     "lane": "4",
      "seedStr": "00:38.81",
      "seedSeconds": 38.81
     }
@@ -1673562,9 +1674420,7 @@ window.SWIM_DATA = {
      "seconds": 85.34,
      "place": "18",
      "points": 174
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1673573,11 +1674429,10 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:37",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:25.34",
-     "seedSeconds": 85.34
+     "timeStr": "01:23.21",
+     "seconds": 83.21,
+     "place": "1",
+     "points": 188
     },
     {
      "date": "2026-12-05",
@@ -1673587,13 +1674442,13 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:34",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:32.93",
-     "seedSeconds": 32.93
+     "timeStr": "00:33.62",
+     "seconds": 33.62,
+     "place": "1",
+     "points": 207
     }
-   ]
+   ],
+   "future": []
   },
   "2016|מקסים·קומיסרוב": {
    "id": "2016|מקסים·קומיסרוב",
@@ -1673798,38 +1674653,35 @@ window.SWIM_DATA = {
      "seconds": 35.28,
      "place": "22",
      "points": 179
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:08",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:22",
-     "heat": "9",
-     "lane": "5",
-     "seedStr": "01:18.30",
-     "seedSeconds": 78.3
+     "timeStr": "01:18.50",
+     "seconds": 78.5,
+     "place": "48",
+     "points": 186
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:16.10",
+     "seconds": 196.1,
+     "place": "36",
+     "points": 171
     }
-   ]
+   ],
+   "future": []
   },
   "2016|לב·שובקו": {
    "id": "2016|לב·שובקו",
@@ -1674692,36 +1675544,32 @@ window.SWIM_DATA = {
      "seconds": 45.83,
      "place": "36",
      "points": 100
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנים 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "17:53",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "03:55.73",
-     "seedSeconds": 235.73
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:45.50",
+     "seconds": 105.5,
+     "place": "39",
+     "points": 92
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "03:19.41",
+     "seconds": 199.41,
+     "place": "25",
+     "points": 148
     },
     {
      "date": "2026-12-05",
@@ -1674731,11 +1675579,10 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:17",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:26.26",
-     "seedSeconds": 86.26
+     "timeStr": "01:23.23 NMin",
+     "seconds": null,
+     "place": "2",
+     "points": 156
     },
     {
      "date": "2026-12-05",
@@ -1674745,11 +1675592,10 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:37",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:42.13",
+     "seconds": 102.13,
+     "place": "4",
+     "points": 101
     },
     {
      "date": "2026-12-05",
@@ -1674759,13 +1675605,13 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:34",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:36.73",
-     "seedSeconds": 36.73
+     "timeStr": "00:37.66 NMin",
+     "seconds": null,
+     "place": "2",
+     "points": 147
     }
-   ]
+   ],
+   "future": []
   },
   "2016|כהן·לביא": {
    "id": "2016|כהן·לביא",
@@ -1676726,9 +1677572,7 @@ window.SWIM_DATA = {
      "seconds": 83.35,
      "place": "25",
      "points": 219
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1676737,11 +1677581,10 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:57",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:33.25",
-     "seedSeconds": 93.25
+     "timeStr": "01:29.63",
+     "seconds": 89.63,
+     "place": "1",
+     "points": 218
     },
     {
      "date": "2026-12-05",
@@ -1676751,13 +1677594,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:33",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:37.21",
-     "seedSeconds": 37.21
+     "timeStr": "00:36.71",
+     "seconds": 36.71,
+     "place": "3",
+     "points": 240
     }
-   ]
+   ],
+   "future": []
   },
   "2016|ליהי·שרעבי": {
    "id": "2016|ליהי·שרעבי",
@@ -1677439,9 +1678282,7 @@ window.SWIM_DATA = {
      "seconds": 110.59,
      "place": "20",
      "points": 108
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1677450,11 +1678291,10 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:35",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:50.59",
-     "seedSeconds": 110.59
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "2",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -1677464,13 +1678304,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:33",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:37.09",
-     "seedSeconds": 37.09
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אמה·קרפיבין": {
    "id": "2016|אמה·קרפיבין",
@@ -1680544,36 +1681384,32 @@ window.SWIM_DATA = {
      "seconds": 42.79,
      "place": "6",
      "points": 175
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:50",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:11",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:39.00",
-     "seedSeconds": 99.0
+     "timeStr": "01:33.93",
+     "seconds": 93.93,
+     "place": "19",
+     "points": 176
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "03:14.04",
+     "seconds": 194.04,
+     "place": "25",
+     "points": 246
     },
     {
      "date": "2026-12-05",
@@ -1680583,11 +1681419,10 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:15",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:18.91",
-     "seedSeconds": 78.91
+     "timeStr": "01:17.16",
+     "seconds": 77.16,
+     "place": "2",
+     "points": 276
     },
     {
      "date": "2026-12-05",
@@ -1680597,11 +1681432,10 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:35",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:39.00",
-     "seedSeconds": 99.0
+     "timeStr": "01:34.46",
+     "seconds": 94.46,
+     "place": "1",
+     "points": 173
     },
     {
      "date": "2026-12-05",
@@ -1680611,13 +1681445,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:33",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:38.02",
-     "seedSeconds": 38.02
+     "timeStr": "00:35.31",
+     "seconds": 35.31,
+     "place": "2",
+     "points": 270
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אריאל·מרון": {
    "id": "2016|אריאל·מרון",
@@ -1681517,9 +1682351,7 @@ window.SWIM_DATA = {
      "seconds": 49.87,
      "place": "31",
      "points": 125
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1681528,11 +1682360,10 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "11:17",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:24.36",
-     "seedSeconds": 84.36
+     "timeStr": "01:28.42 NMin",
+     "seconds": null,
+     "place": "5",
+     "points": 130
     },
     {
      "date": "2026-12-05",
@@ -1681542,13 +1682373,13 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:19",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:47.47",
-     "seedSeconds": 107.47
+     "timeStr": "01:47.91",
+     "seconds": 107.91,
+     "place": "2",
+     "points": 134
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אמיטון·שון": {
    "id": "2016|אמיטון·שון",
@@ -1682216,50 +1683047,32 @@ window.SWIM_DATA = {
      "seconds": 89.89,
      "place": "51",
      "points": 164
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 פרפר",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:36.69",
+     "seconds": 96.69,
+     "place": "36",
+     "points": 120
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:53",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 פרפר",
-     "category": "בנים 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "18:21",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:43.51",
-     "seedSeconds": 103.51
-    },
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 11",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:37",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:43.51",
-     "seedSeconds": 103.51
+     "timeStr": "03:06.25",
+     "seconds": 186.25,
+     "place": "21",
+     "points": 182
     },
     {
      "date": "2026-12-05",
@@ -1682269,11 +1683082,10 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:59",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:31.33",
-     "seedSeconds": 91.33
+     "timeStr": "01:28.71",
+     "seconds": 88.71,
+     "place": "1",
+     "points": 161
     },
     {
      "date": "2026-12-05",
@@ -1682283,13 +1683095,26 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:19",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:46.38",
-     "seedSeconds": 106.38
+     "timeStr": "01:42.03",
+     "seconds": 102.03,
+     "place": "1",
+     "points": 159
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:35.48",
+     "seconds": 95.48,
+     "place": "2",
+     "points": 124
     }
-   ]
+   ],
+   "future": []
   },
   "2016|יונתן·סומשיק·רומן": {
    "id": "2016|יונתן·סומשיק·רומן",
@@ -1682907,38 +1683732,35 @@ window.SWIM_DATA = {
      "seconds": 51.0,
      "place": "19",
      "points": 117
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנים 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "17:53",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "03:51.47",
-     "seedSeconds": 231.47
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:55.10",
+     "seconds": 115.1,
+     "place": "42",
+     "points": 71
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "DQ / SW 6.4",
+     "seconds": null,
+     "place": "28",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|הראל·טורקוב": {
    "id": "2016|הראל·טורקוב",
@@ -1684320,22 +1685142,6 @@ window.SWIM_DATA = {
      "seconds": 94.54,
      "place": "17",
      "points": 198
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 11",
-     "poolLength": 25,
-     "club": "TLV SWIM",
-     "startTime": "11:15",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:20.88",
-     "seedSeconds": 80.88
     },
     {
      "date": "2026-12-05",
@@ -1684345,11 +1685151,23 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:55",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "7",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "4",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -1684359,13 +1685177,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:33",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:38.60",
-     "seedSeconds": 38.6
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|דניאל·פוליאקוב": {
    "id": "2016|דניאל·פוליאקוב",
@@ -1686791,38 +1687609,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "86",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:20",
-     "heat": "8",
-     "lane": "5",
-     "seedStr": "01:22.70",
-     "seedSeconds": 82.7
+     "timeStr": "01:14.27",
+     "seconds": 74.27,
+     "place": "38",
+     "points": 220
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:32.88",
+     "seconds": 92.88,
+     "place": "34",
+     "points": 135
     }
-   ]
+   ],
+   "future": []
   },
   "2015|דויד·שפירא": {
    "id": "2015|דויד·שפירא",
@@ -1688745,22 +1689560,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "22",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 11",
-     "poolLength": 25,
-     "club": "הפועל ירושלים",
-     "startTime": "11:15",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:20.00",
-     "seedSeconds": 80.0
     },
     {
      "date": "2026-12-05",
@@ -1688770,11 +1689569,23 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:57",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "01:29.28",
-     "seedSeconds": 89.28
+     "timeStr": "01:31.03",
+     "seconds": 91.03,
+     "place": "2",
+     "points": 208
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "timeStr": "01:15.42",
+     "seconds": 75.42,
+     "place": "1",
+     "points": 295
     },
     {
      "date": "2026-12-05",
@@ -1688784,13 +1689595,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:33",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "00:38.64",
-     "seedSeconds": 38.64
+     "timeStr": "00:34.16",
+     "seconds": 34.16,
+     "place": "1",
+     "points": 298
     }
-   ]
+   ],
+   "future": []
   },
   "2016|צליל·קפלון": {
    "id": "2016|צליל·קפלון",
@@ -1689602,9 +1690413,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "3",
+     "startTime": "17:07",
+     "heat": "4",
+     "lane": "4",
      "seedStr": "00:35.72",
      "seedSeconds": 35.72
     }
@@ -1689709,64 +1690520,32 @@ window.SWIM_DATA = {
      "seconds": 105.6,
      "place": "25",
      "points": 92
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 פרפר",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:36.96",
+     "seconds": 96.96,
+     "place": "37",
+     "points": 119
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:48",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 פרפר",
-     "category": "בנים 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "18:21",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:45.60",
-     "seedSeconds": 105.6
-    },
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנים 11",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:17",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:16.72",
-     "seedSeconds": 76.72
-    },
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 פרפר",
-     "category": "בנים 11",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "11:37",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:45.60",
-     "seedSeconds": 105.6
+     "timeStr": "03:09.69",
+     "seconds": 189.69,
+     "place": "22",
+     "points": 172
     },
     {
      "date": "2026-12-05",
@@ -1689776,13 +1690555,39 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:59",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:31.25",
-     "seedSeconds": 91.25
+     "timeStr": "01:31.13",
+     "seconds": 91.13,
+     "place": "2",
+     "points": 149
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:17.00",
+     "seconds": 77.0,
+     "place": "1",
+     "points": 197
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 פרפר",
+     "category": "בנים 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:40.52",
+     "seconds": 100.52,
+     "place": "3",
+     "points": 106
     }
-   ]
+   ],
+   "future": []
   },
   "2016|חסן·כתה": {
    "id": "2016|חסן·כתה",
@@ -1692485,38 +1693290,35 @@ window.SWIM_DATA = {
      "seconds": 87.06,
      "place": "46",
      "points": 181
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:13",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:20",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "01:25.93",
-     "seedSeconds": 85.93
+     "timeStr": "01:13.09",
+     "seconds": 73.09,
+     "place": "35",
+     "points": 230
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "03:08.73",
+     "seconds": 188.73,
+     "place": "31",
+     "points": 192
     }
-   ]
+   ],
+   "future": []
   },
   "2016|נור·פסלסקי·קרמר": {
    "id": "2016|נור·פסלסקי·קרמר",
@@ -1695333,38 +1696135,35 @@ window.SWIM_DATA = {
      "seconds": 93.54,
      "place": "61",
      "points": 146
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:20",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "01:28.07",
-     "seedSeconds": 88.07
+     "timeStr": "01:18.36",
+     "seconds": 78.36,
+     "place": "47",
+     "points": 187
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:57",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "03:13.50",
-     "seedSeconds": 193.5
+     "timeStr": "03:04.06",
+     "seconds": 184.06,
+     "place": "19",
+     "points": 189
     }
-   ]
+   ],
+   "future": []
   },
   "2016|גולדמן·משה·עידן": {
    "id": "2016|גולדמן·משה·עידן",
@@ -1699840,9 +1700639,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "16",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1699851,11 +1700648,10 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:57",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:35.89",
-     "seedSeconds": 95.89
+     "timeStr": "01:32.65",
+     "seconds": 92.65,
+     "place": "3",
+     "points": 198
     },
     {
      "date": "2026-12-05",
@@ -1699865,13 +1700661,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:32",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:40.31",
-     "seedSeconds": 40.31
+     "timeStr": "00:39.23",
+     "seconds": 39.23,
+     "place": "4",
+     "points": 197
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אטינגר·אלה": {
    "id": "2016|אטינגר·אלה",
@@ -1700425,38 +1701221,35 @@ window.SWIM_DATA = {
      "seconds": 146.28,
      "place": "37",
      "points": 77
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "17:39",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:06",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:07.22",
+     "seconds": 127.22,
+     "place": "26",
+     "points": 71
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "03:55.88",
+     "seconds": 235.88,
+     "place": "15",
+     "points": 125
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אריאל·פיינברג": {
    "id": "2015|אריאל·פיינברג",
@@ -1702451,22 +1703244,6 @@ window.SWIM_DATA = {
      "seconds": 83.47,
      "place": "16",
      "points": 218
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 12",
-     "poolLength": 25,
-     "club": "הפועל ירושלים",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:23.09",
-     "seedSeconds": 83.09
     },
     {
      "date": "2026-12-05",
@@ -1702476,13 +1703253,26 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:03",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:31.81",
-     "seedSeconds": 91.81
+     "timeStr": "01:35.78",
+     "seconds": 95.78,
+     "place": "4",
+     "points": 179
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "timeStr": "01:20.68",
+     "seconds": 80.68,
+     "place": "4",
+     "points": 241
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אימרי·מיניס": {
    "id": "2015|אימרי·מיניס",
@@ -1702801,22 +1703591,6 @@ window.SWIM_DATA = {
      "seconds": 35.43,
      "place": "6",
      "points": 267
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 12",
-     "poolLength": 25,
-     "club": "הפועל ירושלים",
-     "startTime": "11:19",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:22.93",
-     "seedSeconds": 82.93
     },
     {
      "date": "2026-12-05",
@@ -1702826,13 +1703600,26 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:01",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:36.27",
+     "seconds": 96.27,
+     "place": "5",
+     "points": 176
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 12",
+     "poolLength": 25,
+     "club": "הפועל ירושלים",
+     "timeStr": "01:20.52",
+     "seconds": 80.52,
+     "place": "3",
+     "points": 243
     }
-   ]
+   ],
+   "future": []
   },
   "2015|הדר·שייביץ": {
    "id": "2015|הדר·שייביץ",
@@ -1702997,9 +1703784,7 @@ window.SWIM_DATA = {
      "seconds": 35.0,
      "place": "5",
      "points": 183
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1703008,11 +1703793,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:25",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "01:19.61",
-     "seedSeconds": 79.61
+     "timeStr": "01:18.75",
+     "seconds": 78.75,
+     "place": "9",
+     "points": 184
     },
     {
      "date": "2026-12-05",
@@ -1703022,13 +1703806,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:38",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:34.38",
-     "seedSeconds": 34.38
+     "timeStr": "00:34.44",
+     "seconds": 34.44,
+     "place": "4",
+     "points": 192
     }
-   ]
+   ],
+   "future": []
   },
   "2016|יובל·שנון": {
    "id": "2016|יובל·שנון",
@@ -1728045,38 +1728829,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "12",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:47",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:34.25",
-     "seedSeconds": 94.25
+     "timeStr": "01:18.58",
+     "seconds": 78.58,
+     "place": "33",
+     "points": 261
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:35",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:03.57",
+     "seconds": 183.57,
+     "place": "6",
+     "points": 265
     }
-   ]
+   ],
+   "future": []
   },
   "2016|מוראדיאן·סיידי": {
    "id": "2016|מוראדיאן·סיידי",
@@ -1728358,38 +1729139,35 @@ window.SWIM_DATA = {
      "seconds": 50.53,
      "place": "5",
      "points": 176
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:46",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:06",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:33.72",
+     "seconds": 93.72,
+     "place": "18",
+     "points": 177
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:09.89",
+     "seconds": 189.89,
+     "place": "24",
+     "points": 262
     }
-   ]
+   ],
+   "future": []
   },
   "2015|ענבר·פידל": {
    "id": "2015|ענבר·פידל",
@@ -1728669,8 +1729447,8 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "16:59",
-     "heat": "1",
+     "startTime": "17:01",
+     "heat": "2",
      "lane": "2",
      "seedStr": "00:49.57",
      "seedSeconds": 49.57
@@ -1728683,9 +1729461,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:14",
-     "heat": "3",
-     "lane": "4",
+     "startTime": "17:19",
+     "heat": "5",
+     "lane": "6",
      "seedStr": "01:19.98",
      "seedSeconds": 79.98
     }
@@ -1728958,38 +1729736,35 @@ window.SWIM_DATA = {
      "seconds": 104.79,
      "place": "58",
      "points": 145
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:50",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:44",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "04:28.02",
-     "seedSeconds": 268.02
+     "timeStr": "03:26.98",
+     "seconds": 206.98,
+     "place": "12",
+     "points": 185
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "03:39.14",
+     "seconds": 219.14,
+     "place": "30",
+     "points": 170
     }
-   ]
+   ],
+   "future": []
   },
   "2015|יעל·שטוסל": {
    "id": "2015|יעל·שטוסל",
@@ -1729647,7 +1730422,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:01",
      "heat": "2",
-     "lane": "2",
+     "lane": "4",
      "seedStr": "00:49.37",
      "seedSeconds": 49.37
     }
@@ -1729946,38 +1730721,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "33",
      "points": 141
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:27",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:55.41",
-     "seedSeconds": 55.41
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:45",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "01:47.27",
-     "seedSeconds": 107.27
+     "timeStr": "01:40.55",
+     "seconds": 100.55,
+     "place": "62",
+     "points": 124
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:50.91",
+     "seconds": 50.91,
+     "place": "35",
+     "points": 121
     }
-   ]
+   ],
+   "future": []
   },
   "2016|הראל·נזרי": {
    "id": "2016|הראל·נזרי",
@@ -1730220,38 +1730992,35 @@ window.SWIM_DATA = {
      "seconds": 49.61,
      "place": "10",
      "points": 90
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:42",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "00:46.54",
-     "seedSeconds": 46.54
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:17",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "01:35.36",
-     "seedSeconds": 95.36
+     "timeStr": "01:19.15",
+     "seconds": 79.15,
+     "place": "52",
+     "points": 181
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:41.78",
+     "seconds": 41.78,
+     "place": "18",
+     "points": 148
     }
-   ]
+   ],
+   "future": []
   },
   "2016|זיגדון·תום": {
    "id": "2016|זיגדון·תום",
@@ -1730559,38 +1731328,35 @@ window.SWIM_DATA = {
      "seconds": 33.38,
      "place": "9",
      "points": 211
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:25",
-     "heat": "10",
-     "lane": "4",
-     "seedStr": "01:13.44",
-     "seedSeconds": 73.44
+     "timeStr": "01:11.25",
+     "seconds": 71.25,
+     "place": "28",
+     "points": 249
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:53",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "03:34.71",
-     "seedSeconds": 214.71
+     "timeStr": "03:01.81",
+     "seconds": 181.81,
+     "place": "18",
+     "points": 196
     }
-   ]
+   ],
+   "future": []
   },
   "2016|גדעון·ממן": {
    "id": "2016|גדעון·ממן",
@@ -1730884,9 +1731650,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:07",
-     "heat": "4",
-     "lane": "1",
+     "startTime": "17:05",
+     "heat": "2",
+     "lane": "3",
      "seedStr": "00:48.14",
      "seedSeconds": 48.14
     }
@@ -1731199,9 +1731965,7 @@ window.SWIM_DATA = {
      "seconds": 84.93,
      "place": "8",
      "points": 195
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1731210,11 +1731974,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:25",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "01:12.63",
-     "seedSeconds": 72.63
+     "timeStr": "01:15.52",
+     "seconds": 75.52,
+     "place": "4",
+     "points": 209
     },
     {
      "date": "2026-12-05",
@@ -1731224,11 +1731987,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:44",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "01:30.93",
-     "seedSeconds": 90.93
+     "timeStr": "01:33.54",
+     "seconds": 93.54,
+     "place": "4",
+     "points": 132
     },
     {
      "date": "2026-12-05",
@@ -1731238,13 +1732000,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:38",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:35.05",
-     "seedSeconds": 35.05
+     "timeStr": "00:34.28",
+     "seconds": 34.28,
+     "place": "3",
+     "points": 195
     }
-   ]
+   ],
+   "future": []
   },
   "2016|מזוז·רפאל": {
    "id": "2016|מזוז·רפאל",
@@ -1731552,38 +1732314,35 @@ window.SWIM_DATA = {
      "seconds": 38.72,
      "place": "53",
      "points": 135
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:17",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "01:32.73",
-     "seedSeconds": 92.73
+     "timeStr": "01:21.31",
+     "seconds": 81.31,
+     "place": "53",
+     "points": 167
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:53",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "03:34.60",
-     "seedSeconds": 214.6
+     "timeStr": "03:05.95",
+     "seconds": 185.95,
+     "place": "20",
+     "points": 183
     }
-   ]
+   ],
+   "future": []
   },
   "2016|איתי·זיסמן": {
    "id": "2016|איתי·זיסמן",
@@ -1731826,38 +1732585,35 @@ window.SWIM_DATA = {
      "seconds": 35.9,
      "place": "26",
      "points": 170
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:08",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:10",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:15.71",
+     "seconds": 75.71,
+     "place": "43",
+     "points": 207
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:12.76",
+     "seconds": 192.76,
+     "place": "34",
+     "points": 180
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אלמוג·נבון·נץ": {
    "id": "2015|אלמוג·נבון·נץ",
@@ -1732203,9 +1732959,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "16:56",
-     "heat": "3",
-     "lane": "4",
+     "startTime": "16:58",
+     "heat": "4",
+     "lane": "1",
      "seedStr": "00:46.58",
      "seedSeconds": 46.58
     }
@@ -1732606,38 +1733362,35 @@ window.SWIM_DATA = {
      "seconds": 53.07,
      "place": "3",
      "points": 103
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:40",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:54.70",
-     "seedSeconds": 54.7
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:15",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:45.21",
-     "seedSeconds": 105.21
+     "timeStr": "01:27.99",
+     "seconds": 87.99,
+     "place": "64",
+     "points": 132
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:48.79",
+     "seconds": 48.79,
+     "place": "34",
+     "points": 93
     }
-   ]
+   ],
+   "future": []
   },
   "2017|ביידרמן·קים": {
    "id": "2017|ביידרמן·קים",
@@ -1732815,38 +1733568,35 @@ window.SWIM_DATA = {
      "seconds": 56.32,
      "place": "4",
      "points": 86
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:08",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:17",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "01:33.08",
-     "seedSeconds": 93.08
+     "timeStr": "01:17.29",
+     "seconds": 77.29,
+     "place": "46",
+     "points": 195
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "03:23.06",
+     "seconds": 203.06,
+     "place": "39",
+     "points": 154
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אורי·סהר": {
    "id": "2017|אורי·סהר",
@@ -1733024,38 +1733774,35 @@ window.SWIM_DATA = {
      "seconds": 60.45,
      "place": "7",
      "points": 70
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:39",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:02.75",
-     "seedSeconds": 62.75
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:12",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "02:04.09",
-     "seedSeconds": 124.09
+     "timeStr": "01:38.87",
+     "seconds": 98.87,
+     "place": "78",
+     "points": 93
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:53.89",
+     "seconds": 53.89,
+     "place": "46",
+     "points": 69
     }
-   ]
+   ],
+   "future": []
   },
   "2017|סהר·עמית": {
    "id": "2017|סהר·עמית",
@@ -1733246,38 +1733993,35 @@ window.SWIM_DATA = {
      "seconds": 54.39,
      "place": "3",
      "points": 141
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:47",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:38.59",
-     "seedSeconds": 98.59
+     "timeStr": "01:27.21",
+     "seconds": 87.21,
+     "place": "46",
+     "points": 191
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:06",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:53.04",
+     "seconds": 113.04,
+     "place": "24",
+     "points": 101
     }
-   ]
+   ],
+   "future": []
   },
   "2017|גפן·דימונד": {
    "id": "2017|גפן·דימונד",
@@ -1733557,9 +1734301,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "3",
+     "startTime": "16:52",
+     "heat": "2",
+     "lane": "4",
      "seedStr": "00:47.37",
      "seedSeconds": 47.37
     },
@@ -1733571,9 +1734315,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:02",
-     "heat": "3",
-     "lane": "2",
+     "startTime": "17:01",
+     "heat": "2",
+     "lane": "3",
      "seedStr": "00:47.16",
      "seedSeconds": 47.16
     }
@@ -1734376,7 +1735120,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:19",
      "heat": "5",
-     "lane": "4",
+     "lane": "5",
      "seedStr": "01:15.80",
      "seedSeconds": 75.8
     }
@@ -1734571,38 +1735315,35 @@ window.SWIM_DATA = {
      "seconds": 56.72,
      "place": "6",
      "points": 125
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:47",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:39.02",
-     "seedSeconds": 99.02
+     "timeStr": "01:29.84",
+     "seconds": 89.84,
+     "place": "49",
+     "points": 174
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:35",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:22.96",
+     "seconds": 202.96,
+     "place": "11",
+     "points": 196
     }
-   ]
+   ],
+   "future": []
   },
   "2015|טל·שפירא": {
    "id": "2015|טל·שפירא",
@@ -1735182,9 +1735923,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "4",
+     "startTime": "16:52",
+     "heat": "2",
+     "lane": "5",
      "seedStr": "00:51.73",
      "seedSeconds": 51.73
     },
@@ -1735536,38 +1736277,35 @@ window.SWIM_DATA = {
      "seconds": 135.41,
      "place": "35",
      "points": 97
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:27",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:04.44",
-     "seedSeconds": 64.44
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:42",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "02:04.43",
-     "seedSeconds": 124.43
+     "timeStr": "01:49.28",
+     "seconds": 109.28,
+     "place": "71",
+     "points": 97
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:01.04",
+     "seconds": 61.04,
+     "place": "55",
+     "points": 70
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלישע·דניאל": {
    "id": "2011|אלישע·דניאל",
@@ -1735654,38 +1736392,35 @@ window.SWIM_DATA = {
      "seconds": 99.25,
      "place": "18",
      "points": 172
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:39",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:12",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:10.34",
+     "seconds": 70.34,
+     "place": "25",
+     "points": 259
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:35.02",
+     "seconds": 35.02,
+     "place": "11",
+     "points": 251
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אלכסנדר·ירמולייב": {
    "id": "2013|אלכסנדר·ירמולייב",
@@ -1736302,7 +1737037,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:05",
      "heat": "2",
-     "lane": "1",
+     "lane": "2",
      "seedStr": "NT",
      "seedSeconds": null
     }
@@ -1737209,7 +1737944,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:06",
      "heat": "3",
-     "lane": "2",
+     "lane": "4",
      "seedStr": "00:42.03",
      "seedSeconds": 42.03
     },
@@ -1737223,7 +1737958,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:26",
      "heat": "3",
-     "lane": "2",
+     "lane": "4",
      "seedStr": "01:19.80",
      "seedSeconds": 79.8
     }
@@ -1737819,9 +1738554,7 @@ window.SWIM_DATA = {
      "seconds": 27.32,
      "place": "101",
      "points": 386
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1737830,11 +1738563,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:19",
-     "heat": "10",
-     "lane": "7",
-     "seedStr": "00:27.20",
-     "seedSeconds": 27.2
+     "timeStr": "00:26.97",
+     "seconds": 26.97,
+     "place": "4",
+     "points": 401
     },
     {
      "date": "2026-12-04",
@@ -1737844,13 +1738576,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:30",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:34.72",
-     "seedSeconds": 34.72
+     "timeStr": "00:34.57",
+     "seconds": 34.57,
+     "place": "2",
+     "points": 375
     }
-   ]
+   ],
+   "future": []
   },
   "2015|נוגה·קן": {
    "id": "2015|נוגה·קן",
@@ -1738340,7 +1739072,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "16:38",
      "heat": "1",
-     "lane": "4",
+     "lane": "3",
      "seedStr": "NT",
      "seedSeconds": null
     },
@@ -1738705,38 +1739437,35 @@ window.SWIM_DATA = {
      "seconds": 38.62,
      "place": "1",
      "points": 238
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:46",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:11",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "01:31.91",
-     "seedSeconds": 91.91
+     "timeStr": "01:28.85",
+     "seconds": 88.85,
+     "place": "16",
+     "points": 208
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "03:05.09",
+     "seconds": 185.09,
+     "place": "21",
+     "points": 283
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אנה·קריאף": {
    "id": "2012|אנה·קריאף",
@@ -1739094,38 +1739823,35 @@ window.SWIM_DATA = {
      "seconds": 90.35,
      "place": "38",
      "points": 226
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:46",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:06",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:43.24",
+     "seconds": 103.24,
+     "place": "23",
+     "points": 133
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "03:20.41",
+     "seconds": 200.41,
+     "place": "28",
+     "points": 223
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אחיה·מוש": {
    "id": "2012|אחיה·מוש",
@@ -1739186,38 +1739912,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "70",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:39",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:22",
-     "heat": "9",
-     "lane": "7",
-     "seedStr": "01:20.96",
-     "seedSeconds": 80.96
+     "timeStr": "01:12.76",
+     "seconds": 72.76,
+     "place": "33",
+     "points": 234
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "64",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2015|גרשקוביץ·רוני": {
    "id": "2015|גרשקוביץ·רוני",
@@ -1739460,38 +1740183,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "38",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:42",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "00:48.18",
-     "seedSeconds": 48.18
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:20",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "01:29.08",
-     "seedSeconds": 89.08
+     "timeStr": "01:26.10",
+     "seconds": 86.1,
+     "place": "60",
+     "points": 141
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:45.29",
+     "seconds": 45.29,
+     "place": "24",
+     "points": 116
     }
-   ]
+   ],
+   "future": []
   },
   "2015|דידיק·מיכאל": {
    "id": "2015|דידיק·מיכאל",
@@ -1739760,38 +1740480,35 @@ window.SWIM_DATA = {
      "seconds": 91.43,
      "place": "55",
      "points": 156
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:13",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "03:50.70",
-     "seedSeconds": 230.7
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:33.26",
+     "seconds": 93.26,
+     "place": "35",
+     "points": 133
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "03:17.66",
+     "seconds": 197.66,
+     "place": "37",
+     "points": 167
     }
-   ]
+   ],
+   "future": []
   },
   "2015|מור·מתנאל": {
    "id": "2015|מור·מתנאל",
@@ -1740034,38 +1740751,35 @@ window.SWIM_DATA = {
      "seconds": 93.17,
      "place": "60",
      "points": 147
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:08",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:20",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "01:29.31",
-     "seedSeconds": 89.31
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "97",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "43",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אלה·נחשול": {
    "id": "2011|אלה·נחשול",
@@ -1742902,9 +1743616,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "10",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1742913,11 +1743625,10 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:55",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:41.17",
+     "seconds": 101.17,
+     "place": "4",
+     "points": 152
     },
     {
      "date": "2026-12-05",
@@ -1742927,13 +1743638,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:17",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "2:16.60",
-     "seedSeconds": 136.6
+     "timeStr": "02:00.93 NMin",
+     "seconds": null,
+     "place": "2",
+     "points": 137
     }
-   ]
+   ],
+   "future": []
   },
   "2016|לייבסקי·מרק": {
    "id": "2016|לייבסקי·מרק",
@@ -1749183,38 +1749894,35 @@ window.SWIM_DATA = {
      "seconds": 39.08,
      "place": "16",
      "points": 199
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:29",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "00:51.85",
-     "seedSeconds": 51.85
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:50",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "01:26.25",
-     "seedSeconds": 86.25
+     "timeStr": "01:25.78",
+     "seconds": 85.78,
+     "place": "44",
+     "points": 201
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:44.40",
+     "seconds": 44.4,
+     "place": "21",
+     "points": 183
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אווה·מקקייב": {
    "id": "2016|אווה·מקקייב",
@@ -1749301,38 +1750009,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "67",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:29",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "00:48.44",
-     "seedSeconds": 48.44
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:40",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:35.14",
+     "seconds": 95.14,
+     "place": "57",
+     "points": 147
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:48.60",
+     "seconds": 48.6,
+     "place": "31",
+     "points": 139
     }
-   ]
+   ],
+   "future": []
   },
   "2016|איימי·שטיין": {
    "id": "2016|איימי·שטיין",
@@ -1749614,38 +1750319,35 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "34",
      "points": 136
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:29",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "00:49.52",
-     "seedSeconds": 49.52
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:45",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "01:46.37",
-     "seedSeconds": 106.37
+     "timeStr": "01:33.66",
+     "seconds": 93.66,
+     "place": "55",
+     "points": 154
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:45.96",
+     "seconds": 45.96,
+     "place": "23",
+     "points": 165
     }
-   ]
+   ],
+   "future": []
   },
   "2016|בר-סימן-טוב·מאיה": {
    "id": "2016|בר-סימן-טוב·מאיה",
@@ -1749901,38 +1750603,35 @@ window.SWIM_DATA = {
      "seconds": 107.62,
      "place": "61",
      "points": 134
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:27",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:52.40",
-     "seedSeconds": 52.4
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:45",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "01:43.35",
-     "seedSeconds": 103.35
+     "timeStr": "01:38.98",
+     "seconds": 98.98,
+     "place": "59",
+     "points": 130
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:51.50",
+     "seconds": 51.5,
+     "place": "36",
+     "points": 117
     }
-   ]
+   ],
+   "future": []
   },
   "2016|בורשטיין·יעל": {
    "id": "2016|בורשטיין·יעל",
@@ -1750188,38 +1750887,35 @@ window.SWIM_DATA = {
      "seconds": 49.68,
      "place": "3",
      "points": 186
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:29",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "00:51.03",
-     "seedSeconds": 51.03
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:45",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:41.00",
-     "seedSeconds": 101.0
+     "timeStr": "01:32.50",
+     "seconds": 92.5,
+     "place": "54",
+     "points": 160
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:49.13",
+     "seconds": 49.13,
+     "place": "32",
+     "points": 135
     }
-   ]
+   ],
+   "future": []
   },
   "2016|מרגלית·עומר": {
    "id": "2016|מרגלית·עומר",
@@ -1750501,38 +1751197,35 @@ window.SWIM_DATA = {
      "seconds": 42.24,
      "place": "28",
      "points": 157
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:29",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "00:49.86",
-     "seedSeconds": 49.86
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:47",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:32.08",
-     "seedSeconds": 92.08
+     "timeStr": "01:27.91",
+     "seconds": 87.91,
+     "place": "47",
+     "points": 186
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:47.17",
+     "seconds": 47.17,
+     "place": "29",
+     "points": 153
     }
-   ]
+   ],
+   "future": []
   },
   "2016|גואל·נודל·נעמי": {
    "id": "2016|גואל·נודל·נעמי",
@@ -1751302,38 +1751995,35 @@ window.SWIM_DATA = {
      "seconds": 125.49,
      "place": "33",
      "points": 122
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:27",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:54.78",
-     "seedSeconds": 54.78
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:45",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:55.77",
-     "seedSeconds": 115.77
+     "timeStr": "01:44.72",
+     "seconds": 104.72,
+     "place": "67",
+     "points": 110
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:53.78",
+     "seconds": 53.78,
+     "place": "40",
+     "points": 103
     }
-   ]
+   ],
+   "future": []
   },
   "2013|חיה·ענבר·קורטין": {
    "id": "2013|חיה·ענבר·קורטין",
@@ -1751626,38 +1752316,35 @@ window.SWIM_DATA = {
      "seconds": 109.55,
      "place": "82",
      "points": 91
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:42",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "00:51.51",
-     "seedSeconds": 51.51
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:15",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "01:41.93",
-     "seedSeconds": 101.93
+     "timeStr": "01:28.75",
+     "seconds": 88.75,
+     "place": "66",
+     "points": 128
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:46.03",
+     "seconds": 46.03,
+     "place": "27",
+     "points": 110
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אורי·יוסף": {
    "id": "2016|אורי·יוסף",
@@ -1751887,38 +1752574,35 @@ window.SWIM_DATA = {
      "seconds": 108.92,
      "place": "80",
      "points": 92
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:40",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "00:57.24",
-     "seedSeconds": 57.24
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:15",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:47.13",
-     "seedSeconds": 107.13
+     "timeStr": "01:27.29",
+     "seconds": 87.29,
+     "place": "62",
+     "points": 135
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:46.60",
+     "seconds": 46.6,
+     "place": "29",
+     "points": 106
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אדם·מלביץ·קופט": {
    "id": "2016|אדם·מלביץ·קופט",
@@ -1752135,38 +1752819,35 @@ window.SWIM_DATA = {
      "seconds": 109.25,
      "place": "81",
      "points": 91
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:42",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "00:49.48",
-     "seedSeconds": 49.48
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:15",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "01:42.00",
-     "seedSeconds": 102.0
+     "timeStr": "01:31.47",
+     "seconds": 91.47,
+     "place": "69",
+     "points": 117
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:46.34",
+     "seconds": 46.34,
+     "place": "28",
+     "points": 108
     }
-   ]
+   ],
+   "future": []
   },
   "2016|איתן·הלמן": {
    "id": "2016|איתן·הלמן",
@@ -1752422,38 +1753103,35 @@ window.SWIM_DATA = {
      "seconds": 117.51,
      "place": "84",
      "points": 73
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:40",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:51.83",
-     "seedSeconds": 51.83
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:15",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:51.18",
-     "seedSeconds": 111.18
+     "timeStr": "01:36.19",
+     "seconds": 96.19,
+     "place": "75",
+     "points": 101
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:47.90",
+     "seconds": 47.9,
+     "place": "31",
+     "points": 98
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אביתר·בודנקין·שחף": {
    "id": "2016|אביתר·בודנקין·שחף",
@@ -1752683,38 +1753361,35 @@ window.SWIM_DATA = {
      "seconds": 119.19,
      "place": "85",
      "points": 70
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:40",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "00:58.21",
-     "seedSeconds": 58.21
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:15",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:50.11",
-     "seedSeconds": 110.11
+     "timeStr": "01:33.54",
+     "seconds": 93.54,
+     "place": "70",
+     "points": 110
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:50.70",
+     "seconds": 50.7,
+     "place": "41",
+     "points": 82
     }
-   ]
+   ],
+   "future": []
   },
   "2016|מלניק·נתן": {
    "id": "2016|מלניק·נתן",
@@ -1752957,38 +1753632,35 @@ window.SWIM_DATA = {
      "seconds": 107.42,
      "place": "78",
      "points": 96
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:40",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:55.35",
-     "seedSeconds": 55.35
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:12",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:54.10",
-     "seedSeconds": 114.1
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "97",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "64",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אבנרי·אייל": {
    "id": "2016|אבנרי·אייל",
@@ -1753218,38 +1753890,35 @@ window.SWIM_DATA = {
      "seconds": 107.55,
      "place": "79",
      "points": 96
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:40",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "00:58.52",
-     "seedSeconds": 58.52
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:15",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:48.69",
-     "seedSeconds": 108.69
+     "timeStr": "01:39.42",
+     "seconds": 99.42,
+     "place": "79",
+     "points": 91
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:48.70",
+     "seconds": 48.7,
+     "place": "33",
+     "points": 93
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אריאל·נזריאן": {
    "id": "2014|אריאל·נזריאן",
@@ -1754767,6 +1755436,32 @@ window.SWIM_DATA = {
      "seconds": 36.4,
      "place": "51",
      "points": 200
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:15.53",
+     "seconds": 75.53,
+     "place": "17",
+     "points": 209
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "01:26.60",
+     "seconds": 86.6,
+     "place": "9",
+     "points": 167
     }
    ],
    "future": []
@@ -1755164,6 +1755859,32 @@ window.SWIM_DATA = {
      "seconds": 182.6,
      "place": "40",
      "points": 157
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:20.39",
+     "seconds": 80.39,
+     "place": "20",
+     "points": 173
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:36.55",
+     "seconds": 36.55,
+     "place": "21",
+     "points": 161
     }
    ],
    "future": []
@@ -1762973,6 +1763694,32 @@ window.SWIM_DATA = {
      "seconds": 39.71,
      "place": "32",
      "points": 248
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:29.64",
+     "seconds": 89.64,
+     "place": "6",
+     "points": 234
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:32.94",
+     "seconds": 32.94,
+     "place": "15",
+     "points": 220
     }
    ],
    "future": []
@@ -1765034,6 +1765781,32 @@ window.SWIM_DATA = {
      "seconds": 73.15,
      "place": "14",
      "points": 324
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:13.07",
+     "seconds": 73.07,
+     "place": "5",
+     "points": 325
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "02:39.23",
+     "seconds": 159.23,
+     "place": "4",
+     "points": 332
     }
    ],
    "future": []
@@ -1765641,7 +1766414,7 @@ window.SWIM_DATA = {
      "club": "מכבי תל אביב",
      "startTime": "16:52",
      "heat": "2",
-     "lane": "2",
+     "lane": "1",
      "seedStr": "00:53.73",
      "seedSeconds": 53.73
     }
@@ -1765939,9 +1766712,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:16",
-     "heat": "4",
-     "lane": "6",
+     "startTime": "17:14",
+     "heat": "3",
+     "lane": "1",
      "seedStr": "01:33.72",
      "seedSeconds": 93.72
     }
@@ -1766253,9 +1767026,7 @@ window.SWIM_DATA = {
      "seconds": 57.21,
      "place": "7",
      "points": 121
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1766264,11 +1767035,10 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:15",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "01:35.82",
-     "seedSeconds": 95.82
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "4",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -1766278,11 +1767048,10 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:17",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:12.16",
-     "seedSeconds": 132.16
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "3",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -1766292,13 +1767061,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:32",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "00:44.28",
-     "seedSeconds": 44.28
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|חייטמן·נטע": {
    "id": "2016|חייטמן·נטע",
@@ -1766617,7 +1767386,7 @@ window.SWIM_DATA = {
      "club": "מכבי תל אביב",
      "startTime": "16:58",
      "heat": "4",
-     "lane": "4",
+     "lane": "5",
      "seedStr": "00:43.70",
      "seedSeconds": 43.7
     },
@@ -1766629,9 +1767398,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:07",
-     "heat": "4",
-     "lane": "2",
+     "startTime": "17:06",
+     "heat": "3",
+     "lane": "3",
      "seedStr": "00:40.12",
      "seedSeconds": 40.12
     }
@@ -1767047,8 +1767816,8 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:24",
-     "heat": "2",
+     "startTime": "17:26",
+     "heat": "3",
      "lane": "2",
      "seedStr": "01:29.40",
      "seedSeconds": 89.4
@@ -1767529,9 +1768298,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "5",
+     "startTime": "17:06",
+     "heat": "3",
+     "lane": "6",
      "seedStr": "00:46.90",
      "seedSeconds": 46.9
     }
@@ -1767829,9 +1768598,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:55",
-     "heat": "2",
-     "lane": "3",
+     "startTime": "16:58",
+     "heat": "4",
+     "lane": "2",
      "seedStr": "00:43.34",
      "seedSeconds": 43.34
     }
@@ -1768051,9 +1768820,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:29",
-     "heat": "4",
-     "lane": "6",
+     "startTime": "17:24",
+     "heat": "2",
+     "lane": "5",
      "seedStr": "01:52.90",
      "seedSeconds": 112.9
     }
@@ -1768351,8 +1769120,8 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:07",
-     "heat": "4",
+     "startTime": "17:06",
+     "heat": "3",
      "lane": "5",
      "seedStr": "00:46.09",
      "seedSeconds": 46.09
@@ -1772730,9 +1773499,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:58",
-     "heat": "4",
-     "lane": "1",
+     "startTime": "16:55",
+     "heat": "2",
+     "lane": "3",
      "seedStr": "NT",
      "seedSeconds": null
     },
@@ -1776240,9 +1777009,7 @@ window.SWIM_DATA = {
      "seconds": 87.9,
      "place": "33",
      "points": 132
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1776251,11 +1777018,10 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:17",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:27.30",
-     "seedSeconds": 87.3
+     "timeStr": "01:26.96 NMin",
+     "seconds": null,
+     "place": "3",
+     "points": 137
     },
     {
      "date": "2026-12-05",
@@ -1776265,13 +1777031,13 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:34",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "00:40.84",
-     "seedSeconds": 40.84
+     "timeStr": "00:39.03 NMin",
+     "seconds": null,
+     "place": "4",
+     "points": 132
     }
-   ]
+   ],
+   "future": []
   },
   "2016|בן·בנימין·ברינקר": {
    "id": "2016|בן·בנימין·ברינקר",
@@ -1785038,38 +1785804,35 @@ window.SWIM_DATA = {
      "seconds": 75.29,
      "place": "179",
      "points": 280
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:27",
-     "heat": "11",
-     "lane": "5",
-     "seedStr": "01:08.53",
-     "seedSeconds": 68.53
+     "timeStr": "01:03.84",
+     "seconds": 63.84,
+     "place": "11",
+     "points": 346
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:19",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:20.00",
+     "seconds": 80.0,
+     "place": "23",
+     "points": 212
     }
-   ]
+   ],
+   "future": []
   },
   "2011|מייה·סיטי": {
    "id": "2011|מייה·סיטי",
@@ -1788344,6 +1789107,32 @@ window.SWIM_DATA = {
      "seconds": 36.45,
      "place": "7",
      "points": 283
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 פרפר",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "01:22.65",
+     "seconds": 82.65,
+     "place": "3",
+     "points": 259
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "TLV SWIM",
+     "timeStr": "00:34.60",
+     "seconds": 34.6,
+     "place": "6",
+     "points": 287
     }
    ],
    "future": []
@@ -1795827,6 +1796616,45 @@ window.SWIM_DATA = {
      "seconds": 87.68,
      "place": "11",
      "points": 250
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל אילת",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "25",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל אילת",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "11",
+     "points": 0
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל אילת",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "24",
+     "points": 0
     }
    ],
    "future": []
@@ -1813681,22 +1814509,6 @@ window.SWIM_DATA = {
      "seconds": 114.73,
      "place": "67",
      "points": 66
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "00:49.56",
-     "seedSeconds": 49.56
     },
     {
      "date": "2026-12-04",
@@ -1813706,13 +1814518,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "00:57.79",
-     "seedSeconds": 57.79
+     "timeStr": "00:53.09",
+     "seconds": 53.09,
+     "place": "11",
+     "points": 72
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:43.01",
+     "seconds": 43.01,
+     "place": "34",
+     "points": 99
     }
-   ]
+   ],
+   "future": []
   },
   "2016|דוד·זרובקין": {
    "id": "2016|דוד·זרובקין",
@@ -1814249,8 +1815074,8 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:19",
-     "heat": "5",
+     "startTime": "17:16",
+     "heat": "4",
      "lane": "5",
      "seedStr": "01:22.43",
      "seedSeconds": 82.43
@@ -1814535,38 +1815360,35 @@ window.SWIM_DATA = {
      "seconds": 93.11,
      "place": "59",
      "points": 148
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:15",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "01:38.22",
-     "seedSeconds": 98.22
+     "timeStr": "01:17.07",
+     "seconds": 77.07,
+     "place": "45",
+     "points": 196
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:48",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:15.66",
+     "seconds": 195.66,
+     "place": "24",
+     "points": 157
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אריק·נזרוב": {
    "id": "2015|אריק·נזרוב",
@@ -1815140,38 +1815962,35 @@ window.SWIM_DATA = {
      "seconds": 38.4,
      "place": "51",
      "points": 139
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:37",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:17",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "01:35.44",
-     "seedSeconds": 95.44
+     "timeStr": "01:25.10",
+     "seconds": 85.1,
+     "place": "58",
+     "points": 146
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:45.52",
+     "seconds": 45.52,
+     "place": "26",
+     "points": 114
     }
-   ]
+   ],
+   "future": []
   },
   "2009|וסיה·קלימנקו": {
    "id": "2009|וסיה·קלימנקו",
@@ -1815768,9 +1816587,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "51",
      "points": 230
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1815779,13 +1816596,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:16",
-     "heat": "8",
-     "lane": "7",
-     "seedStr": "00:32.29",
-     "seedSeconds": 32.29
+     "timeStr": "00:32.07",
+     "seconds": 32.07,
+     "place": "17",
+     "points": 238
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אדם·לוקמנוב": {
    "id": "2013|אדם·לוקמנוב",
@@ -1816102,22 +1816919,6 @@ window.SWIM_DATA = {
      "seconds": 229.64,
      "place": "79",
      "points": 79
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:14",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:43.58",
-     "seedSeconds": 43.58
     },
     {
      "date": "2026-12-04",
@@ -1816127,13 +1816928,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:56.58",
+     "seconds": 56.58,
+     "place": "14",
+     "points": 59
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:45.57",
+     "seconds": 45.57,
+     "place": "43",
+     "points": 83
     }
-   ]
+   ],
+   "future": []
   },
   "2016|איתן·לוי·מעיין·סוקניק": {
    "id": "2016|איתן·לוי·מעיין·סוקניק",
@@ -1816376,22 +1817190,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "63",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:14",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "00:45.79",
-     "seedSeconds": 45.79
     },
     {
      "date": "2026-12-04",
@@ -1816401,13 +1817199,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "00:56.75",
-     "seedSeconds": 56.75
+     "timeStr": "00:51.89",
+     "seconds": 51.89,
+     "place": "10",
+     "points": 77
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:43.81",
+     "seconds": 43.81,
+     "place": "37",
+     "points": 93
     }
-   ]
+   ],
+   "future": []
   },
   "2014|סאשה·שוסטר": {
    "id": "2014|סאשה·שוסטר",
@@ -1817138,9 +1817949,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "32",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1817149,11 +1817958,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:05",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "00:51.34",
-     "seedSeconds": 51.34
+     "timeStr": "00:40.56",
+     "seconds": 40.56,
+     "place": "17",
+     "points": 178
     },
     {
      "date": "2026-12-04",
@@ -1817163,13 +1817971,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:28",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:02.77",
-     "seedSeconds": 62.77
+     "timeStr": "00:55.74",
+     "seconds": 55.74,
+     "place": "6",
+     "points": 131
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אלונה·נבוקה": {
    "id": "2017|אלונה·נבוקה",
@@ -1817360,9 +1818168,7 @@ window.SWIM_DATA = {
      "seconds": 104.24,
      "place": "27",
      "points": 112
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1817371,11 +1818177,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:05",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "00:53.80",
-     "seedSeconds": 53.8
+     "timeStr": "00:43.88",
+     "seconds": 43.88,
+     "place": "30",
+     "points": 140
     },
     {
      "date": "2026-12-04",
@@ -1817385,13 +1818190,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:28",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:05.67",
-     "seedSeconds": 65.67
+     "timeStr": "00:56.89",
+     "seconds": 56.89,
+     "place": "7",
+     "points": 124
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אוקסנגנדלר·אימרי": {
    "id": "2016|אוקסנגנדלר·אימרי",
@@ -1819684,9 +1820489,7 @@ window.SWIM_DATA = {
      "seconds": 95.83,
      "place": "21",
      "points": 144
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1819695,11 +1820498,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:06",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "00:44.40",
-     "seedSeconds": 44.4
+     "timeStr": "00:43.17",
+     "seconds": 43.17,
+     "place": "28",
+     "points": 147
     },
     {
      "date": "2026-12-04",
@@ -1819709,13 +1820511,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:21",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:00.46",
+     "seconds": 60.46,
+     "place": "9",
+     "points": 62
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אנה·פוזנובה": {
    "id": "2017|אנה·פוזנובה",
@@ -1819893,9 +1820695,7 @@ window.SWIM_DATA = {
      "seconds": 113.6,
      "place": "30",
      "points": 86
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1819904,11 +1820704,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:06",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "00:44.94",
-     "seedSeconds": 44.94
+     "timeStr": "00:45.76",
+     "seconds": 45.76,
+     "place": "33",
+     "points": 124
     },
     {
      "date": "2026-12-04",
@@ -1819918,13 +1820717,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:26",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:59.74",
+     "seconds": 59.74,
+     "place": "9",
+     "points": 107
     }
-   ]
+   ],
+   "future": []
   },
   "2016|יסמינה·רבאח": {
    "id": "2016|יסמינה·רבאח",
@@ -1820996,22 +1821795,6 @@ window.SWIM_DATA = {
      "seconds": 45.57,
      "place": "15",
      "points": 139
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:05",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "00:45.69",
-     "seedSeconds": 45.69
     },
     {
      "date": "2026-12-04",
@@ -1821021,13 +1821804,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:33",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "00:49.41",
-     "seedSeconds": 49.41
+     "timeStr": "00:50.47",
+     "seconds": 50.47,
+     "place": "7",
+     "points": 124
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:42.58",
+     "seconds": 42.58,
+     "place": "27",
+     "points": 154
     }
-   ]
+   ],
+   "future": []
   },
   "2015|חאג'·מרים·עודה": {
    "id": "2015|חאג'·מרים·עודה",
@@ -1821730,9 +1822526,7 @@ window.SWIM_DATA = {
      "seconds": 94.02,
      "place": "19",
      "points": 152
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1821741,11 +1822535,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:05",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "00:47.00",
-     "seedSeconds": 47.0
+     "timeStr": "00:50.95",
+     "seconds": 50.95,
+     "place": "43",
+     "points": 89
     },
     {
      "date": "2026-12-04",
@@ -1821755,13 +1822548,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:26",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "01:07.44",
-     "seedSeconds": 67.44
+     "timeStr": "01:02.66",
+     "seconds": 62.66,
+     "place": "10",
+     "points": 92
     }
-   ]
+   ],
+   "future": []
   },
   "2018|סומינסקי·עדי": {
    "id": "2018|סומינסקי·עדי",
@@ -1821926,9 +1822719,7 @@ window.SWIM_DATA = {
      "seconds": 248.3,
      "place": "36",
      "points": 87
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1821937,11 +1822728,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:05",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "00:50.16",
-     "seedSeconds": 50.16
+     "timeStr": "00:50.09",
+     "seconds": 50.09,
+     "place": "41",
+     "points": 94
     },
     {
      "date": "2026-12-04",
@@ -1821951,13 +1822741,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:20",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:04.41",
+     "seconds": 64.41,
+     "place": "10",
+     "points": 51
     }
-   ]
+   ],
+   "future": []
   },
   "2016|ח'ורי·לאורה": {
    "id": "2016|ח'ורי·לאורה",
@@ -1822391,9 +1823181,7 @@ window.SWIM_DATA = {
      "seconds": 96.83,
      "place": "23",
      "points": 139
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1822402,11 +1823190,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:06",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "00:43.50",
-     "seedSeconds": 43.5
+     "timeStr": "00:38.76",
+     "seconds": 38.76,
+     "place": "12",
+     "points": 204
     },
     {
      "date": "2026-12-04",
@@ -1822416,13 +1823203,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:20",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:52.64",
+     "seconds": 52.64,
+     "place": "6",
+     "points": 94
     }
-   ]
+   ],
+   "future": []
   },
   "2014|יטח·קציר·רני": {
    "id": "2014|יטח·קציר·רני",
@@ -1822791,9 +1823578,7 @@ window.SWIM_DATA = {
      "seconds": 108.18,
      "place": "28",
      "points": 100
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1822802,11 +1823587,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:06",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:42.00",
-     "seedSeconds": 42.0
+     "timeStr": "00:42.38",
+     "seconds": 42.38,
+     "place": "26",
+     "points": 156
     },
     {
      "date": "2026-12-04",
@@ -1822816,13 +1823600,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:28",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:00.94",
-     "seedSeconds": 60.94
+     "timeStr": "00:57.99",
+     "seconds": 57.99,
+     "place": "8",
+     "points": 117
     }
-   ]
+   ],
+   "future": []
   },
   "2014|נ'רוס·סרי": {
    "id": "2014|נ'רוס·סרי",
@@ -1823488,22 +1824272,6 @@ window.SWIM_DATA = {
      "seconds": 199.23,
      "place": "36",
      "points": 163
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:15",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "00:40.84",
-     "seedSeconds": 40.84
     },
     {
      "date": "2026-12-04",
@@ -1823513,13 +1824281,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:59",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "1",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|זוהייר·ח'ורי": {
    "id": "2016|זוהייר·ח'ורי",
@@ -1824261,22 +1825042,6 @@ window.SWIM_DATA = {
      "seconds": 83.93,
      "place": "27",
      "points": 152
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:15",
-     "heat": "7",
-     "lane": "3",
-     "seedStr": "00:37.56",
-     "seedSeconds": 37.56
     },
     {
      "date": "2026-12-04",
@@ -1824286,13 +1825051,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:06",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:57.56",
+     "seconds": 237.56,
+     "place": "3",
+     "points": 129
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:38.08",
+     "seconds": 38.08,
+     "place": "24",
+     "points": 142
     }
-   ]
+   ],
+   "future": []
   },
   "2016|שגיא·שיטמן": {
    "id": "2016|שגיא·שיטמן",
@@ -1826427,22 +1827205,6 @@ window.SWIM_DATA = {
      "seconds": 93.16,
      "place": "47",
      "points": 111
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:14",
-     "heat": "6",
-     "lane": "5",
-     "seedStr": "00:43.72",
-     "seedSeconds": 43.72
     },
     {
      "date": "2026-12-04",
@@ -1826452,13 +1827214,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:13",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:48.16",
+     "seconds": 228.16,
+     "place": "3",
+     "points": 99
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:40.57",
+     "seconds": 40.57,
+     "place": "27",
+     "points": 118
     }
-   ]
+   ],
+   "future": []
   },
   "2016|בשארה·קטוף": {
    "id": "2016|בשארה·קטוף",
@@ -1827317,9 +1828092,7 @@ window.SWIM_DATA = {
      "seconds": 247.23,
      "place": "26",
      "points": 114
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1827328,11 +1828101,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "00:50.02",
-     "seedSeconds": 50.02
+     "timeStr": "00:46.34",
+     "seconds": 46.34,
+     "place": "47",
+     "points": 79
     },
     {
      "date": "2026-12-04",
@@ -1827342,13 +1828114,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:30",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "01:00.30",
-     "seedSeconds": 60.3
+     "timeStr": "00:51.60",
+     "seconds": 51.6,
+     "place": "5",
+     "points": 113
     }
-   ]
+   ],
+   "future": []
   },
   "2016|ויינשטיין·מירון": {
    "id": "2016|ויינשטיין·מירון",
@@ -1827565,22 +1828337,6 @@ window.SWIM_DATA = {
      "seconds": 99.32,
      "place": "52",
      "points": 92
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:37",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "00:51.00",
-     "seedSeconds": 51.0
     },
     {
      "date": "2026-12-04",
@@ -1827590,13 +1828346,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:45",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "03:40.43",
-     "seedSeconds": 220.43
+     "timeStr": "03:30.86",
+     "seconds": 210.86,
+     "place": "12",
+     "points": 102
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:45.74",
+     "seconds": 45.74,
+     "place": "6",
+     "points": 112
     }
-   ]
+   ],
+   "future": []
   },
   "2013|בזיע·מוחמד": {
    "id": "2013|בזיע·מוחמד",
@@ -1828171,22 +1828940,6 @@ window.SWIM_DATA = {
      "seconds": 97.51,
      "place": "49",
      "points": 97
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:14",
-     "heat": "6",
-     "lane": "3",
-     "seedStr": "00:45.59",
-     "seedSeconds": 45.59
     },
     {
      "date": "2026-12-04",
@@ -1828196,13 +1828949,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:56",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "04:06.00",
+     "seconds": 246.0,
+     "place": "3",
+     "points": 86
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:41.95",
+     "seconds": 41.95,
+     "place": "31",
+     "points": 106
     }
-   ]
+   ],
+   "future": []
   },
   "2017|מנהיים·שגיא": {
    "id": "2017|מנהיים·שגיא",
@@ -1828699,22 +1829465,6 @@ window.SWIM_DATA = {
      "seconds": 104.85,
      "place": "57",
      "points": 78
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:14",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "00:46.99",
-     "seedSeconds": 46.99
     },
     {
      "date": "2026-12-04",
@@ -1828724,13 +1829474,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:56",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "04:00.32",
+     "seconds": 240.32,
+     "place": "2",
+     "points": 92
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:46.31",
+     "seconds": 46.31,
+     "place": "46",
+     "points": 79
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אלון·זטלמן": {
    "id": "2014|אלון·זטלמן",
@@ -1829164,22 +1829927,6 @@ window.SWIM_DATA = {
      "seconds": 102.99,
      "place": "56",
      "points": 82
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "00:49.80",
-     "seedSeconds": 49.8
     },
     {
      "date": "2026-12-04",
@@ -1829189,13 +1829936,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "00:55.57",
-     "seedSeconds": 55.57
+     "timeStr": "00:49.56",
+     "seconds": 49.56,
+     "place": "9",
+     "points": 88
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:44.79",
+     "seconds": 44.79,
+     "place": "39",
+     "points": 87
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אמין·ג'ראייסי": {
    "id": "2017|אמין·ג'ראייסי",
@@ -1829872,9 +1830632,7 @@ window.SWIM_DATA = {
      "seconds": 102.04,
      "place": "55",
      "points": 84
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1829883,11 +1830641,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "00:50.27",
-     "seedSeconds": 50.27
+     "timeStr": "00:43.56",
+     "seconds": 43.56,
+     "place": "35",
+     "points": 95
     },
     {
      "date": "2026-12-04",
@@ -1829897,13 +1830654,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:29",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:59.28",
+     "seconds": 59.28,
+     "place": "9",
+     "points": 74
     }
-   ]
+   ],
+   "future": []
   },
   "2016|יוסף·שחאדה": {
    "id": "2016|יוסף·שחאדה",
@@ -1830196,9 +1830953,7 @@ window.SWIM_DATA = {
      "seconds": 46.52,
      "place": "28",
      "points": 78
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1830207,11 +1830962,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:14",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "00:46.52",
-     "seedSeconds": 46.52
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
     },
     {
      "date": "2026-12-04",
@@ -1830221,13 +1830975,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:24",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "17",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2017|מוסא·סלאמה": {
    "id": "2017|מוסא·סלאמה",
@@ -1831036,22 +1831790,6 @@ window.SWIM_DATA = {
      "seconds": 40.03,
      "place": "8",
      "points": 185
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:07",
-     "heat": "7",
-     "lane": "2",
-     "seedStr": "00:40.03",
-     "seedSeconds": 40.03
     },
     {
      "date": "2026-12-04",
@@ -1831061,13 +1831799,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:02",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "03:39.57",
-     "seedSeconds": 219.57
+     "timeStr": "03:22.08",
+     "seconds": 202.08,
+     "place": "2",
+     "points": 281
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:39.79",
+     "seconds": 39.79,
+     "place": "15",
+     "points": 188
     }
-   ]
+   ],
+   "future": []
   },
   "2011|אדם·הרלב·פרדקין": {
    "id": "2011|אדם·הרלב·פרדקין",
@@ -1831462,9 +1832213,7 @@ window.SWIM_DATA = {
      "seconds": 51.04,
      "place": "25",
      "points": 98
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1831473,13 +1832222,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:05",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "00:48.66",
-     "seedSeconds": 48.66
+     "timeStr": "00:56.05",
+     "seconds": 56.05,
+     "place": "47",
+     "points": 67
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אבראהים·ראם": {
    "id": "2015|אבראהים·ראם",
@@ -1831579,9 +1832328,7 @@ window.SWIM_DATA = {
      "seconds": 39.38,
      "place": "50",
      "points": 129
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1831590,13 +1832337,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:15",
-     "heat": "7",
-     "lane": "6",
-     "seedStr": "00:38.50",
-     "seedSeconds": 38.5
+     "timeStr": "00:36.66",
+     "seconds": 36.66,
+     "place": "22",
+     "points": 159
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אחמד·סייד·עומרי": {
    "id": "2013|אחמד·סייד·עומרי",
@@ -1831989,38 +1832736,35 @@ window.SWIM_DATA = {
      "seconds": 59.46,
      "place": "7",
      "points": 108
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:27",
-     "heat": "6",
-     "lane": "7",
-     "seedStr": "01:02.55",
-     "seedSeconds": 62.55
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:35",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:39.95",
+     "seconds": 99.95,
+     "place": "61",
+     "points": 127
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:51.63",
+     "seconds": 51.63,
+     "place": "37",
+     "points": 116
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דניאל·סוקול": {
    "id": "2010|דניאל·סוקול",
@@ -1833135,6 +1833879,19 @@ window.SWIM_DATA = {
      "seconds": 30.55,
      "place": "45",
      "points": 417
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "02:43.60",
+     "seconds": 163.6,
+     "place": "2",
+     "points": 410
     }
    ],
    "future": []
@@ -1833914,9 +1834671,7 @@ window.SWIM_DATA = {
      "seconds": 217.98,
      "place": "72",
      "points": 92
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1833925,11 +1834680,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:12",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:42.05",
+     "seconds": 42.05,
+     "place": "32",
+     "points": 105
     },
     {
      "date": "2026-12-04",
@@ -1833939,13 +1834693,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:29",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:00.86",
+     "seconds": 60.86,
+     "place": "11",
+     "points": 68
     }
-   ]
+   ],
+   "future": []
   },
   "2013|גלי·וייס": {
    "id": "2013|גלי·וייס",
@@ -1836663,9 +1837417,7 @@ window.SWIM_DATA = {
      "seconds": 37.39,
      "place": "33",
      "points": 150
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1836674,13 +1837426,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:15",
-     "heat": "7",
-     "lane": "5",
-     "seedStr": "00:37.39",
-     "seedSeconds": 37.39
+     "timeStr": "00:40.89",
+     "seconds": 40.89,
+     "place": "28",
+     "points": 115
     }
-   ]
+   ],
+   "future": []
   },
   "2016|איאס·אסמאעיל": {
    "id": "2016|איאס·אסמאעיל",
@@ -1838217,6 +1838969,19 @@ window.SWIM_DATA = {
      "seconds": 33.88,
      "place": "105",
      "points": 305
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חזה",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "מתנ\"ס רמת הנגב",
+     "timeStr": "03:11.43",
+     "seconds": 191.43,
+     "place": "6",
+     "points": 331
     }
    ],
    "future": []
@@ -1838384,6 +1839149,45 @@ window.SWIM_DATA = {
      "seconds": 59.79,
      "place": "8",
      "points": 72
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:38.08",
+     "seconds": 98.08,
+     "place": "23",
+     "points": 95
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חזה",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "02:07.38",
+     "seconds": 127.38,
+     "place": "10",
+     "points": 81
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "00:41.65",
+     "seconds": 41.65,
+     "place": "23",
+     "points": 109
     }
    ],
    "future": []
@@ -1851522,9 +1852326,7 @@ window.SWIM_DATA = {
      "seconds": 200.77,
      "place": "26",
      "points": 131
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1851533,13 +1852335,13 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל דולפין נתניה",
-     "startTime": "12:19",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:55.12",
-     "seedSeconds": 115.12
+     "timeStr": "01:48.23",
+     "seconds": 108.23,
+     "place": "3",
+     "points": 133
     }
-   ]
+   ],
+   "future": []
   },
   "2017|דניאל·כהן": {
    "id": "2017|דניאל·כהן",
@@ -1852026,7 +1852828,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:06",
      "heat": "3",
-     "lane": "5",
+     "lane": "1",
      "seedStr": "00:46.15",
      "seedSeconds": 46.15
     },
@@ -1852038,9 +1852840,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:24",
-     "heat": "2",
-     "lane": "5",
+     "startTime": "17:26",
+     "heat": "3",
+     "lane": "6",
      "seedStr": "01:33.34",
      "seedSeconds": 93.34
     }
@@ -1852517,9 +1853319,7 @@ window.SWIM_DATA = {
      "seconds": 55.64,
      "place": "16",
      "points": 90
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1852528,11 +1853328,10 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:17",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "01:28.88",
-     "seedSeconds": 88.88
+     "timeStr": "01:28.65 NMin",
+     "seconds": null,
+     "place": "6",
+     "points": 129
     },
     {
      "date": "2026-12-05",
@@ -1852542,13 +1853341,13 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:34",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "00:39.14",
-     "seedSeconds": 39.14
+     "timeStr": "00:38.59 NMin",
+     "seconds": null,
+     "place": "3",
+     "points": 137
     }
-   ]
+   ],
+   "future": []
   },
   "2016|קירה·קריוצקוב": {
    "id": "2016|קירה·קריוצקוב",
@@ -1854947,38 +1855746,35 @@ window.SWIM_DATA = {
      "seconds": 36.84,
      "place": "6",
      "points": 237
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:26",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:40",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:24.43",
+     "seconds": 84.43,
+     "place": "42",
+     "points": 210
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:44.97",
+     "seconds": 44.97,
+     "place": "22",
+     "points": 176
     }
-   ]
+   ],
+   "future": []
   },
   "2015|זגר·נעמי": {
    "id": "2015|זגר·נעמי",
@@ -1858517,9 +1859313,7 @@ window.SWIM_DATA = {
      "seconds": 44.06,
      "place": "10",
      "points": 139
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1858528,13 +1859322,13 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:35",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:44.06",
-     "seedSeconds": 44.06
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2017|מחאמיד·ניל": {
    "id": "2017|מחאמיד·ניל",
@@ -1859077,9 +1859871,7 @@ window.SWIM_DATA = {
      "seconds": 28.78,
      "place": "8",
      "points": 330
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1859088,13 +1859880,13 @@ window.SWIM_DATA = {
      "category": "גברים 15-99",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:45",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:28.78",
-     "seedSeconds": 28.78
+     "timeStr": "00:28.72",
+     "seconds": 28.72,
+     "place": "2",
+     "points": 332
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דוידוביץ·מיכאל": {
    "id": "2010|דוידוביץ·מיכאל",
@@ -1859194,9 +1859986,7 @@ window.SWIM_DATA = {
      "seconds": 28.57,
      "place": "7",
      "points": 337
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1859205,13 +1859995,13 @@ window.SWIM_DATA = {
      "category": "גברים 15-99",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:45",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:28.57",
-     "seedSeconds": 28.57
+     "timeStr": "00:28.27",
+     "seconds": 28.27,
+     "place": "1",
+     "points": 348
     }
-   ]
+   ],
+   "future": []
   },
   "2009|איתן·בר·טל": {
    "id": "2009|איתן·בר·טל",
@@ -1859537,9 +1860327,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1859548,13 +1860336,13 @@ window.SWIM_DATA = {
      "category": "גברים 15-99",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:45",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "00:34.75",
-     "seedSeconds": 34.75
+     "timeStr": "00:35.02",
+     "seconds": 35.02,
+     "place": "3",
+     "points": 183
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אמיר·טיארה": {
    "id": "2016|אמיר·טיארה",
@@ -1860277,9 +1861065,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1860288,13 +1861074,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:37",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "00:47.48",
-     "seedSeconds": 47.48
+     "timeStr": "00:55.11 NMin",
+     "seconds": null,
+     "place": "12",
+     "points": 47
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אבו·ודיע·עטא": {
    "id": "2017|אבו·ודיע·עטא",
@@ -1860648,9 +1861434,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1860659,13 +1861443,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:41",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "00:47.46",
-     "seedSeconds": 47.46
+     "timeStr": "00:47.89 NMin",
+     "seconds": null,
+     "place": "7",
+     "points": 71
     }
-   ]
+   ],
+   "future": []
   },
   "2017|ורד·עאשור": {
    "id": "2017|ורד·עאשור",
@@ -1862237,9 +1863021,7 @@ window.SWIM_DATA = {
      "seconds": 33.67,
      "place": "16",
      "points": 206
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1862248,13 +1863030,13 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:43",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "00:33.67",
-     "seedSeconds": 33.67
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "7",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גריבסקי·טל": {
    "id": "2012|גריבסקי·טל",
@@ -1865313,22 +1866095,6 @@ window.SWIM_DATA = {
      "seconds": 92.23,
      "place": "22",
      "points": 161
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חזה",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:26",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
@@ -1865338,13 +1866104,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:38",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:28.33",
+     "seconds": 208.33,
+     "place": "10",
+     "points": 148
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חזה",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:53.73",
+     "seconds": 53.73,
+     "place": "5",
+     "points": 147
     }
-   ]
+   ],
+   "future": []
   },
   "2003|בר·גוטמן": {
    "id": "2003|בר·גוטמן",
@@ -1867682,9 +1868461,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:16",
-     "heat": "4",
-     "lane": "1",
+     "startTime": "17:14",
+     "heat": "3",
+     "lane": "4",
      "seedStr": "01:27.93",
      "seedSeconds": 87.93
     }
@@ -1868615,38 +1869394,35 @@ window.SWIM_DATA = {
      "seconds": 51.95,
      "place": "9",
      "points": 162
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:23",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:45",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:44.78",
-     "seedSeconds": 104.78
+     "timeStr": "01:30.78",
+     "seconds": 90.78,
+     "place": "51",
+     "points": 169
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:46.66",
+     "seconds": 46.66,
+     "place": "26",
+     "points": 158
     }
-   ]
+   ],
+   "future": []
   },
   "2017|גולברג·תומר": {
    "id": "2017|גולברג·תומר",
@@ -1869574,7 +1870350,7 @@ window.SWIM_DATA = {
      "club": "מכבי תל אביב",
      "startTime": "17:24",
      "heat": "2",
-     "lane": "1",
+     "lane": "2",
      "seedStr": "01:50.67",
      "seedSeconds": 110.67
     }
@@ -1869743,9 +1870519,7 @@ window.SWIM_DATA = {
      "seconds": 40.06,
      "place": "25",
      "points": 122
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1869754,11 +1870528,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:05",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:43.42 NMin",
+     "seconds": null,
+     "place": "7",
+     "points": 102
     },
     {
      "date": "2026-12-05",
@@ -1869768,13 +1870541,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:37",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "00:40.06",
-     "seedSeconds": 40.06
+     "timeStr": "00:37.79 NMin",
+     "seconds": null,
+     "place": "11",
+     "points": 146
     }
-   ]
+   ],
+   "future": []
   },
   "2018|איידן·חייק": {
    "id": "2018|איידן·חייק",
@@ -1869966,7 +1870739,7 @@ window.SWIM_DATA = {
      "club": "מכבי תל אביב",
      "startTime": "16:56",
      "heat": "3",
-     "lane": "5",
+     "lane": "1",
      "seedStr": "01:06.32",
      "seedSeconds": 66.32
     }
@@ -1870069,9 +1870842,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "16:55",
-     "heat": "2",
-     "lane": "5",
+     "startTime": "16:56",
+     "heat": "3",
+     "lane": "6",
      "seedStr": "01:33.21",
      "seedSeconds": 93.21
     }
@@ -1872620,9 +1873393,7 @@ window.SWIM_DATA = {
      "seconds": 103.15,
      "place": "25",
      "points": 115
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1872631,11 +1873402,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:05",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "00:48.09",
-     "seedSeconds": 48.09
+     "timeStr": "00:44.45",
+     "seconds": 44.45,
+     "place": "31",
+     "points": 135
     },
     {
      "date": "2026-12-04",
@@ -1872645,13 +1873415,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:21",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:56.71",
+     "seconds": 56.71,
+     "place": "8",
+     "points": 75
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אדם·ולד·נמיקין": {
    "id": "2017|אדם·ולד·נמיקין",
@@ -1873160,9 +1873930,7 @@ window.SWIM_DATA = {
      "seconds": 99.92,
      "place": "54",
      "points": 90
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1873171,11 +1873939,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:15",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "00:42.45",
-     "seedSeconds": 42.45
+     "timeStr": "00:40.89",
+     "seconds": 40.89,
+     "place": "28",
+     "points": 115
     },
     {
      "date": "2026-12-04",
@@ -1873185,13 +1873952,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:29",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:53.69",
+     "seconds": 53.69,
+     "place": "6",
+     "points": 100
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אריאל·דוד·קוטלרבסקי": {
    "id": "2015|אריאל·דוד·קוטלרבסקי",
@@ -1873875,9 +1874642,7 @@ window.SWIM_DATA = {
      "seconds": 239.43,
      "place": "84",
      "points": 69
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1873886,11 +1874651,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "00:49.33",
-     "seedSeconds": 49.33
+     "timeStr": "00:45.88",
+     "seconds": 45.88,
+     "place": "44",
+     "points": 81
     },
     {
      "date": "2026-12-04",
@@ -1873900,13 +1874664,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:24",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:57.36",
+     "seconds": 57.36,
+     "place": "10",
+     "points": 51
     }
-   ]
+   ],
+   "future": []
   },
   "2016|קארוט·רוי": {
    "id": "2016|קארוט·רוי",
@@ -1874748,9 +1875512,7 @@ window.SWIM_DATA = {
      "seconds": 55.8,
      "place": "29",
      "points": 75
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1874759,13 +1875521,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:05",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "00:55.84",
-     "seedSeconds": 55.84
+     "timeStr": "00:48.84",
+     "seconds": 48.84,
+     "place": "38",
+     "points": 102
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אבו·אילול·עואד": {
    "id": "2017|אבו·אילול·עואד",
@@ -1874887,9 +1875649,7 @@ window.SWIM_DATA = {
      "seconds": 97.77,
      "place": "17",
      "points": 147
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1874898,13 +1875658,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:06",
-     "heat": "6",
-     "lane": "4",
-     "seedStr": "00:41.12",
-     "seedSeconds": 41.12
+     "timeStr": "00:39.00",
+     "seconds": 39.0,
+     "place": "13",
+     "points": 200
     }
-   ]
+   ],
+   "future": []
   },
   "2016|איבראהים·טאליה": {
    "id": "2016|איבראהים·טאליה",
@@ -1874978,9 +1875738,7 @@ window.SWIM_DATA = {
      "seconds": 40.86,
      "place": "39",
      "points": 174
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1874989,13 +1875747,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:07",
-     "heat": "7",
-     "lane": "1",
-     "seedStr": "00:40.59",
-     "seedSeconds": 40.59
+     "timeStr": "00:39.08",
+     "seconds": 39.08,
+     "place": "14",
+     "points": 199
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אבו·ראפע·תיאם": {
    "id": "2016|אבו·ראפע·תיאם",
@@ -1875145,9 +1875903,7 @@ window.SWIM_DATA = {
      "seconds": 107.43,
      "place": "58",
      "points": 80
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1875156,13 +1875912,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:14",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "00:47.82",
-     "seedSeconds": 47.82
+     "timeStr": "00:42.09",
+     "seconds": 42.09,
+     "place": "33",
+     "points": 105
     }
-   ]
+   ],
+   "future": []
   },
   "2015|היווין·וילי": {
    "id": "2015|היווין·וילי",
@@ -1875312,9 +1876068,7 @@ window.SWIM_DATA = {
      "seconds": 101.27,
      "place": "78",
      "points": 96
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1875323,13 +1876077,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:15",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "00:40.95",
-     "seedSeconds": 40.95
+     "timeStr": "00:39.95",
+     "seconds": 39.95,
+     "place": "25",
+     "points": 123
     }
-   ]
+   ],
+   "future": []
   },
   "2018|גבארין·רולא": {
    "id": "2018|גבארין·רולא",
@@ -1878219,38 +1878973,35 @@ window.SWIM_DATA = {
      "seconds": 59.27,
      "place": "5",
      "points": 74
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:40",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "01:01.09",
-     "seedSeconds": 61.09
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:38.38",
+     "seconds": 98.38,
+     "place": "77",
+     "points": 94
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:48.02",
+     "seconds": 48.02,
+     "place": "32",
+     "points": 97
     }
-   ]
+   ],
+   "future": []
   },
   "2018|אופק·לי": {
    "id": "2018|אופק·לי",
@@ -1878400,38 +1879151,35 @@ window.SWIM_DATA = {
      "seconds": 60.0,
      "place": "6",
      "points": 71
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:39",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "01:01.56",
-     "seedSeconds": 61.56
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:37.70",
+     "seconds": 97.7,
+     "place": "76",
+     "points": 96
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:49.91",
+     "seconds": 49.91,
+     "place": "38",
+     "points": 86
     }
-   ]
+   ],
+   "future": []
   },
   "2018|אדרי·אמיתי": {
    "id": "2018|אדרי·אמיתי",
@@ -1878505,38 +1879253,35 @@ window.SWIM_DATA = {
      "seconds": 50.09,
      "place": "18",
      "points": 62
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:39",
-     "heat": "5",
-     "lane": "3",
-     "seedStr": "01:11.89",
-     "seedSeconds": 71.89
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:49.57",
+     "seconds": 109.57,
+     "place": "88",
+     "points": 68
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:52.91",
+     "seconds": 52.91,
+     "place": "45",
+     "points": 72
     }
-   ]
+   ],
+   "future": []
   },
   "2017|גולדמן·עמית": {
    "id": "2017|גולדמן·עמית",
@@ -1878738,38 +1879483,35 @@ window.SWIM_DATA = {
      "seconds": 62.36,
      "place": "8",
      "points": 64
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:42",
-     "heat": "7",
-     "lane": "7",
-     "seedStr": "00:51.00",
-     "seedSeconds": 51.0
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:27.44",
+     "seconds": 87.44,
+     "place": "63",
+     "points": 134
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:51.74",
+     "seconds": 51.74,
+     "place": "43",
+     "points": 78
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אלינור·בונפיל": {
    "id": "2016|אלינור·בונפיל",
@@ -1885525,9 +1886267,7 @@ window.SWIM_DATA = {
      "seconds": 28.44,
      "place": "42",
      "points": 342
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1885536,13 +1886276,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי קרית ביאליק",
-     "startTime": "10:56",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "02:31.66",
-     "seedSeconds": 151.66
+     "timeStr": "02:33.92",
+     "seconds": 153.92,
+     "place": "1",
+     "points": 353
     }
-   ]
+   ],
+   "future": []
   },
   "2010|דניאל·מיסליצקי": {
    "id": "2010|דניאל·מיסליצקי",
@@ -1885727,6 +1886467,32 @@ window.SWIM_DATA = {
      "seconds": 36.07,
      "place": "22",
      "points": 292
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 גב",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ערד",
+     "timeStr": "02:59.67",
+     "seconds": 179.67,
+     "place": "3",
+     "points": 283
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ערד",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     }
    ],
    "future": []
@@ -1887868,36 +1888634,32 @@ window.SWIM_DATA = {
      "seconds": 41.8,
      "place": "24",
      "points": 187
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:55",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:09",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "01:42.75",
-     "seedSeconds": 102.75
+     "timeStr": "01:35.68",
+     "seconds": 95.68,
+     "place": "20",
+     "points": 167
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "03:16.92",
+     "seconds": 196.92,
+     "place": "26",
+     "points": 235
     },
     {
      "date": "2026-12-05",
@@ -1887907,11 +1888669,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:27",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:16.90",
+     "seconds": 76.9,
+     "place": "8",
+     "points": 279
     },
     {
      "date": "2026-12-05",
@@ -1887921,11 +1888682,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:46",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "01:42.75",
-     "seedSeconds": 102.75
+     "timeStr": "01:36.58",
+     "seconds": 96.58,
+     "place": "5",
+     "points": 162
     },
     {
      "date": "2026-12-05",
@@ -1887935,13 +1888695,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:39",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "00:37.39",
-     "seedSeconds": 37.39
+     "timeStr": "00:34.36",
+     "seconds": 34.36,
+     "place": "8",
+     "points": 293
     }
-   ]
+   ],
+   "future": []
   },
   "2014|מינייב·מרגריטה": {
    "id": "2014|מינייב·מרגריטה",
@@ -1888106,36 +1888866,32 @@ window.SWIM_DATA = {
      "seconds": 104.92,
      "place": "29",
      "points": 209
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "17:39",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:09",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:58.66",
+     "seconds": 118.66,
+     "place": "25",
+     "points": 87
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "03:29.41",
+     "seconds": 209.41,
+     "place": "13",
+     "points": 179
     },
     {
      "date": "2026-12-05",
@@ -1888145,11 +1888901,10 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:09",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "9",
+     "points": 0
     },
     {
      "date": "2026-12-05",
@@ -1888159,13 +1888914,13 @@ window.SWIM_DATA = {
      "category": "בנות 13",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:25",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "01:44.92",
-     "seedSeconds": 104.92
+     "timeStr": "01:40.96",
+     "seconds": 100.96,
+     "place": "3",
+     "points": 235
     }
-   ]
+   ],
+   "future": []
   },
   "2013|ליאת·ליבסטר": {
    "id": "2013|ליאת·ליבסטר",
@@ -1889451,7 +1890206,7 @@ window.SWIM_DATA = {
      "club": "מכבי תל אביב",
      "startTime": "16:59",
      "heat": "1",
-     "lane": "5",
+     "lane": "4",
      "seedStr": "NT",
      "seedSeconds": null
     }
@@ -1889593,9 +1890348,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:07",
-     "heat": "4",
-     "lane": "6",
+     "startTime": "17:05",
+     "heat": "2",
+     "lane": "5",
      "seedStr": "NT",
      "seedSeconds": null
     }
@@ -1892041,9 +1892796,7 @@ window.SWIM_DATA = {
      "seconds": 45.65,
      "place": "48",
      "points": 125
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1892052,13 +1892805,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי רמת הגולן",
-     "startTime": "10:06",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "00:45.65",
-     "seedSeconds": 45.65
+     "timeStr": "00:40.59",
+     "seconds": 40.59,
+     "place": "18",
+     "points": 177
     }
-   ]
+   ],
+   "future": []
   },
   "2012|אדוארד·אלולי·עבד": {
    "id": "2012|אדוארד·אלולי·עבד",
@@ -1892879,22 +1893632,6 @@ window.SWIM_DATA = {
      "seconds": 94.77,
      "place": "15",
      "points": 29
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:03",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:07.91",
-     "seedSeconds": 67.91
     },
     {
      "date": "2026-12-04",
@@ -1892904,13 +1893641,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:33",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "01:06.31",
-     "seedSeconds": 66.31
+     "timeStr": "01:20.34",
+     "seconds": 80.34,
+     "place": "14",
+     "points": 30
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:59.38",
+     "seconds": 59.38,
+     "place": "49",
+     "points": 56
     }
-   ]
+   ],
+   "future": []
   },
   "2017|גלי·סיבוני": {
    "id": "2017|גלי·סיבוני",
@@ -1893034,9 +1893784,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "33",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1893045,11 +1893793,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:02",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:12.59",
+     "seconds": 72.59,
+     "place": "54",
+     "points": 31
     },
     {
      "date": "2026-12-04",
@@ -1893059,13 +1893806,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:26",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:09.31",
+     "seconds": 69.31,
+     "place": "11",
+     "points": 68
     }
-   ]
+   ],
+   "future": []
   },
   "2018|גנקין·יובל": {
    "id": "2018|גנקין·יובל",
@@ -1893163,9 +1893910,7 @@ window.SWIM_DATA = {
      "seconds": 47.19,
      "place": "4",
      "points": 86
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1893174,11 +1893919,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "5",
-     "lane": "4",
-     "seedStr": "00:49.26",
-     "seedSeconds": 49.26
+     "timeStr": "00:45.56",
+     "seconds": 45.56,
+     "place": "41",
+     "points": 83
     },
     {
      "date": "2026-12-04",
@@ -1893188,13 +1893932,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:22",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:01.02",
+     "seconds": 61.02,
+     "place": "12",
+     "points": 42
     }
-   ]
+   ],
+   "future": []
   },
   "2018|איתי·פדלון": {
    "id": "2018|איתי·פדלון",
@@ -1893255,22 +1893999,6 @@ window.SWIM_DATA = {
      "seconds": 68.62,
      "place": "4",
      "points": 54
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:14",
-     "heat": "6",
-     "lane": "8",
-     "seedStr": "00:48.41",
-     "seedSeconds": 48.41
     },
     {
      "date": "2026-12-04",
@@ -1893280,13 +1894008,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:59.32",
-     "seedSeconds": 59.32
+     "timeStr": "00:55.19",
+     "seconds": 55.19,
+     "place": "13",
+     "points": 64
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:44.81",
+     "seconds": 44.81,
+     "place": "40",
+     "points": 87
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אלה·בלמס·קלרה": {
    "id": "2017|אלה·בלמס·קלרה",
@@ -1893397,9 +1894138,7 @@ window.SWIM_DATA = {
      "seconds": 69.53,
      "place": "3",
      "points": 73
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1893408,11 +1894147,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:00",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "55",
+     "points": 0
     },
     {
      "date": "2026-12-04",
@@ -1893422,13 +1894160,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:26",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:15.84",
-     "seedSeconds": 75.84
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "12",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2017|איתן·סד": {
    "id": "2017|איתן·סד",
@@ -1893541,22 +1894279,6 @@ window.SWIM_DATA = {
      "seconds": 106.66,
      "place": "60",
      "points": 74
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "00:51.72",
-     "seedSeconds": 51.72
     },
     {
      "date": "2026-12-04",
@@ -1893566,13 +1894288,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "11:06",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "04:28.30",
+     "seconds": 268.3,
+     "place": "4",
+     "points": 89
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:44.19",
+     "seconds": 44.19,
+     "place": "38",
+     "points": 91
     }
-   ]
+   ],
+   "future": []
   },
   "2018|אמיר·סרחאן": {
    "id": "2018|אמיר·סרחאן",
@@ -1893633,9 +1894368,7 @@ window.SWIM_DATA = {
      "seconds": 78.81,
      "place": "6",
      "points": 35
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1893644,11 +1894377,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:13",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "01:05.36",
-     "seedSeconds": 65.36
+     "timeStr": "00:50.70",
+     "seconds": 50.7,
+     "place": "57",
+     "points": 60
     },
     {
      "date": "2026-12-04",
@@ -1893658,13 +1894390,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:30",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "01:12.92",
-     "seedSeconds": 72.92
+     "timeStr": "01:06.97",
+     "seconds": 66.97,
+     "place": "12",
+     "points": 51
     }
-   ]
+   ],
+   "future": []
   },
   "1983|איזנברג·ארז": {
    "id": "1983|איזנברג·ארז",
@@ -1908126,38 +1908858,35 @@ window.SWIM_DATA = {
      "seconds": 104.32,
      "place": "75",
      "points": 105
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:10",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:25.65",
+     "seconds": 85.65,
+     "place": "59",
+     "points": 143
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:19",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:48.60",
+     "seconds": 108.6,
+     "place": "40",
+     "points": 84
     }
-   ]
+   ],
+   "future": []
   },
   "2015|עידו·רוזנפלד": {
    "id": "2015|עידו·רוזנפלד",
@@ -1908587,38 +1909316,35 @@ window.SWIM_DATA = {
      "seconds": 111.25,
      "place": "83",
      "points": 86
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:37",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:10",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:33.90",
+     "seconds": 93.9,
+     "place": "71",
+     "points": 108
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:50.75",
+     "seconds": 50.75,
+     "place": "42",
+     "points": 82
     }
-   ]
+   ],
+   "future": []
   },
   "2016|זחאיכה·מוחמד": {
    "id": "2016|זחאיכה·מוחמד",
@@ -1909074,38 +1909800,35 @@ window.SWIM_DATA = {
      "seconds": 56.56,
      "place": "5",
      "points": 126
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:23",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:35",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:48.44",
+     "seconds": 108.44,
+     "place": "70",
+     "points": 99
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:50.33",
+     "seconds": 50.33,
+     "place": "34",
+     "points": 125
     }
-   ]
+   ],
+   "future": []
   },
   "2017|גוטלר·ירדן": {
    "id": "2017|גוטלר·ירדן",
@@ -1910081,24 +1910804,22 @@ window.SWIM_DATA = {
      "seconds": 56.27,
      "place": "4",
      "points": 73
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "50 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "15:20",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:59.29",
+     "seconds": 59.29,
+     "place": "51",
+     "points": 77
     }
-   ]
+   ],
+   "future": []
   },
   "2018|אסמאא·חסן": {
    "id": "2018|אסמאא·חסן",
@@ -1910360,38 +1911081,35 @@ window.SWIM_DATA = {
      "seconds": 54.47,
      "place": "4",
      "points": 141
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:23",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:35",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:29.00",
+     "seconds": 89.0,
+     "place": "48",
+     "points": 179
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:46.97",
+     "seconds": 46.97,
+     "place": "28",
+     "points": 154
     }
-   ]
+   ],
+   "future": []
   },
   "2017|רונה·רפאלין": {
    "id": "2017|רונה·רפאלין",
@@ -1910452,38 +1911170,35 @@ window.SWIM_DATA = {
      "seconds": 59.89,
      "place": "8",
      "points": 106
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:37",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:39.81",
+     "seconds": 99.81,
+     "place": "60",
+     "points": 127
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:35",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "04:04.00",
+     "seconds": 244.0,
+     "place": "17",
+     "points": 113
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אילאן·מרעי": {
    "id": "2017|אילאן·מרעי",
@@ -1910581,38 +1911296,35 @@ window.SWIM_DATA = {
      "seconds": 61.72,
      "place": "9",
      "points": 97
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:23",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:37",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:42.68",
+     "seconds": 102.68,
+     "place": "64",
+     "points": 117
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:49.84",
+     "seconds": 49.84,
+     "place": "33",
+     "points": 129
     }
-   ]
+   ],
+   "future": []
   },
   "2017|גיל·הראל": {
    "id": "2017|גיל·הראל",
@@ -1910773,38 +1911485,35 @@ window.SWIM_DATA = {
      "seconds": 46.87,
      "place": "8",
      "points": 150
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:36",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:07",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:28.80",
+     "seconds": 88.8,
+     "place": "67",
+     "points": 128
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:45.28",
+     "seconds": 45.28,
+     "place": "23",
+     "points": 116
     }
-   ]
+   ],
+   "future": []
   },
   "2017|עמנואל·קונסטנטינו": {
    "id": "2017|עמנואל·קונסטנטינו",
@@ -1911074,38 +1911783,35 @@ window.SWIM_DATA = {
      "seconds": 54.31,
      "place": "2",
      "points": 142
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:40",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:46.97",
+     "seconds": 106.97,
+     "place": "69",
+     "points": 103
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:35",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "04:13.94",
+     "seconds": 253.94,
+     "place": "18",
+     "points": 100
     }
-   ]
+   ],
+   "future": []
   },
   "2017|לאונוב·מיכאל": {
    "id": "2017|לאונוב·מיכאל",
@@ -1911164,38 +1911870,35 @@ window.SWIM_DATA = {
      "seconds": 47.88,
      "place": "16",
      "points": 71
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:37",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:07",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:43.59",
+     "seconds": 103.59,
+     "place": "81",
+     "points": 81
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:56.99",
+     "seconds": 56.99,
+     "place": "52",
+     "points": 58
     }
-   ]
+   ],
+   "future": []
   },
   "2017|דיוון·חנג'ר": {
    "id": "2017|דיוון·חנג'ר",
@@ -1911547,38 +1912250,35 @@ window.SWIM_DATA = {
      "seconds": 147.73,
      "place": "36",
      "points": 416
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:59",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "03:01.41",
-     "seedSeconds": 181.41
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:09",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:27.73",
+     "seconds": 87.73,
+     "place": "14",
+     "points": 216
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:53.01",
+     "seconds": 173.01,
+     "place": "17",
+     "points": 347
     }
-   ]
+   ],
+   "future": []
   },
   "2010|אנסטסיה·לוסקי": {
    "id": "2010|אנסטסיה·לוסקי",
@@ -1914123,9 +1914823,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "20",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1914134,13 +1914832,13 @@ window.SWIM_DATA = {
      "category": "בנות 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:35",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "6",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2013|איתן·פבלוב": {
    "id": "2013|איתן·פבלוב",
@@ -1914175,9 +1914873,7 @@ window.SWIM_DATA = {
      "seconds": 32.37,
      "place": "12",
      "points": 232
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1914186,13 +1914882,13 @@ window.SWIM_DATA = {
      "category": "בנים 14",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:43",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:31.70",
-     "seedSeconds": 31.7
+     "timeStr": "00:32.72",
+     "seconds": 32.72,
+     "place": "6",
+     "points": 224
     }
-   ]
+   ],
+   "future": []
   },
   "2012|מובין·עוויסאת": {
    "id": "2012|מובין·עוויסאת",
@@ -1914227,9 +1914923,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1914238,13 +1914932,13 @@ window.SWIM_DATA = {
      "category": "גברים 15-99",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:45",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "00:33.06",
-     "seedSeconds": 33.06
+     "timeStr": "00:36.03",
+     "seconds": 36.03,
+     "place": "4",
+     "points": 168
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אלפסי·אריאל·קמחי": {
    "id": "2014|אלפסי·אריאל·קמחי",
@@ -1914279,9 +1914973,7 @@ window.SWIM_DATA = {
      "seconds": 36.44,
      "place": "19",
      "points": 162
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1914290,13 +1914982,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:42",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "00:35.00",
-     "seedSeconds": 35.0
+     "timeStr": "00:38.60 NMin",
+     "seconds": null,
+     "place": "6",
+     "points": 137
     }
-   ]
+   ],
+   "future": []
   },
   "2014|גבאי·ניתאי": {
    "id": "2014|גבאי·ניתאי",
@@ -1914405,9 +1915097,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1914416,13 +1915106,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:42",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "00:38.00",
-     "seedSeconds": 38.0
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "8",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אדם·עוויסאת": {
    "id": "2014|אדם·עוויסאת",
@@ -1914457,9 +1915147,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1914468,13 +1915156,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:41",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:38.55",
-     "seedSeconds": 38.55
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "8",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|דניאל·כרמי·מזרחי": {
    "id": "2016|דניאל·כרמי·מזרחי",
@@ -1914890,22 +1915578,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "31",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:12",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
@@ -1914915,13 +1915587,26 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:48.22",
+     "seconds": 48.22,
+     "place": "8",
+     "points": 96
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:34.75",
+     "seconds": 34.75,
+     "place": "20",
+     "points": 187
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אקופיאן·אריאל": {
    "id": "2014|אקופיאן·אריאל",
@@ -1914995,38 +1915680,35 @@ window.SWIM_DATA = {
      "seconds": 40.52,
      "place": "13",
      "points": 241
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:30",
-     "heat": "8",
-     "lane": "1",
-     "seedStr": "00:40.52",
-     "seedSeconds": 40.52
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:55",
-     "heat": "9",
-     "lane": "6",
-     "seedStr": "01:12.48",
-     "seedSeconds": 72.48
+     "timeStr": "01:11.77",
+     "seconds": 71.77,
+     "place": "21",
+     "points": 343
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:39.03",
+     "seconds": 39.03,
+     "place": "12",
+     "points": 270
     }
-   ]
+   ],
+   "future": []
   },
   "2016|נאשף·סארה": {
    "id": "2016|נאשף·סארה",
@@ -1915087,50 +1915769,32 @@ window.SWIM_DATA = {
      "seconds": 116.24,
      "place": "10",
      "points": 154
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:50",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:09",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:19.38",
+     "seconds": 139.38,
+     "place": "27",
+     "points": 54
     },
     {
-     "date": "2026-12-05",
-     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
-     "compId": 15889,
-     "event": "100 חופשי",
-     "category": "בנות 11",
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:15",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "01:35.20",
-     "seedSeconds": 95.2
+     "timeStr": "03:49.13",
+     "seconds": 229.13,
+     "place": "31",
+     "points": 149
     },
     {
      "date": "2026-12-05",
@@ -1915140,11 +1915804,23 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "11:55",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:40.31",
-     "seedSeconds": 100.31
+     "timeStr": "01:44.28",
+     "seconds": 104.28,
+     "place": "5",
+     "points": 139
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+     "compId": 15889,
+     "event": "100 חופשי",
+     "category": "בנות 11",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:32.84 NMin",
+     "seconds": null,
+     "place": "3",
+     "points": 158
     },
     {
      "date": "2026-12-05",
@@ -1915154,13 +1915830,13 @@ window.SWIM_DATA = {
      "category": "בנות 11",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "12:17",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "01:56.24",
-     "seedSeconds": 116.24
+     "timeStr": "01:56.79",
+     "seconds": 116.79,
+     "place": "1",
+     "points": 152
     }
-   ]
+   ],
+   "future": []
   },
   "2016|טולסטונוג·מיה": {
    "id": "2016|טולסטונוג·מיה",
@@ -1915195,38 +1915871,35 @@ window.SWIM_DATA = {
      "seconds": 116.41,
      "place": "65",
      "points": 106
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:40",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:31.80",
+     "seconds": 91.8,
+     "place": "53",
+     "points": 164
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:39",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:20.37",
+     "seconds": 200.37,
+     "place": "10",
+     "points": 204
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אנדריצ'וק·מריה": {
    "id": "2014|אנדריצ'וק·מריה",
@@ -1915261,38 +1915934,35 @@ window.SWIM_DATA = {
      "seconds": 138.49,
      "place": "36",
      "points": 91
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:40",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:25.00",
+     "seconds": 85.0,
+     "place": "43",
+     "points": 206
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:39",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:52.77",
+     "seconds": 232.77,
+     "place": "14",
+     "points": 130
     }
-   ]
+   ],
+   "future": []
   },
   "2016|שורץ·תהל": {
    "id": "2016|שורץ·תהל",
@@ -1915327,38 +1915997,35 @@ window.SWIM_DATA = {
      "seconds": 125.25,
      "place": "66",
      "points": 85
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:40",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:46.48",
+     "seconds": 106.48,
+     "place": "68",
+     "points": 105
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:39",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "04:15.31",
+     "seconds": 255.31,
+     "place": "19",
+     "points": 98
     }
-   ]
+   ],
+   "future": []
   },
   "2016|מושקוביץ·שלי": {
    "id": "2016|מושקוביץ·שלי",
@@ -1915380,38 +1916047,35 @@ window.SWIM_DATA = {
      "seconds": 126.68,
      "place": "51",
      "points": 77
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:26",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:40",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "83",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:55.30",
+     "seconds": 55.3,
+     "place": "44",
+     "points": 94
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דניסוב·שגיא": {
    "id": "2012|דניסוב·שגיא",
@@ -1915446,38 +1916110,35 @@ window.SWIM_DATA = {
      "seconds": 80.2,
      "place": "31",
      "points": 232
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:12",
-     "heat": "5",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:07.60",
+     "seconds": 67.6,
+     "place": "20",
+     "points": 291
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:19",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:19.27",
+     "seconds": 79.27,
+     "place": "21",
+     "points": 218
     }
-   ]
+   ],
+   "future": []
   },
   "2016|אלכסנדר·קזנצב": {
    "id": "2016|אלכסנדר·קזנצב",
@@ -1915512,38 +1916173,35 @@ window.SWIM_DATA = {
      "seconds": 93.73,
      "place": "62",
      "points": 145
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 גב",
-     "category": "בנים 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:48",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "18:16",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:29.30",
+     "seconds": 89.3,
+     "place": "31",
+     "points": 152
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנים 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "03:00.78",
+     "seconds": 180.78,
+     "place": "17",
+     "points": 199
     }
-   ]
+   ],
+   "future": []
   },
   "2015|אדמסקי·אייזק": {
    "id": "2015|אדמסקי·אייזק",
@@ -1915617,38 +1916275,35 @@ window.SWIM_DATA = {
      "seconds": 36.63,
      "place": "34",
      "points": 160
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:43",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "00:44.37",
-     "seedSeconds": 44.37
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:10",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:19.14",
+     "seconds": 79.14,
+     "place": "51",
+     "points": 181
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:41.84",
+     "seconds": 41.84,
+     "place": "20",
+     "points": 147
     }
-   ]
+   ],
+   "future": []
   },
   "2014|דיוקס·ליאם": {
    "id": "2014|דיוקס·ליאם",
@@ -1915722,38 +1916377,35 @@ window.SWIM_DATA = {
      "seconds": 51.64,
      "place": "116",
      "points": 112
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:43",
-     "heat": "8",
-     "lane": "8",
-     "seedStr": "00:45.05",
-     "seedSeconds": 45.05
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:12",
-     "heat": "5",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:28.74",
+     "seconds": 88.74,
+     "place": "65",
+     "points": 129
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:41.79",
+     "seconds": 41.79,
+     "place": "19",
+     "points": 148
     }
-   ]
+   ],
+   "future": []
   },
   "2015|איקמן·לירוי": {
    "id": "2015|איקמן·לירוי",
@@ -1915775,38 +1916427,35 @@ window.SWIM_DATA = {
      "seconds": 102.58,
      "place": "57",
      "points": 104
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:37",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:10",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:24.23",
+     "seconds": 84.23,
+     "place": "57",
+     "points": 150
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:46.84",
+     "seconds": 46.84,
+     "place": "30",
+     "points": 105
     }
-   ]
+   ],
+   "future": []
   },
   "2015|דן·קרומהולץ": {
    "id": "2015|דן·קרומהולץ",
@@ -1915841,38 +1916490,35 @@ window.SWIM_DATA = {
      "seconds": 106.02,
      "place": "77",
      "points": 100
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:39",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:12",
-     "heat": "5",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "97",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "64",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|טל·שפירא": {
    "id": "2016|טל·שפירא",
@@ -1915907,38 +1916553,35 @@ window.SWIM_DATA = {
      "seconds": 117.98,
      "place": "34",
      "points": 102
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:07",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:35.19",
+     "seconds": 95.19,
+     "place": "72",
+     "points": 104
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:48",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "03:50.00",
+     "seconds": 230.0,
+     "place": "26",
+     "points": 96
     }
-   ]
+   ],
+   "future": []
   },
   "2014|נועם·ניב": {
    "id": "2014|נועם·ניב",
@@ -1916038,38 +1916681,35 @@ window.SWIM_DATA = {
      "seconds": 50.46,
      "place": "170",
      "points": 75
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:13",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "18:19",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "44",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "43",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|גולובקו·מארק": {
    "id": "2016|גולובקו·מארק",
@@ -1916104,38 +1916744,35 @@ window.SWIM_DATA = {
      "seconds": 121.15,
      "place": "37",
      "points": 95
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:37",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:10",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:35.56",
+     "seconds": 95.56,
+     "place": "74",
+     "points": 103
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:54.19",
+     "seconds": 54.19,
+     "place": "47",
+     "points": 67
     }
-   ]
+   ],
+   "future": []
   },
   "2014|אנה·דולינר": {
    "id": "2014|אנה·דולינר",
@@ -1916170,38 +1916807,35 @@ window.SWIM_DATA = {
      "seconds": 106.53,
      "place": "60",
      "points": 138
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:26",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:42",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:26.12",
+     "seconds": 86.12,
+     "place": "45",
+     "points": 198
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:46.13",
+     "seconds": 46.13,
+     "place": "24",
+     "points": 163
     }
-   ]
+   ],
+   "future": []
   },
   "2010|בן·קריב": {
    "id": "2010|בן·קריב",
@@ -1916262,38 +1916896,48 @@ window.SWIM_DATA = {
      "seconds": 68.37,
      "place": "4",
      "points": 374
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:39",
-     "heat": "5",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:30",
-     "heat": "12",
-     "lane": "4",
-     "seedStr": "01:00.06",
-     "seedSeconds": 60.06
+     "timeStr": "00:57.88",
+     "seconds": 57.88,
+     "place": "6",
+     "points": 464
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:32.00",
+     "seconds": 32.0,
+     "place": "7",
+     "points": 329
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:26.70",
+     "seconds": 26.7,
+     "place": "5",
+     "points": 414
     }
-   ]
+   ],
+   "future": []
   },
   "2012|דותן·ליאור": {
    "id": "2012|דותן·ליאור",
@@ -1916493,38 +1917137,35 @@ window.SWIM_DATA = {
      "seconds": 66.31,
      "place": "10",
      "points": 78
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:21",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:35",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:34.17",
+     "seconds": 94.17,
+     "place": "56",
+     "points": 151
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:47.50",
+     "seconds": 47.5,
+     "place": "30",
+     "points": 149
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אלכסנדרה·גריידי": {
    "id": "2017|אלכסנדרה·גריידי",
@@ -1916546,38 +1917187,35 @@ window.SWIM_DATA = {
      "seconds": 45.27,
      "place": "8",
      "points": 128
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:24",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:37",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:43.22",
+     "seconds": 103.22,
+     "place": "65",
+     "points": 115
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:52.94",
+     "seconds": 52.94,
+     "place": "39",
+     "points": 108
     }
-   ]
+   ],
+   "future": []
   },
   "2017|שומרוני·שקד": {
    "id": "2017|שומרוני·שקד",
@@ -1916599,38 +1917237,35 @@ window.SWIM_DATA = {
      "seconds": 45.61,
      "place": "9",
      "points": 125
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:24",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:37",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:43.59",
+     "seconds": 103.59,
+     "place": "66",
+     "points": 114
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:46.23",
+     "seconds": 46.23,
+     "place": "25",
+     "points": 162
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אסתר·זואי·פריד": {
    "id": "2017|אסתר·זואי·פריד",
@@ -1916652,38 +1917287,35 @@ window.SWIM_DATA = {
      "seconds": 46.23,
      "place": "12",
      "points": 120
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:24",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:37",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:41.99",
+     "seconds": 101.99,
+     "place": "63",
+     "points": 119
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "DQ",
+     "seconds": null,
+     "place": "65",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אנסטסיה·גרשטיין": {
    "id": "2017|אנסטסיה·גרשטיין",
@@ -1916705,38 +1917337,35 @@ window.SWIM_DATA = {
      "seconds": 51.06,
      "place": "14",
      "points": 89
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:24",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:37",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:53.31",
+     "seconds": 113.31,
+     "place": "74",
+     "points": 87
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:53.81",
+     "seconds": 53.81,
+     "place": "41",
+     "points": 103
     }
-   ]
+   ],
+   "future": []
   },
   "2017|דוריה·נוה": {
    "id": "2017|דוריה·נוה",
@@ -1916758,38 +1917387,35 @@ window.SWIM_DATA = {
      "seconds": 52.02,
      "place": "15",
      "points": 84
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:23",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:35",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:59.73",
+     "seconds": 119.73,
+     "place": "79",
+     "points": 73
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:05.09",
+     "seconds": 65.09,
+     "place": "59",
+     "points": 58
     }
-   ]
+   ],
+   "future": []
   },
   "2017|גריצוק·קירה": {
    "id": "2017|גריצוק·קירה",
@@ -1916824,38 +1917450,35 @@ window.SWIM_DATA = {
      "seconds": 69.54,
      "place": "11",
      "points": 67
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:24",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:37",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:54.19",
+     "seconds": 114.19,
+     "place": "76",
+     "points": 85
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:57.34",
+     "seconds": 57.34,
+     "place": "48",
+     "points": 85
     }
-   ]
+   ],
+   "future": []
   },
   "2019|ברצ'ינסקי·דריה": {
    "id": "2019|ברצ'ינסקי·דריה",
@@ -1916890,24 +1917513,22 @@ window.SWIM_DATA = {
      "seconds": 80.06,
      "place": "12",
      "points": 44
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "50 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:20",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:59.95",
+     "seconds": 59.95,
+     "place": "53",
+     "points": 74
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אורי·זילברברג": {
    "id": "2017|אורי·זילברברג",
@@ -1916929,38 +1917550,35 @@ window.SWIM_DATA = {
      "seconds": 58.91,
      "place": "18",
      "points": 58
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:24",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:37",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:15.19",
+     "seconds": 135.19,
+     "place": "81",
+     "points": 51
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:02.15",
+     "seconds": 62.15,
+     "place": "57",
+     "points": 66
     }
-   ]
+   ],
+   "future": []
   },
   "2017|דני·מימראן": {
    "id": "2017|דני·מימראן",
@@ -1916995,38 +1917613,35 @@ window.SWIM_DATA = {
      "seconds": 62.88,
      "place": "9",
      "points": 62
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:36",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:07",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:31.32",
+     "seconds": 91.32,
+     "place": "68",
+     "points": 118
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:45.39",
+     "seconds": 45.39,
+     "place": "25",
+     "points": 115
     }
-   ]
+   ],
+   "future": []
   },
   "2018|שומינוב·שון": {
    "id": "2018|שומינוב·שון",
@@ -1917061,38 +1917676,35 @@ window.SWIM_DATA = {
      "seconds": 69.9,
      "place": "11",
      "points": 45
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:34",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:45.75",
+     "seconds": 105.75,
+     "place": "84",
+     "points": 76
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:49.90",
+     "seconds": 49.9,
+     "place": "37",
+     "points": 86
     }
-   ]
+   ],
+   "future": []
   },
   "2018|איתן·ארקוסין": {
    "id": "2018|איתן·ארקוסין",
@@ -1917114,38 +1917726,35 @@ window.SWIM_DATA = {
      "seconds": 44.96,
      "place": "11",
      "points": 86
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:34",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:49.23",
+     "seconds": 109.23,
+     "place": "87",
+     "points": 69
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:55.69",
+     "seconds": 55.69,
+     "place": "50",
+     "points": 62
     }
-   ]
+   ],
+   "future": []
   },
   "2017|ארז·ליטבינוב": {
    "id": "2017|ארז·ליטבינוב",
@@ -1917180,38 +1917789,35 @@ window.SWIM_DATA = {
      "seconds": 74.72,
      "place": "16",
      "points": 37
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:36",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:07",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:48.26",
+     "seconds": 108.26,
+     "place": "86",
+     "points": 71
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:04.44",
+     "seconds": 64.44,
+     "place": "60",
+     "points": 40
     }
-   ]
+   ],
+   "future": []
   },
   "2018|אלדר·זייף": {
    "id": "2018|אלדר·זייף",
@@ -1917246,38 +1917852,35 @@ window.SWIM_DATA = {
      "seconds": 70.94,
      "place": "12",
      "points": 43
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:36",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:50.23",
+     "seconds": 110.23,
+     "place": "89",
+     "points": 67
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:58.70",
+     "seconds": 58.7,
+     "place": "54",
+     "points": 53
     }
-   ]
+   ],
+   "future": []
   },
   "2017|לביא·לשץ·שלמה": {
    "id": "2017|לביא·לשץ·שלמה",
@@ -1917299,38 +1917902,35 @@ window.SWIM_DATA = {
      "seconds": 46.86,
      "place": "15",
      "points": 76
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:36",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:07",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:02.19",
+     "seconds": 122.19,
+     "place": "95",
+     "points": 49
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:01.02",
+     "seconds": 61.02,
+     "place": "57",
+     "points": 47
     }
-   ]
+   ],
+   "future": []
   },
   "2019|אריאל·מערבי": {
    "id": "2019|אריאל·מערבי",
@@ -1917365,38 +1917965,35 @@ window.SWIM_DATA = {
      "seconds": 73.59,
      "place": "15",
      "points": 38
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:33",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:55.49",
+     "seconds": 115.49,
+     "place": "93",
+     "points": 58
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:58.71",
+     "seconds": 58.71,
+     "place": "55",
+     "points": 53
     }
-   ]
+   ],
+   "future": []
   },
   "2017|נוה·ניתאי": {
    "id": "2017|נוה·ניתאי",
@@ -1917418,38 +1918015,35 @@ window.SWIM_DATA = {
      "seconds": 50.49,
      "place": "19",
      "points": 61
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:36",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:51.75",
+     "seconds": 111.75,
+     "place": "90",
+     "points": 64
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "00:51.77",
+     "seconds": 51.77,
+     "place": "44",
+     "points": 77
     }
-   ]
+   ],
+   "future": []
   },
   "2017|יואב·רחמן": {
    "id": "2017|יואב·רחמן",
@@ -1917484,38 +1918078,35 @@ window.SWIM_DATA = {
      "seconds": 67.07,
      "place": "10",
      "points": 51
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:36",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:07",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:47.92",
+     "seconds": 107.92,
+     "place": "85",
+     "points": 71
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:03.84",
+     "seconds": 63.84,
+     "place": "59",
+     "points": 41
     }
-   ]
+   ],
+   "future": []
   },
   "2017|לביא·מלכה": {
    "id": "2017|לביא·מלכה",
@@ -1917550,38 +1918141,35 @@ window.SWIM_DATA = {
      "seconds": 71.69,
      "place": "13",
      "points": 42
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:36",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "17:07",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:54.13",
+     "seconds": 114.13,
+     "place": "92",
+     "points": 60
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:09.64",
+     "seconds": 69.64,
+     "place": "63",
+     "points": 32
     }
-   ]
+   ],
+   "future": []
   },
   "2019|אדם·חיזקיאב": {
    "id": "2019|אדם·חיזקיאב",
@@ -1917616,38 +1918204,35 @@ window.SWIM_DATA = {
      "seconds": 73.52,
      "place": "14",
      "points": 39
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי ראשון לציון SEALS",
-     "startTime": "15:33",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:53.60",
+     "seconds": 113.6,
+     "place": "91",
+     "points": 61
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי ראשון לציון SEALS",
+     "timeStr": "01:00.57",
+     "seconds": 60.57,
+     "place": "56",
+     "points": 48
     }
-   ]
+   ],
+   "future": []
   },
   "2018|טום·רוזנפלד": {
    "id": "2018|טום·רוזנפלד",
@@ -1918173,6 +1918758,32 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "35",
      "points": 136
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "01:19.96",
+     "seconds": 79.96,
+     "place": "19",
+     "points": 176
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל שחייני הנגב",
+     "timeStr": "00:35.95",
+     "seconds": 35.95,
+     "place": "19",
+     "points": 169
     }
    ],
    "future": []
@@ -1919990,6 +1920601,32 @@ window.SWIM_DATA = {
      "seconds": 25.48,
      "place": "9",
      "points": 476
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "00:54.42",
+     "seconds": 54.42,
+     "place": "1",
+     "points": 559
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "00:24.90",
+     "seconds": 24.9,
+     "place": "2",
+     "points": 510
     }
    ],
    "future": []
@@ -1920670,6 +1921307,19 @@ window.SWIM_DATA = {
      "seconds": 77.4,
      "place": "4",
      "points": 258
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 מעורב אישי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "מועדון אילות תל אביב",
+     "timeStr": "02:43.43",
+     "seconds": 163.43,
+     "place": "3",
+     "points": 295
     }
    ],
    "future": []
@@ -1923825,36 +1924475,7 @@ window.SWIM_DATA = {
      "points": 48
     }
    ],
-   "future": [
-    {
-     "date": "2026-12-09",
-     "competition": "גביע חנוכה רמת השרון",
-     "compId": 15917,
-     "event": "50 גב",
-     "category": "בנות 8-13",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-09",
-     "competition": "גביע חנוכה רמת השרון",
-     "compId": 15917,
-     "event": "100 חופשי",
-     "category": "בנות 8-13",
-     "poolLength": 25,
-     "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:11",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "02:02.91",
-     "seedSeconds": 122.91
-    }
-   ]
+   "future": []
   },
   "2016|דניאל·קלורגלוס": {
    "id": "2016|דניאל·קלורגלוס",
@@ -1924054,7 +1924675,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "16:50",
      "heat": "1",
-     "lane": "1",
+     "lane": "2",
      "seedStr": "NT",
      "seedSeconds": null
     },
@@ -1924068,7 +1924689,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "17:11",
      "heat": "2",
-     "lane": "2",
+     "lane": "4",
      "seedStr": "02:06.33",
      "seedSeconds": 126.33
     }
@@ -1924212,7 +1924833,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "17:11",
      "heat": "2",
-     "lane": "6",
+     "lane": "1",
      "seedStr": "02:28.10",
      "seedSeconds": 148.1
     }
@@ -1924517,8 +1925138,8 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:55",
-     "heat": "2",
+     "startTime": "16:56",
+     "heat": "3",
      "lane": "2",
      "seedStr": "00:48.84",
      "seedSeconds": 48.84
@@ -1924533,7 +1925154,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "17:26",
      "heat": "3",
-     "lane": "5",
+     "lane": "1",
      "seedStr": "01:32.62",
      "seedSeconds": 92.62
     }
@@ -1924585,9 +1925206,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "52",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1924596,11 +1925215,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "11:23",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "01:26.13",
-     "seedSeconds": 86.13
+     "timeStr": "01:21.00 NMin",
+     "seconds": null,
+     "place": "11",
+     "points": 169
     },
     {
      "date": "2026-12-05",
@@ -1924610,13 +1925228,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:37",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:35.20",
+     "seconds": 35.2,
+     "place": "5",
+     "points": 180
     }
-   ]
+   ],
+   "future": []
   },
   "2018|ברקו·שמיר·תומר": {
    "id": "2018|ברקו·שמיר·תומר",
@@ -1924780,9 +1925398,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:26",
-     "heat": "3",
-     "lane": "1",
+     "startTime": "17:24",
+     "heat": "2",
+     "lane": "4",
      "seedStr": "01:41.87",
      "seedSeconds": 101.87
     }
@@ -1924909,9 +1925527,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "17:26",
-     "heat": "3",
-     "lane": "6",
+     "startTime": "17:24",
+     "heat": "2",
+     "lane": "1",
      "seedStr": "01:57.39",
      "seedSeconds": 117.39
     }
@@ -1927150,9 +1927768,7 @@ window.SWIM_DATA = {
      "seconds": 290.3,
      "place": "39",
      "points": 54
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1927161,11 +1927777,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:01",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:01.21",
+     "seconds": 61.21,
+     "place": "52",
+     "points": 51
     },
     {
      "date": "2026-12-04",
@@ -1927175,13 +1927790,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:20",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "13",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אילה·פישר": {
    "id": "2017|אילה·פישר",
@@ -1927607,9 +1928222,7 @@ window.SWIM_DATA = {
      "seconds": 270.41,
      "place": "91",
      "points": 48
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1927618,11 +1928231,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:09",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:52.44",
+     "seconds": 52.44,
+     "place": "60",
+     "points": 54
     },
     {
      "date": "2026-12-04",
@@ -1927632,13 +1928244,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:24",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:03.61",
+     "seconds": 63.61,
+     "place": "13",
+     "points": 37
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אריאל·סקקון": {
    "id": "2017|אריאל·סקקון",
@@ -1927673,9 +1928285,7 @@ window.SWIM_DATA = {
      "seconds": 278.67,
      "place": "94",
      "points": 44
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1927684,11 +1928294,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:09",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:56.75",
+     "seconds": 56.75,
+     "place": "61",
+     "points": 43
     },
     {
      "date": "2026-12-04",
@@ -1927698,13 +1928307,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:29",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:15.85",
+     "seconds": 75.85,
+     "place": "14",
+     "points": 35
     }
-   ]
+   ],
+   "future": []
   },
   "2016|סיניק·סער": {
    "id": "2016|סיניק·סער",
@@ -1928132,9 +1928741,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "95",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1928143,11 +1928750,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:11",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:41.59",
+     "seconds": 41.59,
+     "place": "30",
+     "points": 109
     },
     {
      "date": "2026-12-04",
@@ -1928157,13 +1928763,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:29",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:00.23",
+     "seconds": 60.23,
+     "place": "10",
+     "points": 71
     }
-   ]
+   ],
+   "future": []
   },
   "2012|גנאים·הלה·יזיד": {
    "id": "2012|גנאים·הלה·יזיד",
@@ -1929332,22 +1929938,6 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "41",
      "points": 0
-    }
-   ],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:03",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
     },
     {
      "date": "2026-12-04",
@@ -1929357,13 +1929947,26 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:32",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:43.34",
+     "seconds": 43.34,
+     "place": "4",
+     "points": 197
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:41.22",
+     "seconds": 41.22,
+     "place": "22",
+     "points": 169
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אנדרי·בדרן": {
    "id": "2013|אנדרי·בדרן",
@@ -1929398,9 +1930001,7 @@ window.SWIM_DATA = {
      "seconds": 172.54,
      "place": "33",
      "points": 186
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1929409,11 +1930010,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:45",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "02:52.54",
-     "seedSeconds": 172.54
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "13",
+     "points": 0
     },
     {
      "date": "2026-12-04",
@@ -1929423,13 +1930023,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:56",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "4",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2016|גבריאל·ליטבין": {
    "id": "2016|גבריאל·ליטבין",
@@ -1929490,9 +1930090,7 @@ window.SWIM_DATA = {
      "seconds": 241.68,
      "place": "50",
      "points": 91
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1929501,11 +1930099,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:15",
-     "heat": "7",
-     "lane": "8",
-     "seedStr": "00:42.53",
-     "seedSeconds": 42.53
+     "timeStr": "00:40.30",
+     "seconds": 40.3,
+     "place": "26",
+     "points": 120
     },
     {
      "date": "2026-12-04",
@@ -1929515,13 +1930112,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:29",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:55.58",
+     "seconds": 55.58,
+     "place": "7",
+     "points": 90
     }
-   ]
+   ],
+   "future": []
   },
   "2017|בוגדנוב·רומן": {
    "id": "2017|בוגדנוב·רומן",
@@ -1929556,9 +1930153,7 @@ window.SWIM_DATA = {
      "seconds": 220.77,
      "place": "75",
      "points": 89
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1929567,11 +1930162,10 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:11",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:45.56",
+     "seconds": 45.56,
+     "place": "41",
+     "points": 83
     },
     {
      "date": "2026-12-04",
@@ -1929581,13 +1930175,13 @@ window.SWIM_DATA = {
      "category": "בנים 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:24",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:57.94",
+     "seconds": 57.94,
+     "place": "11",
+     "points": 49
     }
-   ]
+   ],
+   "future": []
   },
   "2017|אליס·ז'גאלין": {
    "id": "2017|אליס·ז'גאלין",
@@ -1929609,9 +1930203,7 @@ window.SWIM_DATA = {
      "seconds": 290.34,
      "place": "40",
      "points": 54
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-04",
      "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
@@ -1929620,11 +1930212,10 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:01",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:57.29",
+     "seconds": 57.29,
+     "place": "48",
+     "points": 63
     },
     {
      "date": "2026-12-04",
@@ -1929634,13 +1930225,13 @@ window.SWIM_DATA = {
      "category": "בנות 8-99",
      "poolLength": 25,
      "club": "מכבי חיפה",
-     "startTime": "10:20",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:31.82",
+     "seconds": 91.82,
+     "place": "12",
+     "points": 17
     }
-   ]
+   ],
+   "future": []
   },
   "2016|איתן·דומצ'ין": {
    "id": "2016|איתן·דומצ'ין",
@@ -1932826,9 +1933417,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי תל אביב",
-     "startTime": "17:01",
-     "heat": "2",
-     "lane": "5",
+     "startTime": "16:59",
+     "heat": "1",
+     "lane": "3",
      "seedStr": "NT",
      "seedSeconds": null
     }
@@ -1932880,7 +1933471,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "16:50",
      "heat": "1",
-     "lane": "5",
+     "lane": "4",
      "seedStr": "NT",
      "seedSeconds": null
     },
@@ -1933137,9 +1933728,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:50",
-     "heat": "1",
-     "lane": "2",
+     "startTime": "16:52",
+     "heat": "2",
+     "lane": "6",
      "seedStr": "01:12.28",
      "seedSeconds": 72.28
     },
@@ -1933229,9 +1933820,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:38",
-     "heat": "1",
-     "lane": "3",
+     "startTime": "16:40",
+     "heat": "2",
+     "lane": "6",
      "seedStr": "01:09.35",
      "seedSeconds": 69.35
     },
@@ -1933245,7 +1933836,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "17:11",
      "heat": "2",
-     "lane": "5",
+     "lane": "2",
      "seedStr": "02:16.48",
      "seedSeconds": 136.48
     }
@@ -1933337,7 +1933928,7 @@ window.SWIM_DATA = {
      "club": "מכבי א.ס. רמת השרון",
      "startTime": "17:11",
      "heat": "2",
-     "lane": "1",
+     "lane": "5",
      "seedStr": "02:19.03",
      "seedSeconds": 139.03
     }
@@ -1934583,9 +1935174,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:56",
-     "heat": "3",
-     "lane": "1",
+     "startTime": "16:55",
+     "heat": "2",
+     "lane": "4",
      "seedStr": "NT",
      "seedSeconds": null
     }
@@ -1934799,9 +1935390,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:58",
-     "heat": "4",
-     "lane": "6",
+     "startTime": "16:55",
+     "heat": "2",
+     "lane": "5",
      "seedStr": "NT",
      "seedSeconds": null
     }
@@ -1935703,9 +1936294,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:29",
-     "heat": "4",
-     "lane": "1",
+     "startTime": "17:24",
+     "heat": "2",
+     "lane": "3",
      "seedStr": "01:36.46",
      "seedSeconds": 96.46
     }
@@ -1935821,9 +1936412,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "16:55",
-     "heat": "2",
-     "lane": "4",
+     "startTime": "16:58",
+     "heat": "4",
+     "lane": "6",
      "seedStr": "00:47.43",
      "seedSeconds": 47.43
     }
@@ -1935912,9 +1936503,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "16:58",
-     "heat": "4",
-     "lane": "2",
+     "startTime": "16:56",
+     "heat": "3",
+     "lane": "3",
      "seedStr": "00:48.21",
      "seedSeconds": 48.21
     },
@@ -1935926,9 +1936517,9 @@ window.SWIM_DATA = {
      "category": "בנים 8-14",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:06",
-     "heat": "3",
-     "lane": "1",
+     "startTime": "17:05",
+     "heat": "2",
+     "lane": "4",
      "seedStr": "01:06.37",
      "seedSeconds": 66.37
     }
@@ -1936744,7 +1937335,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "17:14",
      "heat": "3",
-     "lane": "1",
+     "lane": "2",
      "seedStr": "01:29.68",
      "seedSeconds": 89.68
     }
@@ -1938351,9 +1938942,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1938362,13 +1938951,13 @@ window.SWIM_DATA = {
      "category": "בנים 11",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:34",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "NS",
+     "seconds": null,
+     "place": "5",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
   "2014|נובוגוצקי·נעם": {
    "id": "2014|נובוגוצקי·נעם",
@@ -1938390,9 +1938979,7 @@ window.SWIM_DATA = {
      "seconds": null,
      "place": "42",
      "points": 0
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1938401,13 +1938988,13 @@ window.SWIM_DATA = {
      "category": "בנים 13",
      "poolLength": 25,
      "club": "הפועל ירושלים",
-     "startTime": "12:41",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "00:33.31",
+     "seconds": 33.31,
+     "place": "5",
+     "points": 213
     }
-   ]
+   ],
+   "future": []
   },
   "2013|אדם·פוזביץ": {
    "id": "2013|אדם·פוזביץ",
@@ -1938934,9 +1939521,7 @@ window.SWIM_DATA = {
      "seconds": 36.53,
      "place": "16",
      "points": 161
-    }
-   ],
-   "future": [
+    },
     {
      "date": "2026-12-05",
      "competition": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
@@ -1938945,11 +1939530,10 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "11:21",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:23.42 NMin",
+     "seconds": null,
+     "place": "12",
+     "points": 155
     },
     {
      "date": "2026-12-05",
@@ -1938959,13 +1939543,13 @@ window.SWIM_DATA = {
      "category": "בנים 12",
      "poolLength": 25,
      "club": "TLV SWIM",
-     "startTime": "12:37",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "00:36.53",
-     "seedSeconds": 36.53
+     "timeStr": "00:37.59 NMin",
+     "seconds": null,
+     "place": "10",
+     "points": 148
     }
-   ]
+   ],
+   "future": []
   },
   "2017|חיר·לים": {
    "id": "2017|חיר·לים",
@@ -1939726,6 +1940310,19 @@ window.SWIM_DATA = {
      "seconds": 189.8,
      "place": "5",
      "points": 263
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "200 חופשי",
+     "category": "נשים 13-99",
+     "poolLength": 25,
+     "club": "הפועל באר שבע",
+     "timeStr": "02:51.33",
+     "seconds": 171.33,
+     "place": "5",
+     "points": 266
     }
    ],
    "future": []
@@ -1940413,9 +1941010,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "ע.ל.ה עצמה רעננה",
-     "startTime": "17:02",
-     "heat": "3",
-     "lane": "1",
+     "startTime": "16:59",
+     "heat": "1",
+     "lane": "2",
      "seedStr": "NT",
      "seedSeconds": null
     }
@@ -1940467,7 +1941064,7 @@ window.SWIM_DATA = {
      "club": "ע.ל.ה עצמה רעננה",
      "startTime": "16:55",
      "heat": "2",
-     "lane": "1",
+     "lane": "2",
      "seedStr": "NT",
      "seedSeconds": null
     },
@@ -1941144,9 +1941741,9 @@ window.SWIM_DATA = {
      "category": "בנות 8-13",
      "poolLength": 25,
      "club": "מכבי א.ס. רמת השרון",
-     "startTime": "16:52",
-     "heat": "2",
-     "lane": "6",
+     "startTime": "16:50",
+     "heat": "1",
+     "lane": "5",
      "seedStr": "NT",
      "seedSeconds": null
     }
@@ -1942177,1733 +1942774,42 @@ window.SWIM_DATA = {
    ],
    "future": []
   },
-  "2018|לרין·קדמאני": {
-   "id": "2018|לרין·קדמאני",
-   "displayName": "לרין קדמאני",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:00",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|אלה·קליין": {
-   "id": "2018|אלה·קליין",
-   "displayName": "אלה קליין",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:00",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:32",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|זאבי·טליה·פלס": {
-   "id": "2018|זאבי·טליה·פלס",
-   "displayName": "טליה פלס זאבי",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:01",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:32",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|לור·רבאח": {
-   "id": "2017|לור·רבאח",
-   "displayName": "לור רבאח",
-   "birthYear": 2017,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:01",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|גורי·שעלאן": {
-   "id": "2017|גורי·שעלאן",
-   "displayName": "גורי שעלאן",
-   "birthYear": 2017,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:01",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|אבו·גבל·סופיה": {
-   "id": "2017|אבו·גבל·סופיה",
-   "displayName": "סופיה אבו גבל",
-   "birthYear": 2017,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:01",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|אילי·ברקט·ניה·רייכמן": {
-   "id": "2018|אילי·ברקט·ניה·רייכמן",
-   "displayName": "אילי ניה רייכמן ברקט",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:01",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:20",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|מרעי·סופיה": {
-   "id": "2017|מרעי·סופיה",
-   "displayName": "סופיה מרעי",
-   "birthYear": 2017,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:02",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|מייא·שמס": {
-   "id": "2016|מייא·שמס",
-   "displayName": "מייא שמס",
+  "2016|אליסה·סטפנוב": {
+   "id": "2016|אליסה·סטפנוב",
+   "displayName": "אליסה סטפנוב",
    "birthYear": 2016,
    "clubs": [
-    "מכבי רמת הגולן"
+    "הפועל אולימפ נתניה"
    ],
-   "past": [],
-   "future": [
+   "past": [
     {
      "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:02",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|אבו·גבל·תיא": {
-   "id": "2016|אבו·גבל·תיא",
-   "displayName": "תיא אבו גבל",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:02",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|אבו·לילא·סאלח": {
-   "id": "2016|אבו·לילא·סאלח",
-   "displayName": "לילא אבו סאלח",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:02",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|כנר·רותם": {
-   "id": "2016|כנר·רותם",
-   "displayName": "רותם כנר",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:02",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:32",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|כהן·נועה": {
-   "id": "2017|כהן·נועה",
-   "displayName": "נועה כהן",
-   "birthYear": 2017,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:02",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:32",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|בשארה·שהד": {
-   "id": "2017|בשארה·שהד",
-   "displayName": "שהד בשארה",
-   "birthYear": 2017,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:02",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|אמאשה·תיא": {
-   "id": "2016|אמאשה·תיא",
-   "displayName": "תיא אמאשה",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:03",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2015|אבו·סאלח·ריתא": {
-   "id": "2015|אבו·סאלח·ריתא",
-   "displayName": "ריתא אבו סאלח",
-   "birthYear": 2015,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:03",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "1987|רימאן·שעאר": {
-   "id": "1987|רימאן·שעאר",
-   "displayName": "רימאן שעאר",
-   "birthYear": 1987,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:03",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "1984|בראאה·עמאשה": {
-   "id": "1984|בראאה·עמאשה",
-   "displayName": "בראאה עמאשה",
-   "birthYear": 1984,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:03",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2015|טפלינסקי·נועה": {
-   "id": "2015|טפלינסקי·נועה",
-   "displayName": "נועה טפלינסקי",
-   "birthYear": 2015,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:03",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:21",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|דורון·דניאלה": {
-   "id": "2016|דורון·דניאלה",
-   "displayName": "דניאלה דורון",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:03",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:32",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2019|אבראהים·דאן": {
-   "id": "2019|אבראהים·דאן",
-   "displayName": "דאן אבראהים",
-   "birthYear": 2019,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:08",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2019|אורי·פדלון": {
-   "id": "2019|אורי·פדלון",
-   "displayName": "אורי פדלון",
-   "birthYear": 2019,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:34",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|אוסטרובסקי·אלון": {
-   "id": "2018|אוסטרובסקי·אלון",
-   "displayName": "אלון אוסטרובסקי",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:22",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|דניאל·יודין": {
-   "id": "2018|דניאל·יודין",
-   "displayName": "דניאל יודין",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:08",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:34",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2011|בטחיש·ילאן": {
-   "id": "2011|בטחיש·ילאן",
-   "displayName": "ילאן בטחיש",
-   "birthYear": 2011,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:08",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2012|בטחיש·רוברטו": {
-   "id": "2012|בטחיש·רוברטו",
-   "displayName": "רוברטו בטחיש",
-   "birthYear": 2012,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:08",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|בנג'מין·דוד·רוט": {
-   "id": "2018|בנג'מין·דוד·רוט",
-   "displayName": "בנג'מין דוד רוט",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:09",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חזה",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:29",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|פארס·קטוף": {
-   "id": "2018|פארס·קטוף",
-   "displayName": "פארס קטוף",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:09",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:34",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|וללך·קדם·קליינר": {
-   "id": "2017|וללך·קדם·קליינר",
-   "displayName": "קדם קליינר וללך",
-   "birthYear": 2017,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:09",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:34",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|איתי·צח": {
-   "id": "2017|איתי·צח",
-   "displayName": "איתי צח",
-   "birthYear": 2017,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:09",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:24",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|גבע·זיו": {
-   "id": "2018|גבע·זיו",
-   "displayName": "זיו גבע",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:09",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:22",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|אדיר·יוסף": {
-   "id": "2018|אדיר·יוסף",
-   "displayName": "אדיר יוסף",
-   "birthYear": 2018,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:09",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חזה",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:29",
-     "heat": "1",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|בטחיש·ליאונל": {
-   "id": "2016|בטחיש·ליאונל",
-   "displayName": "ליאונל בטחיש",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:11",
-     "heat": "3",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|אדם·ספדי": {
-   "id": "2016|אדם·ספדי",
-   "displayName": "אדם ספדי",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:11",
-     "heat": "3",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|מיכאלי·עידן": {
-   "id": "2016|מיכאלי·עידן",
-   "displayName": "עידן מיכאלי",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:11",
-     "heat": "3",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:34",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|גוד·סמור": {
-   "id": "2016|גוד·סמור",
-   "displayName": "גוד סמור",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:11",
-     "heat": "3",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|איתמר·הארון": {
-   "id": "2016|איתמר·הארון",
-   "displayName": "איתמר הארון",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:11",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:34",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|מתן·סלוטר": {
-   "id": "2017|מתן·סלוטר",
-   "displayName": "מתן סלוטר",
-   "birthYear": 2017,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:11",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:34",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2015|דניאל·טפלינסקי": {
-   "id": "2015|דניאל·טפלינסקי",
-   "displayName": "דניאל טפלינסקי",
-   "birthYear": 2015,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:12",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "200 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:45",
-     "heat": "1",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2015|לית·סרחאן": {
-   "id": "2015|לית·סרחאן",
-   "displayName": "לית סרחאן",
-   "birthYear": 2015,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:12",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "1963|אמנון·כץ": {
-   "id": "1963|אמנון·כץ",
-   "displayName": "אמנון כץ",
-   "birthYear": 1963,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:12",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:37",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "00:34.00",
-     "seedSeconds": 34.0
-    }
-   ]
-  },
-  "1980|איתי·פישמן": {
-   "id": "1980|איתי·פישמן",
-   "displayName": "איתי פישמן",
-   "birthYear": 1980,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:12",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "200 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:45",
-     "heat": "1",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2015|גד·ולך·קליינר": {
-   "id": "2015|גד·ולך·קליינר",
-   "displayName": "גד קליינר ולך",
-   "birthYear": 2015,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:12",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:36",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|אושרי·וייס": {
-   "id": "2016|אושרי·וייס",
-   "displayName": "אושרי וייס",
-   "birthYear": 2016,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:12",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:34",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2010|גוד·שעלאן": {
-   "id": "2010|גוד·שעלאן",
-   "displayName": "גוד שעלאן",
-   "birthYear": 2010,
-   "clubs": [
-    "מכבי רמת הגולן"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:16",
-     "heat": "8",
-     "lane": "2",
-     "seedStr": "00:31.34",
-     "seedSeconds": 31.34
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "50 פרפר",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "מכבי רמת הגולן",
-     "startTime": "10:24",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "1987|קאופמן·רבקה": {
-   "id": "1987|קאופמן·רבקה",
-   "displayName": "רבקה קאופמן",
-   "birthYear": 1987,
-   "clubs": [
-    "מכבי חיפה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
-     "compId": 15915,
-     "event": "200 חופשי",
-     "category": "בנות 8-99",
-     "poolLength": 25,
-     "club": "מכבי חיפה",
-     "startTime": "10:38",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|גרינברג·כרמל": {
-   "id": "2018|גרינברג·כרמל",
-   "displayName": "כרמל גרינברג",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:20",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|אלי·טיני": {
-   "id": "2018|אלי·טיני",
-   "displayName": "אלי טיני",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:21",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|אביב·לקס": {
-   "id": "2018|אביב·לקס",
-   "displayName": "אביב לקס",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:21",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|וינר·רונה": {
-   "id": "2018|וינר·רונה",
-   "displayName": "רונה וינר",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:21",
-     "heat": "2",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|אביגיל·שרמן": {
-   "id": "2018|אביגיל·שרמן",
-   "displayName": "אביגיל שרמן",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:21",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|גאיה·רנט": {
-   "id": "2018|גאיה·רנט",
-   "displayName": "גאיה רנט",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:21",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|בנרוס·ירדן": {
-   "id": "2018|בנרוס·ירדן",
-   "displayName": "ירדן בנרוס",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:23",
-     "heat": "3",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|זואי·מוש": {
-   "id": "2017|זואי·מוש",
-   "displayName": "זואי מוש",
-   "birthYear": 2017,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:23",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "16:35",
-     "heat": "1",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:36.17",
+     "seconds": 96.17,
+     "place": "58",
+     "points": 142
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "04:03.16",
+     "seconds": 243.16,
+     "place": "16",
+     "points": 114
     }
-   ]
+   ],
+   "future": []
   },
   "2018|ברוד·גילי": {
    "id": "2018|ברוד·גילי",
@@ -1943912,115 +1942818,35 @@ window.SWIM_DATA = {
    "clubs": [
     "בני הרצליה"
    ],
-   "past": [],
-   "future": [
+   "past": [
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:23",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "16:35",
-     "heat": "1",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2017|אלמה·שיין": {
-   "id": "2017|אלמה·שיין",
-   "displayName": "אלמה שיין",
-   "birthYear": 2017,
-   "clubs": [
-    "הפועל אולימפ נתניה"
-   ],
-   "past": [],
-   "future": [
+     "timeStr": "01:49.45",
+     "seconds": 109.45,
+     "place": "72",
+     "points": 96
+    },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "50 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:24",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 חופשי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:42",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "01:59.56",
-     "seedSeconds": 119.56
+     "club": "בני הרצליה",
+     "timeStr": "00:52.87",
+     "seconds": 52.87,
+     "place": "38",
+     "points": 108
     }
-   ]
-  },
-  "2017|אריאל·לבוביץ": {
-   "id": "2017|אריאל·לבוביץ",
-   "displayName": "אריאל לבוביץ",
-   "birthYear": 2017,
-   "clubs": [
-    "הפועל אולימפ נתניה"
    ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:24",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 חופשי",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:42",
-     "heat": "4",
-     "lane": "5",
-     "seedStr": "02:01.39",
-     "seedSeconds": 121.39
-    }
-   ]
+   "future": []
   },
   "2017|גויכמן·מרים": {
    "id": "2017|גויכמן·מרים",
@@ -1944029,76 +1942855,146 @@ window.SWIM_DATA = {
    "clubs": [
     "הפועל אולימפ נתניה"
    ],
-   "past": [],
-   "future": [
+   "past": [
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:27",
-     "heat": "6",
-     "lane": "1",
-     "seedStr": "01:02.60",
-     "seedSeconds": 62.6
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:42",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "02:02.70",
-     "seedSeconds": 122.7
+     "timeStr": "01:49.85",
+     "seconds": 109.85,
+     "place": "73",
+     "points": 95
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:56.81",
+     "seconds": 56.81,
+     "place": "46",
+     "points": 87
     }
-   ]
+   ],
+   "future": []
   },
-  "2017|בלגולה·מריה": {
-   "id": "2017|בלגולה·מריה",
-   "displayName": "מריה בלגולה",
+  "2017|אלמה·שיין": {
+   "id": "2017|אלמה·שיין",
+   "displayName": "אלמה שיין",
    "birthYear": 2017,
    "clubs": [
     "הפועל אולימפ נתניה"
    ],
-   "past": [],
-   "future": [
+   "past": [
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:27",
-     "heat": "6",
-     "lane": "2",
-     "seedStr": "01:01.47",
-     "seedSeconds": 61.47
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:42",
-     "heat": "4",
-     "lane": "2",
-     "seedStr": "02:15.88",
-     "seedSeconds": 135.88
+     "timeStr": "01:53.72",
+     "seconds": 113.72,
+     "place": "75",
+     "points": 86
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:56.89",
+     "seconds": 56.89,
+     "place": "47",
+     "points": 87
     }
-   ]
+   ],
+   "future": []
+  },
+  "2017|זואי·מוש": {
+   "id": "2017|זואי·מוש",
+   "displayName": "זואי מוש",
+   "birthYear": 2017,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 חופשי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:56.44",
+     "seconds": 116.44,
+     "place": "77",
+     "points": 80
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:59.39",
+     "seconds": 59.39,
+     "place": "52",
+     "points": 76
+    }
+   ],
+   "future": []
+  },
+  "2017|אריאל·לבוביץ": {
+   "id": "2017|אריאל·לבוביץ",
+   "displayName": "אריאל לבוביץ",
+   "birthYear": 2017,
+   "clubs": [
+    "הפועל אולימפ נתניה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 חופשי",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:56.64",
+     "seconds": 116.64,
+     "place": "78",
+     "points": 79
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:02.90",
+     "seconds": 62.9,
+     "place": "58",
+     "points": 64
+    }
+   ],
+   "future": []
   },
   "2018|מנדל·שירה": {
    "id": "2018|מנדל·שירה",
@@ -1944107,449 +1943003,72 @@ window.SWIM_DATA = {
    "clubs": [
     "הפועל אולימפ נתניה"
    ],
-   "past": [],
-   "future": [
+   "past": [
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנות 8-21",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:27",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "01:01.19",
-     "seedSeconds": 61.19
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:42",
-     "heat": "4",
-     "lane": "7",
-     "seedStr": "02:22.58",
-     "seedSeconds": 142.58
-    }
-   ]
-  },
-  "2018|אסף·פוקרס": {
-   "id": "2018|אסף·פוקרס",
-   "displayName": "אסף פוקרס",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:33",
-     "heat": "1",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|דקל·קלינגר": {
-   "id": "2018|דקל·קלינגר",
-   "displayName": "דקל קלינגר",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:34",
-     "heat": "2",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:06.65",
+     "seconds": 126.65,
+     "place": "80",
+     "points": 62
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:02",
-     "heat": "1",
-     "lane": "5",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|איתמר·ענר": {
-   "id": "2018|איתמר·ענר",
-   "displayName": "איתמר ענר",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:34",
-     "heat": "2",
-     "lane": "2",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|מגן·רום": {
-   "id": "2018|מגן·רום",
-   "displayName": "רום מגן",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:34",
-     "heat": "2",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:05",
-     "heat": "2",
-     "lane": "7",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|דן·היקרי": {
-   "id": "2018|דן·היקרי",
-   "displayName": "דן היקרי",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:34",
-     "heat": "2",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2018|ברגר·דניאל": {
-   "id": "2018|ברגר·דניאל",
-   "displayName": "דניאל ברגר",
-   "birthYear": 2018,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:34",
-     "heat": "2",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2016|איתם·בן·צבי": {
-   "id": "2016|איתם·בן·צבי",
-   "displayName": "איתם בן צבי",
-   "birthYear": 2016,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:37",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:10",
-     "heat": "4",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2015|יהב·נונברג·צבי": {
-   "id": "2015|יהב·נונברג·צבי",
-   "displayName": "יהב צבי נונברג",
-   "birthYear": 2015,
-   "clubs": [
-    "בני הרצליה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "15:37",
-     "heat": "4",
-     "lane": "4",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "בני הרצליה",
-     "startTime": "17:10",
-     "heat": "4",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
-    }
-   ]
-  },
-  "2015|הורוביץ·ניר": {
-   "id": "2015|הורוביץ·ניר",
-   "displayName": "ניר הורוביץ",
-   "birthYear": 2015,
-   "clubs": [
-    "הפועל אולימפ נתניה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
+     "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "15:37",
-     "heat": "4",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "200 מעורב אישי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "16:08",
-     "heat": "1",
-     "lane": "3",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "62",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
   },
-  "2017|איתמר·שצ'ופק": {
-   "id": "2017|איתמר·שצ'ופק",
-   "displayName": "איתמר שצ'ופק",
+  "2017|בלגולה·מריה": {
+   "id": "2017|בלגולה·מריה",
+   "displayName": "מריה בלגולה",
    "birthYear": 2017,
    "clubs": [
     "הפועל אולימפ נתניה"
    ],
-   "past": [],
-   "future": [
+   "past": [
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:39",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "01:14.82",
-     "seedSeconds": 74.82
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "17:12",
-     "heat": "5",
-     "lane": "6",
-     "seedStr": "02:21.87",
-     "seedSeconds": 141.87
-    }
-   ]
-  },
-  "2017|אלפנדרי·תום": {
-   "id": "2017|אלפנדרי·תום",
-   "displayName": "תום אלפנדרי",
-   "birthYear": 2017,
-   "clubs": [
-    "הפועל אולימפ נתניה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "50 גב",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "15:40",
-     "heat": "6",
-     "lane": "6",
-     "seedStr": "00:56.40",
-     "seedSeconds": 56.4
-    },
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
-     "compId": 15947,
-     "event": "100 חופשי",
-     "category": "בנים 8-99",
-     "poolLength": 25,
-     "club": "הפועל אולימפ נתניה",
-     "startTime": "17:12",
-     "heat": "5",
-     "lane": "5",
-     "seedStr": "02:00.16",
-     "seedSeconds": 120.16
-    }
-   ]
-  },
-  "2016|אליסה·סטפנוב": {
-   "id": "2016|אליסה·סטפנוב",
-   "displayName": "אליסה סטפנוב",
-   "birthYear": 2016,
-   "clubs": [
-    "הפועל אולימפ נתניה"
-   ],
-   "past": [],
-   "future": [
-    {
-     "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "16:40",
-     "heat": "3",
-     "lane": "6",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "02:16.66",
+     "seconds": 136.66,
+     "place": "82",
+     "points": 49
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
-     "event": "200 גב",
+     "event": "50 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "הפועל אולימפ נתניה",
-     "startTime": "17:39",
-     "heat": "2",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "01:00.72",
+     "seconds": 60.72,
+     "place": "54",
+     "points": 71
     }
-   ]
+   ],
+   "future": []
   },
   "2014|בוגקובסקי·מיה": {
    "id": "2014|בוגקובסקי·מיה",
@@ -1944558,37 +1943077,257 @@ window.SWIM_DATA = {
    "clubs": [
     "מכבי ראשון לציון SEALS"
    ],
-   "past": [],
-   "future": [
+   "past": [
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 חופשי",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "16:42",
-     "heat": "4",
-     "lane": "1",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "83",
+     "points": 0
     },
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "200 גב",
      "category": "בנות 8-21",
      "poolLength": 25,
      "club": "מכבי ראשון לציון SEALS",
-     "startTime": "17:44",
-     "heat": "3",
-     "lane": "8",
-     "seedStr": "NT",
-     "seedSeconds": null
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "20",
+     "points": 0
     }
-   ]
+   ],
+   "future": []
+  },
+  "2015|יהב·נונברג·צבי": {
+   "id": "2015|יהב·נונברג·צבי",
+   "displayName": "יהב צבי נונברג",
+   "birthYear": 2015,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:35.32",
+     "seconds": 95.32,
+     "place": "73",
+     "points": 104
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:48.79",
+     "seconds": 48.79,
+     "place": "34",
+     "points": 93
+    }
+   ],
+   "future": []
+  },
+  "2016|איתם·בן·צבי": {
+   "id": "2016|איתם·בן·צבי",
+   "displayName": "איתם בן צבי",
+   "birthYear": 2016,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:41.52",
+     "seconds": 101.52,
+     "place": "80",
+     "points": 86
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:50.14",
+     "seconds": 50.14,
+     "place": "39",
+     "points": 85
+    }
+   ],
+   "future": []
+  },
+  "2018|דקל·קלינגר": {
+   "id": "2018|דקל·קלינגר",
+   "displayName": "דקל קלינגר",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:43.98",
+     "seconds": 103.98,
+     "place": "82",
+     "points": 80
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:55.53",
+     "seconds": 55.53,
+     "place": "49",
+     "points": 63
+    }
+   ],
+   "future": []
+  },
+  "2018|מגן·רום": {
+   "id": "2018|מגן·רום",
+   "displayName": "רום מגן",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:44.42",
+     "seconds": 104.42,
+     "place": "83",
+     "points": 79
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:50.63",
+     "seconds": 50.63,
+     "place": "40",
+     "points": 83
+    }
+   ],
+   "future": []
+  },
+  "2017|אלפנדרי·תום": {
+   "id": "2017|אלפנדרי·תום",
+   "displayName": "תום אלפנדרי",
+   "birthYear": 2017,
+   "clubs": [
+    "הפועל אולימפ נתניה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:57.83",
+     "seconds": 117.83,
+     "place": "94",
+     "points": 55
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:56.77",
+     "seconds": 56.77,
+     "place": "51",
+     "points": 59
+    }
+   ],
+   "future": []
+  },
+  "2017|איתמר·שצ'ופק": {
+   "id": "2017|איתמר·שצ'ופק",
+   "displayName": "איתמר שצ'ופק",
+   "birthYear": 2017,
+   "clubs": [
+    "הפועל אולימפ נתניה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "100 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "02:06.91",
+     "seconds": 126.91,
+     "place": "96",
+     "points": 44
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "01:05.44",
+     "seconds": 65.44,
+     "place": "61",
+     "points": 38
+    }
+   ],
+   "future": []
   },
   "2011|ארקין·משה·מתן": {
    "id": "2011|ארקין·משה·מתן",
@@ -1944597,21 +1943336,1839 @@ window.SWIM_DATA = {
    "clubs": [
     "בני הרצליה"
    ],
-   "past": [],
-   "future": [
+   "past": [
     {
      "date": "2026-12-04",
-     "competition": "ליגה ראשון – הרצליה מחזור 2 - 20/11/2026",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
      "compId": 15947,
      "event": "100 פרפר",
      "category": "בנים 8-21",
      "poolLength": 25,
      "club": "בני הרצליה",
-     "startTime": "18:21",
-     "heat": "3",
-     "lane": "7",
-     "seedStr": "01:44.05",
-     "seedSeconds": 104.05
+     "timeStr": "01:29.00",
+     "seconds": 89.0,
+     "place": "30",
+     "points": 154
+    }
+   ],
+   "future": []
+  },
+  "1987|קאופמן·רבקה": {
+   "id": "1987|קאופמן·רבקה",
+   "displayName": "רבקה קאופמן",
+   "birthYear": 1987,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "200 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "03:13.38",
+     "seconds": 193.38,
+     "place": "9",
+     "points": 185
+    }
+   ],
+   "future": []
+  },
+  "2015|דניאל·טפלינסקי": {
+   "id": "2015|דניאל·טפלינסקי",
+   "displayName": "דניאל טפלינסקי",
+   "birthYear": 2015,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "200 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "03:09.18",
+     "seconds": 189.18,
+     "place": "10",
+     "points": 141
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
+    }
+   ],
+   "future": []
+  },
+  "1980|איתי·פישמן": {
+   "id": "1980|איתי·פישמן",
+   "displayName": "איתי פישמן",
+   "birthYear": 1980,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "200 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "03:16.48",
+     "seconds": 196.48,
+     "place": "11",
+     "points": 126
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:36.90",
+     "seconds": 36.9,
+     "place": "23",
+     "points": 156
+    }
+   ],
+   "future": []
+  },
+  "2015|הורוביץ·ניר": {
+   "id": "2015|הורוביץ·ניר",
+   "displayName": "ניר הורוביץ",
+   "birthYear": 2015,
+   "clubs": [
+    "הפועל אולימפ נתניה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "200 מעורב אישי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "03:52.29",
+     "seconds": 232.29,
+     "place": "42",
+     "points": 102
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "הפועל אולימפ נתניה",
+     "timeStr": "00:49.63",
+     "seconds": 49.63,
+     "place": "36",
+     "points": 88
+    }
+   ],
+   "future": []
+  },
+  "2017|כהן·נועה": {
+   "id": "2017|כהן·נועה",
+   "displayName": "נועה כהן",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:56.25",
+     "seconds": 56.25,
+     "place": "9",
+     "points": 90
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:49.00",
+     "seconds": 49.0,
+     "place": "39",
+     "points": 101
+    }
+   ],
+   "future": []
+  },
+  "2016|דורון·דניאלה": {
+   "id": "2016|דורון·דניאלה",
+   "displayName": "דניאלה דורון",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:57.56",
+     "seconds": 57.56,
+     "place": "10",
+     "points": 84
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:49.39",
+     "seconds": 49.39,
+     "place": "40",
+     "points": 98
+    }
+   ],
+   "future": []
+  },
+  "2016|כנר·רותם": {
+   "id": "2016|כנר·רותם",
+   "displayName": "רותם כנר",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:57.70",
+     "seconds": 57.7,
+     "place": "11",
+     "points": 83
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:42.29",
+     "seconds": 42.29,
+     "place": "25",
+     "points": 157
+    }
+   ],
+   "future": []
+  },
+  "2018|זאבי·טליה·פלס": {
+   "id": "2018|זאבי·טליה·פלס",
+   "displayName": "טליה פלס זאבי",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:08.10",
+     "seconds": 68.1,
+     "place": "12",
+     "points": 50
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:59.68",
+     "seconds": 59.68,
+     "place": "50",
+     "points": 55
+    }
+   ],
+   "future": []
+  },
+  "2018|אלה·קליין": {
+   "id": "2018|אלה·קליין",
+   "displayName": "אלה קליין",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:08.27",
+     "seconds": 68.27,
+     "place": "13",
+     "points": 50
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:59.75",
+     "seconds": 59.75,
+     "place": "51",
+     "points": 55
+    }
+   ],
+   "future": []
+  },
+  "2016|אושרי·וייס": {
+   "id": "2016|אושרי·וייס",
+   "displayName": "אושרי וייס",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:53.74",
+     "seconds": 53.74,
+     "place": "12",
+     "points": 69
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:50.30",
+     "seconds": 50.3,
+     "place": "55",
+     "points": 61
+    }
+   ],
+   "future": []
+  },
+  "2015|לית·סרחאן": {
+   "id": "2015|לית·סרחאן",
+   "displayName": "לית סרחאן",
+   "birthYear": 2015,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:57.22",
+     "seconds": 57.22,
+     "place": "15",
+     "points": 57
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:46.53",
+     "seconds": 46.53,
+     "place": "49",
+     "points": 78
+    }
+   ],
+   "future": []
+  },
+  "2015|גד·ולך·קליינר": {
+   "id": "2015|גד·ולך·קליינר",
+   "displayName": "גד קליינר ולך",
+   "birthYear": 2015,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:57.47",
+     "seconds": 57.47,
+     "place": "16",
+     "points": 56
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:51.77",
+     "seconds": 51.77,
+     "place": "59",
+     "points": 56
+    }
+   ],
+   "future": []
+  },
+  "2018|דניאל·יודין": {
+   "id": "2018|דניאל·יודין",
+   "displayName": "דניאל יודין",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:59.81",
+     "seconds": 59.81,
+     "place": "17",
+     "points": 50
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:50.63",
+     "seconds": 50.63,
+     "place": "56",
+     "points": 60
+    }
+   ],
+   "future": []
+  },
+  "2018|פארס·קטוף": {
+   "id": "2018|פארס·קטוף",
+   "displayName": "פארס קטוף",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:01.38",
+     "seconds": 61.38,
+     "place": "18",
+     "points": 46
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:48.14",
+     "seconds": 48.14,
+     "place": "53",
+     "points": 70
+    }
+   ],
+   "future": []
+  },
+  "2017|מתן·סלוטר": {
+   "id": "2017|מתן·סלוטר",
+   "displayName": "מתן סלוטר",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:08.38",
+     "seconds": 68.38,
+     "place": "19",
+     "points": 33
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:59.00",
+     "seconds": 59.0,
+     "place": "65",
+     "points": 38
+    }
+   ],
+   "future": []
+  },
+  "2017|וללך·קדם·קליינר": {
+   "id": "2017|וללך·קדם·קליינר",
+   "displayName": "קדם קליינר וללך",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:08.66",
+     "seconds": 68.66,
+     "place": "20",
+     "points": 33
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:56.77",
+     "seconds": 56.77,
+     "place": "62",
+     "points": 43
+    }
+   ],
+   "future": []
+  },
+  "2019|אורי·פדלון": {
+   "id": "2019|אורי·פדלון",
+   "displayName": "אורי פדלון",
+   "birthYear": 2019,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:15.27",
+     "seconds": 75.27,
+     "place": "21",
+     "points": 25
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:04.45",
+     "seconds": 64.45,
+     "place": "67",
+     "points": 29
+    }
+   ],
+   "future": []
+  },
+  "2016|איתמר·הארון": {
+   "id": "2016|איתמר·הארון",
+   "displayName": "איתמר הארון",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "22",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
+    }
+   ],
+   "future": []
+  },
+  "2016|מיכאלי·עידן": {
+   "id": "2016|מיכאלי·עידן",
+   "displayName": "עידן מיכאלי",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "22",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "68",
+     "points": 0
+    }
+   ],
+   "future": []
+  },
+  "1963|אמנון·כץ": {
+   "id": "1963|אמנון·כץ",
+   "displayName": "אמנון כץ",
+   "birthYear": 1963,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "22",
+     "points": 0
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:29.66",
+     "seconds": 29.66,
+     "place": "13",
+     "points": 302
+    }
+   ],
+   "future": []
+  },
+  "2018|בנרוס·ירדן": {
+   "id": "2018|בנרוס·ירדן",
+   "displayName": "ירדן בנרוס",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:53.94",
+     "seconds": 53.94,
+     "place": "43",
+     "points": 102
+    }
+   ],
+   "future": []
+  },
+  "2018|אלי·טיני": {
+   "id": "2018|אלי·טיני",
+   "displayName": "אלי טיני",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:55.59",
+     "seconds": 55.59,
+     "place": "45",
+     "points": 93
+    }
+   ],
+   "future": []
+  },
+  "2018|אביב·לקס": {
+   "id": "2018|אביב·לקס",
+   "displayName": "אביב לקס",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:57.85",
+     "seconds": 57.85,
+     "place": "49",
+     "points": 82
+    }
+   ],
+   "future": []
+  },
+  "2018|וינר·רונה": {
+   "id": "2018|וינר·רונה",
+   "displayName": "רונה וינר",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:58.67",
+     "seconds": 58.67,
+     "place": "50",
+     "points": 79
+    }
+   ],
+   "future": []
+  },
+  "2018|אביגיל·שרמן": {
+   "id": "2018|אביגיל·שרמן",
+   "displayName": "אביגיל שרמן",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:01.23",
+     "seconds": 61.23,
+     "place": "56",
+     "points": 69
+    }
+   ],
+   "future": []
+  },
+  "2018|גרינברג·כרמל": {
+   "id": "2018|גרינברג·כרמל",
+   "displayName": "כרמל גרינברג",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:06.66",
+     "seconds": 66.66,
+     "place": "60",
+     "points": 54
+    }
+   ],
+   "future": []
+  },
+  "2018|גאיה·רנט": {
+   "id": "2018|גאיה·רנט",
+   "displayName": "גאיה רנט",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנות 8-21",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:10.96",
+     "seconds": 70.96,
+     "place": "61",
+     "points": 44
+    }
+   ],
+   "future": []
+  },
+  "2018|דן·היקרי": {
+   "id": "2018|דן·היקרי",
+   "displayName": "דן היקרי",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:54.93",
+     "seconds": 54.93,
+     "place": "48",
+     "points": 65
+    }
+   ],
+   "future": []
+  },
+  "2018|אסף·פוקרס": {
+   "id": "2018|אסף·פוקרס",
+   "displayName": "אסף פוקרס",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "00:58.22",
+     "seconds": 58.22,
+     "place": "53",
+     "points": 54
+    }
+   ],
+   "future": []
+  },
+  "2018|ברגר·דניאל": {
+   "id": "2018|ברגר·דניאל",
+   "displayName": "דניאל ברגר",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:02.37",
+     "seconds": 62.37,
+     "place": "58",
+     "points": 44
+    }
+   ],
+   "future": []
+  },
+  "2018|איתמר·ענר": {
+   "id": "2018|איתמר·ענר",
+   "displayName": "איתמר ענר",
+   "birthYear": 2018,
+   "clubs": [
+    "בני הרצליה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה ראשון – הרצליה מחזור 2 -",
+     "compId": 15947,
+     "event": "50 גב",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "בני הרצליה",
+     "timeStr": "01:09.16",
+     "seconds": 69.16,
+     "place": "62",
+     "points": 32
+    }
+   ],
+   "future": []
+  },
+  "2015|טפלינסקי·נועה": {
+   "id": "2015|טפלינסקי·נועה",
+   "displayName": "נועה טפלינסקי",
+   "birthYear": 2015,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:36.56",
+     "seconds": 36.56,
+     "place": "6",
+     "points": 243
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:52.91",
+     "seconds": 52.91,
+     "place": "7",
+     "points": 92
+    }
+   ],
+   "future": []
+  },
+  "2016|אבו·גבל·תיא": {
+   "id": "2016|אבו·גבל·תיא",
+   "displayName": "תיא אבו גבל",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:40.55",
+     "seconds": 40.55,
+     "place": "16",
+     "points": 178
+    }
+   ],
+   "future": []
+  },
+  "2017|אבו·גבל·סופיה": {
+   "id": "2017|אבו·גבל·סופיה",
+   "displayName": "סופיה אבו גבל",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:41.06",
+     "seconds": 41.06,
+     "place": "20",
+     "points": 171
+    }
+   ],
+   "future": []
+  },
+  "2016|אמאשה·תיא": {
+   "id": "2016|אמאשה·תיא",
+   "displayName": "תיא אמאשה",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:41.07",
+     "seconds": 41.07,
+     "place": "21",
+     "points": 171
+    }
+   ],
+   "future": []
+  },
+  "2016|אבו·לילא·סאלח": {
+   "id": "2016|אבו·לילא·סאלח",
+   "displayName": "לילא אבו סאלח",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:43.50",
+     "seconds": 43.5,
+     "place": "29",
+     "points": 144
+    }
+   ],
+   "future": []
+  },
+  "2017|גורי·שעלאן": {
+   "id": "2017|גורי·שעלאן",
+   "displayName": "גורי שעלאן",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:44.85",
+     "seconds": 44.85,
+     "place": "32",
+     "points": 131
+    }
+   ],
+   "future": []
+  },
+  "2017|מרעי·סופיה": {
+   "id": "2017|מרעי·סופיה",
+   "displayName": "סופיה מרעי",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:47.65",
+     "seconds": 47.65,
+     "place": "35",
+     "points": 109
+    }
+   ],
+   "future": []
+  },
+  "2016|מייא·שמס": {
+   "id": "2016|מייא·שמס",
+   "displayName": "מייא שמס",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:47.69",
+     "seconds": 47.69,
+     "place": "36",
+     "points": 109
+    }
+   ],
+   "future": []
+  },
+  "2017|בשארה·שהד": {
+   "id": "2017|בשארה·שהד",
+   "displayName": "שהד בשארה",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:48.09",
+     "seconds": 48.09,
+     "place": "37",
+     "points": 106
+    }
+   ],
+   "future": []
+  },
+  "2015|אבו·סאלח·ריתא": {
+   "id": "2015|אבו·סאלח·ריתא",
+   "displayName": "ריתא אבו סאלח",
+   "birthYear": 2015,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:50.85",
+     "seconds": 50.85,
+     "place": "42",
+     "points": 90
+    }
+   ],
+   "future": []
+  },
+  "2017|לור·רבאח": {
+   "id": "2017|לור·רבאח",
+   "displayName": "לור רבאח",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:51.40",
+     "seconds": 51.4,
+     "place": "44",
+     "points": 87
+    }
+   ],
+   "future": []
+  },
+  "1987|בראאה·עמאשה": {
+   "id": "1987|בראאה·עמאשה",
+   "displayName": "בראאה עמאשה",
+   "birthYear": 1987,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:53.07",
+     "seconds": 53.07,
+     "place": "45",
+     "points": 79
+    }
+   ],
+   "future": []
+  },
+  "2018|אילי·ברקט·ניה·רייכמן": {
+   "id": "2018|אילי·ברקט·ניה·רייכמן",
+   "displayName": "אילי ניה רייכמן ברקט",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:53.19",
+     "seconds": 53.19,
+     "place": "46",
+     "points": 79
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:11.35",
+     "seconds": 71.35,
+     "place": "11",
+     "points": 37
+    }
+   ],
+   "future": []
+  },
+  "1987|רימאן·שעאר": {
+   "id": "1987|רימאן·שעאר",
+   "displayName": "רימאן שעאר",
+   "birthYear": 1987,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "01:03.96",
+     "seconds": 63.96,
+     "place": "53",
+     "points": 45
+    }
+   ],
+   "future": []
+  },
+  "2018|לרין·קדמאני": {
+   "id": "2018|לרין·קדמאני",
+   "displayName": "לרין קדמאני",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנות 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "DNS",
+     "seconds": null,
+     "place": "55",
+     "points": 0
+    }
+   ],
+   "future": []
+  },
+  "2010|גוד·שעלאן": {
+   "id": "2010|גוד·שעלאן",
+   "displayName": "גוד שעלאן",
+   "birthYear": 2010,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:30.32",
+     "seconds": 30.32,
+     "place": "15",
+     "points": 282
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:35.30",
+     "seconds": 35.3,
+     "place": "7",
+     "points": 220
+    }
+   ],
+   "future": []
+  },
+  "2011|בטחיש·ילאן": {
+   "id": "2011|בטחיש·ילאן",
+   "displayName": "ילאן בטחיש",
+   "birthYear": 2011,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:43.63",
+     "seconds": 43.63,
+     "place": "36",
+     "points": 94
+    }
+   ],
+   "future": []
+  },
+  "2012|בטחיש·רוברטו": {
+   "id": "2012|בטחיש·רוברטו",
+   "displayName": "רוברטו בטחיש",
+   "birthYear": 2012,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:46.01",
+     "seconds": 46.01,
+     "place": "45",
+     "points": 80
+    }
+   ],
+   "future": []
+  },
+  "2017|איתי·צח": {
+   "id": "2017|איתי·צח",
+   "displayName": "איתי צח",
+   "birthYear": 2017,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:46.42",
+     "seconds": 46.42,
+     "place": "48",
+     "points": 78
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:09.79",
+     "seconds": 69.79,
+     "place": "14",
+     "points": 28
+    }
+   ],
+   "future": []
+  },
+  "2016|בטחיש·ליאונל": {
+   "id": "2016|בטחיש·ליאונל",
+   "displayName": "ליאונל בטחיש",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:47.08",
+     "seconds": 47.08,
+     "place": "50",
+     "points": 75
+    }
+   ],
+   "future": []
+  },
+  "2016|אדם·ספדי": {
+   "id": "2016|אדם·ספדי",
+   "displayName": "אדם ספדי",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:47.64",
+     "seconds": 47.64,
+     "place": "51",
+     "points": 72
+    }
+   ],
+   "future": []
+  },
+  "2018|בנג'מין·דוד·רוט": {
+   "id": "2018|בנג'מין·דוד·רוט",
+   "displayName": "בנג'מין דוד רוט",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:47.66",
+     "seconds": 47.66,
+     "place": "52",
+     "points": 72
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חזה",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:58.23",
+     "seconds": 58.23,
+     "place": "8",
+     "points": 78
+    }
+   ],
+   "future": []
+  },
+  "2016|גוד·סמור": {
+   "id": "2016|גוד·סמור",
+   "displayName": "גוד סמור",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:50.29",
+     "seconds": 50.29,
+     "place": "54",
+     "points": 61
+    }
+   ],
+   "future": []
+  },
+  "2018|אוסטרובסקי·אלון": {
+   "id": "2018|אוסטרובסקי·אלון",
+   "displayName": "אלון אוסטרובסקי",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:50.80",
+     "seconds": 50.8,
+     "place": "58",
+     "points": 60
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:25.48",
+     "seconds": 85.48,
+     "place": "15",
+     "points": 15
+    }
+   ],
+   "future": []
+  },
+  "2018|גבע·זיו": {
+   "id": "2018|גבע·זיו",
+   "displayName": "זיו גבע",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "00:57.00",
+     "seconds": 57.0,
+     "place": "63",
+     "points": 42
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 פרפר",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:25.90",
+     "seconds": 85.9,
+     "place": "16",
+     "points": 15
+    }
+   ],
+   "future": []
+  },
+  "2019|אבראהים·דאן": {
+   "id": "2019|אבראהים·דאן",
+   "displayName": "דאן אבראהים",
+   "birthYear": 2019,
+   "clubs": [
+    "מכבי רמת הגולן"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי רמת הגולן",
+     "timeStr": "00:57.20",
+     "seconds": 57.2,
+     "place": "64",
+     "points": 42
+    }
+   ],
+   "future": []
+  },
+  "2018|אדיר·יוסף": {
+   "id": "2018|אדיר·יוסף",
+   "displayName": "אדיר יוסף",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי חיפה"
+   ],
+   "past": [
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חופשי",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:00.14",
+     "seconds": 60.14,
+     "place": "66",
+     "points": 36
+    },
+    {
+     "date": "2026-12-04",
+     "competition": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+     "compId": 15915,
+     "event": "50 חזה",
+     "category": "בנים 8-99",
+     "poolLength": 25,
+     "club": "מכבי חיפה",
+     "timeStr": "01:14.93",
+     "seconds": 74.93,
+     "place": "13",
+     "points": 36
+    }
+   ],
+   "future": []
+  },
+  "2013|אזרד·עידן": {
+   "id": "2013|אזרד·עידן",
+   "displayName": "עידן אזרד",
+   "birthYear": 2013,
+   "clubs": [
+    "הפועל ג'מים אילת"
+   ],
+   "past": [
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "100 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "01:38.83",
+     "seconds": 98.83,
+     "place": "24",
+     "points": 93
+    },
+    {
+     "date": "2026-12-05",
+     "competition": "ליגה נוער ובוגרים מס' 2 דרום",
+     "compId": 16030,
+     "event": "50 חופשי",
+     "category": "גברים 13-99",
+     "poolLength": 25,
+     "club": "הפועל ג'מים אילת",
+     "timeStr": "DQ / SW 4.4",
+     "seconds": null,
+     "place": "22",
+     "points": 110
+    }
+   ],
+   "future": []
+  },
+  "2018|אדווה·שחר": {
+   "id": "2018|אדווה·שחר",
+   "displayName": "אדווה שחר",
+   "birthYear": 2018,
+   "clubs": [
+    "מכבי א.ס. רמת השרון"
+   ],
+   "past": [],
+   "future": [
+    {
+     "date": "2026-12-09",
+     "competition": "גביע חנוכה רמת השרון",
+     "compId": 15917,
+     "event": "50 חופשי",
+     "category": "בנות 8-13",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:30",
+     "heat": "1",
+     "lane": "1",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-09",
+     "competition": "גביע חנוכה רמת השרון",
+     "compId": 15917,
+     "event": "50 חזה",
+     "category": "בנות 8-13",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:38",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
     }
    ]
   },
@@ -1944635,6 +1945192,45 @@ window.SWIM_DATA = {
      "startTime": "16:30",
      "heat": "1",
      "lane": "2",
+     "seedStr": "NT",
+     "seedSeconds": null
+    }
+   ]
+  },
+  "2016|בן·נון·רוני": {
+   "id": "2016|בן·נון·רוני",
+   "displayName": "רוני בן נון",
+   "birthYear": 2016,
+   "clubs": [
+    "מכבי א.ס. רמת השרון"
+   ],
+   "past": [],
+   "future": [
+    {
+     "date": "2026-12-09",
+     "competition": "גביע חנוכה רמת השרון",
+     "compId": 15917,
+     "event": "50 חופשי",
+     "category": "בנות 8-13",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:30",
+     "heat": "1",
+     "lane": "5",
+     "seedStr": "NT",
+     "seedSeconds": null
+    },
+    {
+     "date": "2026-12-09",
+     "competition": "גביע חנוכה רמת השרון",
+     "compId": 15917,
+     "event": "50 חזה",
+     "category": "בנות 8-13",
+     "poolLength": 25,
+     "club": "מכבי א.ס. רמת השרון",
+     "startTime": "16:38",
+     "heat": "1",
+     "lane": "4",
      "seedStr": "NT",
      "seedSeconds": null
     }
@@ -1944844,7 +1945440,28 @@ window.SWIM_DATA = {
    ]
   }
  },
- "lastChecked": "2026-12-07 00:00",
- "newThisRun": 0,
- "newComps": []
+ "lastChecked": "2026-12-08 06:12",
+ "newThisRun": 1164,
+ "newComps": [
+  {
+   "name": "גביע ירושלים על שם אלעד ברדע - 05/12/2026",
+   "date": "2026-12-05",
+   "count": 209
+  },
+  {
+   "name": "ליגה פתוחה חיפה מס' 1- חורף 26 - 04/12/2026",
+   "date": "2026-12-04",
+   "count": 279
+  },
+  {
+   "name": "ליגה ראשון – הרצליה מחזור 2 -",
+   "date": "2026-12-04",
+   "count": 522
+  },
+  {
+   "name": "ליגה נוער ובוגרים מס' 2 דרום",
+   "date": "2026-12-05",
+   "count": 154
+  }
+ ]
 };
